@@ -1,4 +1,25 @@
 document.addEventListener("DOMContentLoaded", () => {
+  // Hero Bento Preview Tabs (ภาพรวม / พอร์ตหุ้น / บันทึกล่าสุด)
+  const previewTabs = document.querySelectorAll("[data-preview-tab]");
+  const previewPanels = document.querySelectorAll("[data-preview-panel]");
+
+  previewTabs.forEach((tab) => {
+    tab.addEventListener("click", () => {
+      const targetKey = tab.getAttribute("data-preview-tab");
+
+      previewTabs.forEach((otherTab) => {
+        const isTarget = otherTab === tab;
+        otherTab.classList.toggle("is-active", isTarget);
+        otherTab.setAttribute("aria-selected", String(isTarget));
+      });
+
+      previewPanels.forEach((panel) => {
+        const isTarget = panel.getAttribute("data-preview-panel") === targetKey;
+        panel.hidden = !isTarget;
+      });
+    });
+  });
+
   // FAQ Accordion: toggle any FAQ item open/closed
   const faqTriggers = document.querySelectorAll(".faq-trigger");
 
