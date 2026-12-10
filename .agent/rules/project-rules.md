@@ -8,7 +8,9 @@
 - **Target Audience:**
   1. คนที่อยากเริ่ม Tracking เงินและดูพอร์ตลงทุน/สินทรัพย์รายตัว
   2. เจ้าของร้าน (ร้านเจ้าของคนเดียว และร้านที่มีทีม/กำลังขยายระบบ)
-- **Forbidden Terms:** Do NOT use `"นักเรียน"`, `"นักศึกษา"`, `"วัยเรียน"`, `"ชานม"`, or outdated package names anywhere on the site (including headings, body copy, badges, FAQ, and meta tags).
+- **Forbidden Terms:** Do NOT use `"นักเรียน"`, `"นักศึกษา"`, `"วัยเรียน"`, `"ชานม"`, `"Dime!"`, `"KYD"`, `"490฿"`, `"อัปเดตสด"`, or outdated package names anywhere on the site (including headings, body copy, badges, FAQ, and meta tags).
+- **Scannable Mobile Copy:** Break long 3–4 line blocks into concise sentences or short bullet points so mobile visitors can scan comfortably without dense walls of text.
+- **Consistent System Terminology:** Use `"ซิงก์ Drive & Sheets"` for the preview sync badge and concise workflow titles (e.g., `"ล็อกอิน & สแกน PromptPay"`).
 - **Natural Thai Contact Copy:** Use natural Thai labels for contacting the creator (e.g., `"ทักคุยผู้สร้าง"`, `"ติดต่อผู้สร้าง"`, `"ช่องทางติดต่อโดยตรง"`, `"อีเมลสำหรับติดต่อ"`, `"เปิดแอปอีเมล"`, `"คัดลอกอีเมล"`). Avoid stiff English labels in the creator-contact flow.
 
 ## 3. Visual Direction & Design Tokens (Mobile-First)
@@ -21,8 +23,8 @@
   - Semantic Fintech Accents (for directional numbers): Green `#10B981` / `#34D399`, Red `#EF4444` / `#F87171`
 
 ## 4. Typography Rules
-- **Headings Only (`h1`, `h2`, section titles):** Use `Mali` (`--font-display`) with generous Thai-friendly line-height (`1.45`–`1.5`) so upper/lower Thai vowels and tone marks never collide.
-- **Body Copy:** Use `IBM Plex Sans Thai` + `Plus Jakarta Sans` (`--font-sans`) for crisp readability.
+- **Headings Only (`h1`, `h2`, section titles):** Use `Mali` (`--font-display`) with generous Thai-friendly line-height (`1.45`–`1.55`) so upper/lower Thai vowels and tone marks never collide.
+- **Body Copy:** Use `IBM Plex Sans Thai` + `Plus Jakarta Sans` (`--font-sans`) with `line-height: 1.6` for crisp, airy readability on both mobile and desktop.
 - **Numbers, Tickers & Mono Labels:** Use `Plus Jakarta Sans` (with `tabular-nums`) for large numeric KPIs and `IBM Plex Mono` (`--font-mono`) for badges, stock tickers, percentages, and technical labels.
 
 ## 5. Hero Section & Interactive Preview Specification
