@@ -14,7 +14,7 @@
     href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@500;600&family=IBM+Plex+Sans+Thai:wght@400;500;600;700&family=Mali:wght@600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap"
     rel="stylesheet"
   />
-  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="styles.css?v=20261210b" />
 </head>
 <body>
   <!-- Top Bar -->
@@ -420,11 +420,22 @@
               </p>
             </div>
 
-            <ul class="pkg-features">
-              <li data-i18n="pkg2_f1">Fast POS checkout for cash &amp; bank transfers, in-store and online</li>
-              <li data-i18n="pkg2_f2">Keep shop finances separate from personal money with stock purchase logs</li>
-              <li data-i18n="pkg2_f3">Automatic Profit &amp; Loss (P&amp;L) summaries with Excel / CSV export</li>
-            </ul>
+            <div class="pkg-details-locked">
+              <ul class="pkg-features" aria-hidden="true">
+                <li data-i18n="pkg2_f1">Fast POS checkout for cash &amp; bank transfers, in-store and online</li>
+                <li data-i18n="pkg2_f2">Keep shop finances separate from personal money with stock purchase logs</li>
+                <li data-i18n="pkg2_f3">Automatic Profit &amp; Loss (P&amp;L) summaries with Excel / CSV export</li>
+              </ul>
+              <div class="pkg-details-locked__overlay">
+                <span class="pkg-details-locked__badge">
+                  <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect>
+                    <path d="M7 11V7a5 5 0 0 1 10 0v4"></path>
+                  </svg>
+                  <span data-i18n="soon_details_locked">Details revealed soon</span>
+                </span>
+              </div>
+            </div>
 
             <div class="pkg-card__footer">
               <span class="btn btn--disabled btn--full" data-i18n="soon_btn">In Development — Coming Soon</span>
@@ -448,11 +459,22 @@
               </p>
             </div>
 
-            <ul class="pkg-features">
-              <li data-i18n="pkg3_f1">Separate staff order-taking app with role-based access</li>
-              <li data-i18n="pkg3_f2">Full accounting and tax documentation for growing teams</li>
-              <li data-i18n="pkg3_f3">Ready for future food &amp; parcel delivery integrations</li>
-            </ul>
+            <div class="pkg-details-locked">
+              <ul class="pkg-features" aria-hidden="true">
+                <li data-i18n="pkg3_f1">Separate staff order-taking app with role-based access</li>
+                <li data-i18n="pkg3_f2">Full accounting and tax documentation for growing teams</li>
+                <li data-i18n="pkg3_f3">Ready for future food &amp; parcel delivery integrations</li>
+              </ul>
+              <div class="pkg-details-locked__overlay">
+                <span class="pkg-details-locked__badge">
+                  <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect>
+                    <path d="M7 11V7a5 5 0 0 1 10 0v4"></path>
+                  </svg>
+                  <span data-i18n="soon_details_locked">Details revealed soon</span>
+                </span>
+              </div>
+            </div>
 
             <div class="pkg-card__footer">
               <span class="btn btn--disabled btn--full" data-i18n="soon_btn">In Development — Coming Soon</span>
@@ -813,6 +835,6 @@
   </div>
 
   <script src="https://cdn.jsdelivr.net/npm/qrcode-generator@1.4.4/qrcode.min.js" defer></script>
-  <script src="script.js" defer></script>
+  <script src="script.js?v=20261210b" defer></script>
 </body>
 </html>

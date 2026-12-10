@@ -1,4 +1,4 @@
-document.addEventListener("DOMContentLoaded", () => {
+const initBankpromptApp = () => {
   // =========================================================================
   // Bilingual Dictionary (Default: English "en" | Switchable: Thai "th")
   // =========================================================================
@@ -88,6 +88,7 @@ document.addEventListener("DOMContentLoaded", () => {
       pkg1_cta: "Start Track & Invest — 49฿ (Reg. 99฿)",
 
       soon_price_label: "Coming Soon",
+      soon_details_locked: "Details revealed soon",
       soon_btn: "In Development — Coming Soon",
       pkg2_summary:
         "Built for solo business owners (food, apparel, small shops) — fast POS checkout, separate shop cashflow, and clear P&L.",
@@ -268,6 +269,7 @@ document.addEventListener("DOMContentLoaded", () => {
       pkg1_cta: "สมัครใช้งานโปร 49฿ (ปกติ 99฿)",
 
       soon_price_label: "เร็วๆ นี้",
+      soon_details_locked: "รายละเอียดเปิดเผยเร็วๆ นี้",
       soon_btn: "กำลังพัฒนา — ยังไม่เปิดใช้งาน",
       pkg2_summary:
         "สำหรับร้านเจ้าของคนเดียว (อาหาร / เสื้อผ้า / ร้านเล็ก) เน้น POS กดขายไว แยกเงินร้าน และงบกำไรขาดทุน (P&L)",
@@ -437,7 +439,8 @@ document.addEventListener("DOMContentLoaded", () => {
   };
 
   if (langToggleBtn) {
-    langToggleBtn.addEventListener("click", () => {
+    langToggleBtn.addEventListener("click", (event) => {
+      event.preventDefault();
       applyLanguage(currentLang === "en" ? "th" : "en");
     });
   }
@@ -789,4 +792,10 @@ document.addEventListener("DOMContentLoaded", () => {
 
   // Apply initial language (defaults to "en" if bp_lang is unset)
   applyLanguage(currentLang);
-});
+};
+
+if (document.readyState === "loading") {
+  document.addEventListener("DOMContentLoaded", initBankpromptApp);
+} else {
+  initBankpromptApp();
+}

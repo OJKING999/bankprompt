@@ -262,7 +262,8 @@ html[lang="th"] .section__title {
   position: sticky;
   top: 0;
   z-index: 40;
-  background-color: rgba(255, 255, 255, 0.92);
+  background-color: rgba(255, 255, 255, 0.94);
+  -webkit-backdrop-filter: blur(12px);
   backdrop-filter: blur(12px);
   border-bottom: 1px solid var(--border-subtle);
 }
@@ -339,8 +340,9 @@ html[lang="th"] .section__title {
   align-items: center;
   justify-content: center;
   gap: 5px;
-  min-height: 38px;
-  padding: 6px 11px;
+  min-width: 58px;
+  min-height: 40px;
+  padding: 6px 12px;
   border-radius: var(--radius-pill);
   border: 1px solid var(--border-subtle);
   background-color: var(--bg-surface);
@@ -352,7 +354,15 @@ html[lang="th"] .section__title {
   cursor: pointer;
   white-space: nowrap;
   flex-shrink: 0;
+  touch-action: manipulation;
+  -webkit-tap-highlight-color: transparent;
+  user-select: none;
+  -webkit-user-select: none;
   transition: border-color 0.18s ease, background-color 0.18s ease, transform 0.18s ease;
+}
+
+.lang-toggle * {
+  pointer-events: none;
 }
 
 .lang-toggle:hover {
@@ -1166,6 +1176,50 @@ html[lang="th"] .hero__title {
 
 .pkg-card--soon .pkg-features li::before {
   background-color: #c2c2b8;
+}
+
+.pkg-details-locked {
+  position: relative;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  padding: 6px 2px;
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.pkg-details-locked .pkg-features {
+  filter: blur(5.5px);
+  -webkit-filter: blur(5.5px);
+  opacity: 0.55;
+  user-select: none;
+  -webkit-user-select: none;
+  pointer-events: none;
+}
+
+.pkg-details-locked__overlay {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 12px;
+  background: radial-gradient(circle, rgba(255, 255, 255, 0.72) 0%, rgba(255, 255, 255, 0.22) 100%);
+}
+
+.pkg-details-locked__badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 7px 14px;
+  border-radius: var(--radius-pill);
+  background-color: var(--bg-page);
+  border: 1px solid var(--border-subtle);
+  box-shadow: 0 6px 18px rgba(14, 14, 14, 0.08);
+  font-size: 0.78rem;
+  font-weight: 600;
+  color: var(--ink-secondary);
+  white-space: nowrap;
 }
 
 @media (hover: hover) {
