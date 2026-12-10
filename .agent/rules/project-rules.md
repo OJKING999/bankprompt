@@ -6,36 +6,41 @@
 
 ## 2. Target Audience & Copywriting
 - **Target Audience:**
-  1. คนที่อยากเริ่ม Tracking เงินและดูพอร์ตหุ้น/สินทรัพย์รายตัว
+  1. คนที่อยากเริ่ม Tracking เงินและดูพอร์ตลงทุน/สินทรัพย์รายตัว
   2. เจ้าของร้าน (ร้านเจ้าของคนเดียว และร้านที่มีทีม/กำลังขยายระบบ)
-- **Forbidden Terms:** Do NOT use the words `"นักเรียน"`, `"นักศึกษา"`, or `"วัยเรียน"` anywhere on the site (including headings, body copy, badges, FAQ, and meta tags).
-- **Brand Voice:** Short, crisp, trustworthy Fintech tone. Highlight data ownership (Google Drive / OneDrive, Google Sheets / Google Finance) and transparent 30-day prepaid pricing with no auto-renewing credit card charges.
+- **Forbidden Terms:** Do NOT use `"นักเรียน"`, `"นักศึกษา"`, `"วัยเรียน"`, or outdated package names anywhere on the site (including headings, body copy, badges, FAQ, and meta tags).
+- **Natural Thai Contact Copy:** Use natural Thai labels for contacting the creator (e.g., `"ทักคุยผู้สร้าง"`, `"ติดต่อผู้สร้าง"`, `"ช่องทางติดต่อโดยตรง"`, `"อีเมลสำหรับติดต่อ"`, `"เปิดแอปอีเมล"`, `"คัดลอกอีเมล"`). Avoid stiff English labels in the creator-contact flow.
 
 ## 3. Visual Direction & Design Tokens (Mobile-First)
-- **Inspiration:** Crisp Dribbble Fintech Bento Grid — clean card hierarchy, generous whitespace, prominent tabular numbers (`font-variant-numeric: tabular-nums`), sharp borders, and Mobile-First responsiveness.
+- **Inspiration:** Crisp Dribbble Fintech Bento Grid — clean card hierarchy, generous whitespace, prominent tabular numbers (`font-variant-numeric: tabular-nums`), sharp borders, and Mobile-First overflow protection (`min-width: 0` on grid/flex children).
 - **Core Palette:**
   - White (Canvas): `#FFFFFF`
-  - Dark Yellow (Primary Accent / CTA): `#E0A100` (Hover: `#C98E00`)
-  - Black (Primary Ink / Featured Surface): `#0E0E0E`
-  - Soft Surface / Borders: `#F6F6F3`, `#E6E6E0`
-  - Semantic Fintech Accents (for app preview numbers): Green `#10B981`, Red `#EF4444`
+  - Dark Yellow / Gold (Primary Accent / CTA): `#E0A100` / `#EAB308` (Hover: `#C98E00`)
+  - Black (Primary Ink / Featured Surface): `#0E0E0E` (Pitch-Black Preview Shell: `#080808`)
+  - Soft Surface / Borders: `#F6F6F3`, `#E5E5DE`
+  - Semantic Fintech Accents (for directional numbers): Green `#10B981` / `#34D399`, Red `#EF4444` / `#F87171`
 
 ## 4. Typography Rules
 - **Headings Only (`h1`, `h2`, section titles):** Use `Mali` (`--font-display`) with generous Thai-friendly line-height (`1.45`–`1.5`) so upper/lower Thai vowels and tone marks never collide.
 - **Body Copy:** Use `IBM Plex Sans Thai` + `Plus Jakarta Sans` (`--font-sans`) for crisp readability.
 - **Numbers, Tickers & Mono Labels:** Use `Plus Jakarta Sans` (with `tabular-nums`) for large numeric KPIs and `IBM Plex Mono` (`--font-mono`) for badges, stock tickers, percentages, and technical labels.
 
-## 5. Hero Section Specification
+## 5. Hero Section & Interactive Preview Specification
 - **Hero Left:**
   - Short, sharp headline introducing `bankprompt.`
-  - Subtitle tailored for people starting to track money & stock portfolios, plus shop owners
+  - Subtitle tailored for people starting to track money & investments, plus shop owners
   - Primary Dark Yellow (`#E0A100`) CTA button
-  - Direct `"คุยกับผู้สร้าง"` link opening the Contact Modal (`Thaweesak.prom@gmail.com`)
-- **Hero Right (Bento Preview — Inspired by OJBANK):**
-  - Interactive Bento Grid preview showing:
-    - Cash & Transfer balances (ยอดเงินสด / เงินโอน)
-    - Spending summary & category breakdown (รายจ่าย)
-    - Individual stock portfolio (พอร์ตหุ้นรายตัว: ต้นทุน, กำไร/ขาดทุน, รวมพอร์ต) synced via Google Sheets / Google Finance in the user's own Drive
+  - Natural Thai `"ทักคุยผู้สร้าง →"` button opening the Contact Modal (`Thaweesak.prom@gmail.com`)
+- **Hero Right (Pitch-Black Fintech Preview — 2 Switchable Views):**
+  - Styled in pitch black (`#080808`) with thin subtle borders, gold accents (`#E0A100` / `#EAB308`), and green/red directional numbers.
+  - **View 1 — ภาพรวมการเงิน & หมวดหมู่:**
+    - Summary cards: ยอดเงินคงเหลือ (เงินสด/เงินโอน), รายรับเดือนนี้, รายจ่ายเดือนนี้, กระแสเงินสดสุทธิ
+    - Category Breakdown (%) donut chart paired with category list, percentages, and proportion bars
+  - **View 2 — พอร์ตการลงทุน:**
+    - Summary cards: การเปลี่ยนแปลงรายวัน, กำไร/ขาดทุน, เงินลงทุนรวม, ผลตอบแทนตั้งแต่เริ่มต้น, อัตราแลกเปลี่ยน
+    - Asset Allocation donut chart paired with individual asset holdings (`NVDA`, `AAPL`, `PTT.BK`)
+  - **Bottom Action:** Realistic `"+ บันทึกรายการใหม่"` gold button at the bottom of the preview shell.
+  - **Mobile Overflow Safety:** Must never overflow horizontally on mobile screens (320px–390px).
 
 ## 6. Standalone Packages Structure
 All packages are independent Standalone WebApps:
@@ -53,7 +58,7 @@ All packages are independent Standalone WebApps:
 ## 7. Preserved Interactive Flows
 - **PromptPay Payment Modal (2-Step):**
   - Step 1: Email login (Google quick option or manual email)
-  - Step 2: PromptPay QR (`064-723-8802`, Kasikornbank, EMVCo CRC16-CCITT), copy number, save QR SVG, slip upload, and submit confirmation
-- **Contact Creator Modal (`คุยกับผู้สร้าง`):**
-  - Direct email `Thaweesak.prom@gmail.com` with `mailto:` button and copy-to-clipboard action
+  - Step 2: PromptPay QR (`064-723-8802`, ธนาคารกสิกรไทย, EMVCo CRC16-CCITT), copy number, save QR SVG, slip upload, and submit confirmation
+- **Contact Creator Modal (`ติดต่อผู้สร้าง`):**
+  - Displays `Thaweesak.prom@gmail.com` clearly with `"เปิดแอปอีเมล"` (`mailto:`) and `"คัดลอกอีเมล"` buttons
 - **FAQ Accordion:** Clean accessible expand/collapse interaction

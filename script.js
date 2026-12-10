@@ -1,5 +1,5 @@
 document.addEventListener("DOMContentLoaded", () => {
-  // Hero Bento Preview Tabs (ภาพรวม / พอร์ตหุ้น / บันทึกล่าสุด)
+  // Hero Bento Preview Tabs (ภาพรวมการเงิน / พอร์ตการลงทุน)
   const previewTabs = document.querySelectorAll("[data-preview-tab]");
   const previewPanels = document.querySelectorAll("[data-preview-panel]");
 
@@ -289,7 +289,7 @@ document.addEventListener("DOMContentLoaded", () => {
     });
   }
 
-  // Contact Modal ("คุยกับผู้สร้าง" — Direct Email)
+  // Contact Modal ("ทักคุยผู้สร้าง" / "ติดต่อผู้สร้าง")
   const CONTACT_EMAIL = "Thaweesak.prom@gmail.com";
   const contactModal = document.getElementById("contact-modal");
   const contactOpenButtons = document.querySelectorAll("[data-open-contact], a[href='#contact']");
@@ -317,9 +317,9 @@ document.addEventListener("DOMContentLoaded", () => {
       } catch (_) {
         // Fallback when clipboard API is unavailable
       }
-      copyEmailBtn.textContent = "คัดลอกแล้ว";
+      copyEmailBtn.textContent = "คัดลอกอีเมลแล้ว ✓";
       if (contactStatus) {
-        contactStatus.textContent = `คัดลอกแล้ว (${CONTACT_EMAIL})`;
+        contactStatus.textContent = `คัดลอกอีเมลเรียบร้อยแล้ว (${CONTACT_EMAIL})`;
       }
       setTimeout(() => {
         copyEmailBtn.textContent = "คัดลอกอีเมล";

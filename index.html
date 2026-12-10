@@ -6,7 +6,7 @@
   <title>bankprompt. — เครื่องมือ Track เงิน พอร์ตหุ้น และร้านค้า จบในมือคุณ</title>
   <meta
     name="description"
-    content="bankprompt. เว็บแอปการเงินแบบแยกอิสระสำหรับคนที่อยากเริ่ม Tracking เงิน ดูพอร์ตหุ้น และเจ้าของร้าน เปิดใช้งานแล้ว: Track & Invest (49 บาท / 30 วัน) ข้อมูลอยู่บน Google Drive / OneDrive ของคุณ 100%"
+    content="bankprompt. เว็บแอปการเงินแบบแยกอิสระ (Standalone) สำหรับคนที่อยากเริ่ม Tracking เงิน ดูพอร์ตลงทุน และเจ้าของร้าน เปิดใช้งานแล้ว: Track & Invest (49 บาท / 30 วัน) ข้อมูลอยู่บน Google Drive / OneDrive ของคุณ 100%"
   />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -49,49 +49,49 @@
         <div class="hero__inner">
           <p class="eyebrow">
             <span class="eyebrow__dot" aria-hidden="true"></span>
-            <span>STANDALONE FINTECH WEBAPPS • เริ่มต้น 49฿</span>
+            <span>STANDALONE WEBAPPS • เริ่มต้น 49฿ / 30 วัน</span>
           </p>
 
           <h1 class="hero__title" id="hero-title">
             <span class="hero__brand-line">bankprompt<span class="hero__brand-dot">.</span></span>
-            เริ่ม Track เงินและดูพอร์ตหุ้น ให้ชัดจบในจอเดียว
+            เริ่ม Track เงินและดูพอร์ตลงทุน ให้ชัดจบในจอเดียว
           </h1>
 
           <p class="hero__subtitle">
-            เว็บแอปการเงินแบบแยกอิสระสำหรับคนที่อยากเริ่ม Tracking เงินและเจ้าของร้าน เห็นเงินสด เงินโอน รายจ่าย และพอร์ตหุ้นรายตัวครบในหน้าเดียว เก็บข้อมูลบน Google Drive / OneDrive ส่วนตัว ไม่ต้องโหลดแอป ไม่ผูกบัตร
+            เว็บแอปการเงินแบบแยกอิสระ (Standalone) สำหรับคนที่อยากเริ่ม Tracking เงินและเจ้าของร้าน เห็นยอดเงิน รายรับ-รายจ่าย สัดส่วนหมวดหมู่ และพอร์ตหุ้นรายตัวครบในหน้าเดียว เก็บข้อมูลบน Google Drive / OneDrive ส่วนตัว ไม่ต้องโหลดแอป ไม่ผูกบัตร
           </p>
 
           <div class="hero__actions">
             <a href="#packages" class="btn btn--primary btn--lg">
               เริ่มใช้ Track &amp; Invest (49฿)
             </a>
-            <a href="#contact" class="btn-link" data-open-contact>
-              คุยกับผู้สร้าง →
-            </a>
+            <button type="button" class="btn-link" data-open-contact>
+              ทักคุยผู้สร้าง →
+            </button>
           </div>
 
           <ul class="hero__trust" aria-label="จุดเด่นสำคัญ">
             <li>ข้อมูลอยู่บน Drive คุณ 100%</li>
-            <li>เชื่อม Google Sheets / Finance</li>
+            <li>เชื่อม Google Sheets / Google Finance</li>
             <li>เติมวันผ่าน PromptPay ไม่ตัดบัตร</li>
           </ul>
         </div>
 
-        <!-- Hero Right: Dribbble-Style Fintech Bento Preview (ต่อยอดจาก OJBANK) -->
-        <aside class="bento-preview" aria-label="ตัวอย่างหน้าจอแอป Track & Invest ต่อยอดจาก OJBANK">
+        <!-- Hero Right: Dark Fintech App Preview (2 Switchable Views) -->
+        <aside class="bento-preview" aria-label="ตัวอย่างหน้าจอแอป Track & Invest">
           <div class="bento-preview__header">
             <div class="bento-preview__title-group">
               <span class="bento-preview__app">Track &amp; Invest</span>
-              <span class="bento-preview__sub">OJBANK Core • Drive Sync</span>
+              <span class="bento-preview__sub">Google Sheets • Drive Sync</span>
             </div>
             <span class="bento-preview__sync">
               <span class="bento-preview__sync-dot" aria-hidden="true"></span>
-              Google Sheets
+              อัปเดตสด
             </span>
           </div>
 
-          <!-- Interactive Preview Tabs -->
-          <div class="bento-tabs" role="tablist" aria-label="สลับมุมมองตัวอย่างแอป">
+          <!-- 2 Main View Switcher -->
+          <div class="bento-tabs" role="tablist" aria-label="สลับมุมมองตัวอย่างหน้าจอ">
             <button
               type="button"
               class="bento-tab is-active"
@@ -101,7 +101,7 @@
               id="preview-tab-overview"
               data-preview-tab="overview"
             >
-              ภาพรวม
+              ภาพรวมการเงิน
             </button>
             <button
               type="button"
@@ -112,22 +112,11 @@
               id="preview-tab-portfolio"
               data-preview-tab="portfolio"
             >
-              พอร์ตหุ้น
-            </button>
-            <button
-              type="button"
-              class="bento-tab"
-              role="tab"
-              aria-selected="false"
-              aria-controls="preview-panel-ledger"
-              id="preview-tab-ledger"
-              data-preview-tab="ledger"
-            >
-              บันทึกล่าสุด
+              พอร์ตการลงทุน
             </button>
           </div>
 
-          <!-- Panel 1: Overview Bento Grid -->
+          <!-- VIEW 1: ภาพรวมการเงิน & หมวดหมู่ -->
           <div
             class="bento-panel"
             id="preview-panel-overview"
@@ -135,92 +124,86 @@
             aria-labelledby="preview-tab-overview"
             data-preview-panel="overview"
           >
-            <div class="bento-row-2">
-              <!-- Cash & Transfer Tile -->
+            <!-- 4 KPI Summary Cards -->
+            <div class="kpi-grid-2">
               <div class="bento-tile">
-                <span class="bento-label">เงินสด / เงินโอน</span>
-                <strong class="bento-kpi">14,300 ฿</strong>
-                <div class="bento-splits">
-                  <span class="bento-chip">โอน <strong>12,450</strong></span>
-                  <span class="bento-chip">สด <strong>1,850</strong></span>
-                </div>
+                <span class="bento-label">ยอดเงินคงเหลือ</span>
+                <strong class="bento-kpi">฿14,300</strong>
+                <span class="bento-meta">โอน 12,450 • สด 1,850</span>
               </div>
 
-              <!-- Monthly Spend Tile -->
+              <div class="bento-tile">
+                <span class="bento-label">รายรับเดือนนี้</span>
+                <strong class="bento-kpi bento-kpi--green">+฿18,500</strong>
+                <span class="bento-meta">เงินเดือน &amp; งานเสริม</span>
+              </div>
+
               <div class="bento-tile">
                 <span class="bento-label">รายจ่ายเดือนนี้</span>
-                <strong class="bento-kpi bento-kpi--red">-3,150 ฿</strong>
-                <div class="bento-bar" aria-hidden="true">
-                  <span class="bento-bar__seg bento-bar__seg--food" style="width: 48%"></span>
-                  <span class="bento-bar__seg bento-bar__seg--move" style="width: 27%"></span>
-                  <span class="bento-bar__seg bento-bar__seg--other" style="width: 25%"></span>
-                </div>
-                <span class="bento-caption">อาหาร 48% • เดินทาง 27% • อื่นๆ 25%</span>
+                <strong class="bento-kpi bento-kpi--red">-฿6,420</strong>
+                <span class="bento-meta">4 หมวดหมู่หลัก</span>
+              </div>
+
+              <div class="bento-tile bento-tile--gold">
+                <span class="bento-label">กระแสเงินสดสุทธิ</span>
+                <strong class="bento-kpi bento-kpi--gold">+฿12,080</strong>
+                <span class="bento-meta">ออมได้ 65.3%</span>
               </div>
             </div>
 
-            <!-- Portfolio Bento Card (Google Finance Sync) -->
-            <div class="bento-tile bento-tile--portfolio">
+            <!-- Category Breakdown (%) Donut + Bars -->
+            <div class="bento-tile bento-tile--chart">
               <div class="bento-tile__head">
-                <div>
-                  <span class="bento-label">พอร์ตหุ้นรายตัว • GOOGLE FINANCE</span>
-                </div>
-                <span class="bento-pill bento-pill--green">+14.57%</span>
+                <span class="bento-label">สัดส่วนรายจ่าย • Category Breakdown (%)</span>
+                <span class="bento-pill bento-pill--gold">฿6,420</span>
               </div>
 
-              <div class="portfolio-kpis">
-                <div class="portfolio-kpi">
-                  <span class="portfolio-kpi__label">รวมพอร์ต</span>
-                  <strong class="portfolio-kpi__val">42,850 ฿</strong>
-                </div>
-                <div class="portfolio-kpi">
-                  <span class="portfolio-kpi__label">ต้นทุน</span>
-                  <strong class="portfolio-kpi__val portfolio-kpi__val--muted">37,400 ฿</strong>
-                </div>
-                <div class="portfolio-kpi">
-                  <span class="portfolio-kpi__label">กำไร/ขาดทุน</span>
-                  <strong class="portfolio-kpi__val portfolio-kpi__val--green">+5,450 ฿</strong>
-                </div>
-              </div>
-
-              <div class="stock-list" aria-label="รายการหุ้นในพอร์ตตัวอย่าง">
-                <div class="stock-row">
-                  <div class="stock-row__left">
-                    <span class="stock-ticker">NVDA</span>
-                    <span class="stock-cost">ทุน 15,200 ฿</span>
-                  </div>
-                  <div class="stock-row__right">
-                    <strong class="stock-val">18,450 ฿</strong>
-                    <span class="stock-pl stock-pl--up">+3,250 (+21.4%)</span>
+              <div class="donut-layout">
+                <div class="donut-chart donut-chart--spend" aria-hidden="true">
+                  <div class="donut-chart__hole">
+                    <span class="donut-chart__sub">รายจ่ายรวม</span>
+                    <strong class="donut-chart__val">100%</strong>
                   </div>
                 </div>
 
-                <div class="stock-row">
-                  <div class="stock-row__left">
-                    <span class="stock-ticker">AAPL</span>
-                    <span class="stock-cost">ทุน 12,800 ฿</span>
+                <div class="cat-list">
+                  <div class="cat-item">
+                    <div class="cat-item__top">
+                      <span class="cat-item__name"><i class="dot dot--gold"></i>อาหารและเครื่องดื่ม</span>
+                      <span class="cat-item__pct">46% • ฿2,950</span>
+                    </div>
+                    <div class="cat-bar"><span style="width: 46%; background: #eab308;"></span></div>
                   </div>
-                  <div class="stock-row__right">
-                    <strong class="stock-val">14,600 ฿</strong>
-                    <span class="stock-pl stock-pl--up">+1,800 (+14.1%)</span>
-                  </div>
-                </div>
 
-                <div class="stock-row">
-                  <div class="stock-row__left">
-                    <span class="stock-ticker">PTT.BK</span>
-                    <span class="stock-cost">ทุน 9,400 ฿</span>
+                  <div class="cat-item">
+                    <div class="cat-item__top">
+                      <span class="cat-item__name"><i class="dot dot--green"></i>เดินทางและน้ำมัน</span>
+                      <span class="cat-item__pct">26% • ฿1,670</span>
+                    </div>
+                    <div class="cat-bar"><span style="width: 26%; background: #10b981;"></span></div>
                   </div>
-                  <div class="stock-row__right">
-                    <strong class="stock-val">9,800 ฿</strong>
-                    <span class="stock-pl stock-pl--up">+400 (+4.3%)</span>
+
+                  <div class="cat-item">
+                    <div class="cat-item__top">
+                      <span class="cat-item__name"><i class="dot dot--amber"></i>ของใช้และบิล</span>
+                      <span class="cat-item__pct">18% • ฿1,155</span>
+                    </div>
+                    <div class="cat-bar"><span style="width: 18%; background: #f59e0b;"></span></div>
+                  </div>
+
+                  <div class="cat-item">
+                    <div class="cat-item__top">
+                      <span class="cat-item__name"><i class="dot dot--red"></i>อื่นๆ</span>
+                      <span class="cat-item__pct">10% • ฿645</span>
+                    </div>
+                    <div class="cat-bar"><span style="width: 10%; background: #ef4444;"></span></div>
                   </div>
                 </div>
               </div>
             </div>
           </div>
 
-          <!-- Panel 2: Focused Portfolio & Google Finance Formula -->
+          <!-- VIEW 2: พอร์ตการลงทุน -->
           <div
             class="bento-panel"
             id="preview-panel-portfolio"
@@ -229,110 +212,101 @@
             data-preview-panel="portfolio"
             hidden
           >
-            <div class="bento-tile bento-tile--portfolio">
+            <!-- Portfolio KPI Summary Grid -->
+            <div class="kpi-grid-2">
+              <div class="bento-tile">
+                <span class="bento-label">เปลี่ยนแปลงรายวัน</span>
+                <strong class="bento-kpi bento-kpi--green">+฿420</strong>
+                <span class="bento-meta bento-meta--green">+0.99% วันนี้</span>
+              </div>
+
+              <div class="bento-tile">
+                <span class="bento-label">กำไร / ขาดทุน</span>
+                <strong class="bento-kpi bento-kpi--green">+฿5,450</strong>
+                <span class="bento-meta">ต้นทุน ฿37,400</span>
+              </div>
+            </div>
+
+            <div class="kpi-grid-3">
+              <div class="bento-tile bento-tile--compact bento-tile--gold">
+                <span class="bento-label">เงินลงทุนรวม</span>
+                <strong class="bento-kpi bento-kpi--sm bento-kpi--gold">฿42,850</strong>
+              </div>
+
+              <div class="bento-tile bento-tile--compact">
+                <span class="bento-label">ผลตอบแทนเริ่มต้น</span>
+                <strong class="bento-kpi bento-kpi--sm bento-kpi--green">+14.57%</strong>
+              </div>
+
+              <div class="bento-tile bento-tile--compact">
+                <span class="bento-label">อัตราแลกเปลี่ยน</span>
+                <strong class="bento-kpi bento-kpi--sm">34.25 ฿/USD</strong>
+              </div>
+            </div>
+
+            <!-- Asset Allocation Donut + Individual Assets -->
+            <div class="bento-tile bento-tile--chart">
               <div class="bento-tile__head">
-                <span class="bento-label">มูลค่าพอร์ตอัปเดตอัตโนมัติ</span>
-                <span class="bento-pill bento-pill--yellow">Drive Sheet</span>
+                <span class="bento-label">Asset Allocation • พอร์ตสินทรัพย์รายตัว</span>
+                <span class="bento-pill bento-pill--green">Google Finance</span>
               </div>
-              <div class="portfolio-hero-num">
-                <strong class="bento-kpi bento-kpi--lg">42,850 ฿</strong>
-                <span class="stock-pl stock-pl--up">+5,450 ฿ (+14.57%)</span>
-              </div>
-              <div class="formula-strip">
-                <code>=GOOGLEFINANCE("NASDAQ:NVDA","price")</code>
-              </div>
-              <div class="stock-list">
-                <div class="stock-row">
-                  <div class="stock-row__left">
-                    <span class="stock-ticker">NVDA</span>
-                    <span class="stock-cost">ต้นทุน 15,200 ฿ • 43% พอร์ต</span>
-                  </div>
-                  <div class="stock-row__right">
-                    <strong class="stock-val">18,450 ฿</strong>
-                    <span class="stock-pl stock-pl--up">+3,250 ฿</span>
+
+              <div class="donut-layout">
+                <div class="donut-chart donut-chart--alloc" aria-hidden="true">
+                  <div class="donut-chart__hole">
+                    <span class="donut-chart__sub">พอร์ตรวม</span>
+                    <strong class="donut-chart__val">3 ตัว</strong>
                   </div>
                 </div>
-                <div class="stock-row">
-                  <div class="stock-row__left">
-                    <span class="stock-ticker">AAPL</span>
-                    <span class="stock-cost">ต้นทุน 12,800 ฿ • 34% พอร์ต</span>
+
+                <div class="asset-list">
+                  <div class="asset-row">
+                    <div class="asset-row__left">
+                      <span class="asset-ticker"><i class="dot dot--gold"></i>NVDA</span>
+                      <span class="asset-sub">43% • ทุน ฿15,200</span>
+                    </div>
+                    <div class="asset-row__right">
+                      <strong class="asset-val">฿18,450</strong>
+                      <span class="asset-pl asset-pl--up">+฿3,250 (+21.4%)</span>
+                    </div>
                   </div>
-                  <div class="stock-row__right">
-                    <strong class="stock-val">14,600 ฿</strong>
-                    <span class="stock-pl stock-pl--up">+1,800 ฿</span>
+
+                  <div class="asset-row">
+                    <div class="asset-row__left">
+                      <span class="asset-ticker"><i class="dot dot--green"></i>AAPL</span>
+                      <span class="asset-sub">34% • ทุน ฿12,800</span>
+                    </div>
+                    <div class="asset-row__right">
+                      <strong class="asset-val">฿14,600</strong>
+                      <span class="asset-pl asset-pl--up">+฿1,800 (+14.1%)</span>
+                    </div>
                   </div>
-                </div>
-                <div class="stock-row">
-                  <div class="stock-row__left">
-                    <span class="stock-ticker">PTT.BK</span>
-                    <span class="stock-cost">ต้นทุน 9,400 ฿ • 23% พอร์ต</span>
-                  </div>
-                  <div class="stock-row__right">
-                    <strong class="stock-val">9,800 ฿</strong>
-                    <span class="stock-pl stock-pl--up">+400 ฿</span>
+
+                  <div class="asset-row">
+                    <div class="asset-row__left">
+                      <span class="asset-ticker"><i class="dot dot--amber"></i>PTT.BK</span>
+                      <span class="asset-sub">23% • ทุน ฿9,400</span>
+                    </div>
+                    <div class="asset-row__right">
+                      <strong class="asset-val">฿9,800</strong>
+                      <span class="asset-pl asset-pl--up">+฿400 (+4.3%)</span>
+                    </div>
                   </div>
                 </div>
               </div>
             </div>
           </div>
 
-          <!-- Panel 3: Recent Cash & Transfer Ledger -->
-          <div
-            class="bento-panel"
-            id="preview-panel-ledger"
-            role="tabpanel"
-            aria-labelledby="preview-tab-ledger"
-            data-preview-panel="ledger"
-            hidden
-          >
-            <div class="bento-tile">
-              <div class="bento-tile__head">
-                <span class="bento-label">รายการรับ-จ่ายล่าสุด (เงินสด / เงินโอน)</span>
-                <span class="bento-pill">วันนี้</span>
-              </div>
-              <div class="ledger-list">
-                <div class="ledger-row">
-                  <div class="ledger-row__left">
-                    <strong class="ledger-title">อาหารกลางวัน &amp; กาแฟ</strong>
-                    <span class="ledger-meta">เงินโอน • หมวดอาหาร</span>
-                  </div>
-                  <strong class="ledger-amt ledger-amt--red">-165 ฿</strong>
-                </div>
-                <div class="ledger-row">
-                  <div class="ledger-row__left">
-                    <strong class="ledger-title">รับโอนงานเสริม</strong>
-                    <span class="ledger-meta">เงินโอน • รายรับ</span>
-                  </div>
-                  <strong class="ledger-amt ledger-amt--green">+4,500 ฿</strong>
-                </div>
-                <div class="ledger-row">
-                  <div class="ledger-row__left">
-                    <strong class="ledger-title">เติมน้ำมัน / เดินทาง</strong>
-                    <span class="ledger-meta">เงินโอน • หมวดเดินทาง</span>
-                  </div>
-                  <strong class="ledger-amt ledger-amt--red">-800 ฿</strong>
-                </div>
-                <div class="ledger-row">
-                  <div class="ledger-row__left">
-                    <strong class="ledger-title">ซื้อของใช้ประจำวัน</strong>
-                    <span class="ledger-meta">เงินสด • หมวดอื่นๆ</span>
-                  </div>
-                  <strong class="ledger-amt ledger-amt--red">-240 ฿</strong>
-                </div>
-              </div>
-            </div>
-          </div>
-
-          <div class="bento-preview__footer">
-            <span class="bento-preview__drive-note">เชื่อมข้อมูลผ่าน Google Sheets ใน Drive ของคุณ</span>
+          <!-- Realistic App Bottom Action Button -->
+          <div class="bento-preview__bottom">
             <button
               type="button"
-              class="bento-preview__cta"
+              class="bento-add-btn"
               data-open-payment
               data-app-name="Track & Invest"
               data-price="49.00"
             >
-              ลองใช้จริง 49฿ →
+              + บันทึกรายการใหม่
             </button>
           </div>
         </aside>
@@ -346,14 +320,14 @@
           <span class="section__kicker">STANDALONE APPS • แยกอิสระตามการใช้งาน</span>
           <h2 class="section__title" id="packages-title">เลือกแพ็กเกจที่ตรงกับเป้าหมายของคุณ</h2>
           <p class="section__desc">
-            ทุกแพ็กเกจเป็นเว็บแอปแยกอิสระ ไม่บังคับผูกแพ็กเกจซ้อนกัน เริ่มจากตัวที่พร้อมใช้ได้ทันทีวันนี้
+            ทุกแพ็กเกจเป็นเว็บแอปแยกอิสระ (Standalone) สำหรับคนที่อยากเริ่ม Tracking เงินและเจ้าของร้าน ไม่บังคับผูกแพ็กเกจซ้อนกัน
           </p>
         </div>
 
         <!-- Bento Highlights Strip -->
         <div class="highlights-bar" aria-label="จุดเด่นหลัก">
           <div class="highlight-card">
-            <span class="highlight-card__label">01 / YOUR OWN CLOUD</span>
+            <span class="highlight-card__label">01 / YOUR OWN DRIVE</span>
             <p class="highlight-card__text">
               <strong>Google Drive / OneDrive ส่วนตัว</strong> — เชื่อม Google Sheets และ Google Finance ในไฟล์ของคุณเอง ข้อมูลอยู่กับคุณ 100%
             </p>
@@ -388,8 +362,8 @@
             </div>
 
             <ul class="pkg-features">
-              <li>บันทึกยอดเงินสด/เงินโอน และรายรับ-รายจ่ายประจำวันในไม่กี่วินาที</li>
-              <li>ติดตามพอร์ตหุ้นและสินทรัพย์รายตัว (ต้นทุน กำไร/ขาดทุน รวมพอร์ต) ผ่าน Google Sheets / Google Finance</li>
+              <li>บันทึกยอดเงินสด/เงินโอน รายรับ-รายจ่าย กระแสเงินสดสุทธิ และสัดส่วนหมวดหมู่ (%)</li>
+              <li>ติดตามพอร์ตลงทุนรายตัว (เปลี่ยนแปลงรายวัน กำไร/ขาดทุน ผลตอบแทนรวม และ Asset Allocation)</li>
               <li>เก็บข้อมูลบน Google Drive / OneDrive ส่วนตัว 100% (ไม่ยึดข้อมูลเมื่อหมดอายุ)</li>
               <li>ปักหมุดลงหน้าจอมือถือ (Add to Home Screen) เปิดใช้งานได้เหมือนแอปจริง</li>
             </ul>
@@ -562,11 +536,11 @@
               aria-controls="faq-panel-4"
               id="faq-btn-4"
             >
-              <span>Track &amp; Invest (49฿) ดูพอร์ตหุ้นยังไง?</span>
+              <span>Track &amp; Invest (49฿) ดูพอร์ตลงทุนยังไง?</span>
               <span class="faq-icon" aria-hidden="true"></span>
             </button>
             <div class="faq-panel" id="faq-panel-4" role="region" aria-labelledby="faq-btn-4" hidden>
-              <p>ตัวแอปเชื่อมข้อมูลผ่าน Google Sheets และฟังก์ชัน Google Finance ใน Drive ของคุณเอง ทำให้เห็นต้นทุน กำไร/ขาดทุน และมูลค่ารวมพอร์ตรายตัว ควบคู่กับยอดเงินสด เงินโอน และรายจ่ายประจำวันในหน้าเดียวครับ</p>
+              <p>ตัวแอปเชื่อมข้อมูลผ่าน Google Sheets และฟังก์ชัน Google Finance ใน Drive ของคุณเอง ทำให้เห็นการเปลี่ยนแปลงรายวัน กำไร/ขาดทุน เงินลงทุนรวม อัตราแลกเปลี่ยน และสัดส่วน Asset Allocation ควบคู่กับรายรับ-รายจ่ายในหน้าเดียวครับ</p>
             </div>
           </div>
 
@@ -602,18 +576,18 @@
             <span class="brand__text">bankprompt<span class="brand__accent">.</span></span>
           </a>
           <p class="footer__tagline">
-            เครื่องมือจัดการเงิน พอร์ตหุ้น และร้านค้าแบบแยกอิสระ — จบในมือ ข้อมูลอยู่บน Drive คุณ 100%
+            เครื่องมือจัดการเงิน พอร์ตลงทุน และร้านค้าแบบแยกอิสระ — จบในมือ ข้อมูลอยู่บน Drive คุณ 100%
           </p>
         </div>
 
         <div class="footer__cta-col">
-          <p class="footer__cta-label">เริ่มใช้งาน Track &amp; Invest หรือทักคุยกับผู้สร้างโดยตรง</p>
+          <p class="footer__cta-label">เริ่มใช้งาน Track &amp; Invest หรือสอบถามเพิ่มเติมโดยตรง</p>
           <div class="footer__actions">
             <a href="#packages" class="btn btn--primary">
               ดูแพ็กเกจทั้งหมด
             </a>
             <button type="button" class="btn btn--inverse-outline" data-open-contact>
-              คุยกับผู้สร้าง
+              ติดต่อผู้สร้าง
             </button>
           </div>
         </div>
@@ -695,7 +669,7 @@
         <!-- PromptPay Account Info -->
         <div class="account-box">
           <div class="account-box__info">
-            <span class="mono-label">PROMPTPAY • KASIKORNBANK</span>
+            <span class="mono-label">PROMPTPAY • ธนาคารกสิกรไทย</span>
             <p class="account-box__text">
               พร้อมเพย์ (PromptPay): <strong>064-723-8802</strong> • ธนาคารกสิกรไทย
             </p>
@@ -764,23 +738,23 @@
     </div>
   </div>
 
-  <!-- Contact Modal (Direct Email) -->
+  <!-- Contact Modal (Natural Thai Copy) -->
   <div class="modal" id="contact-modal" role="dialog" aria-modal="true" aria-labelledby="contact-modal-title" hidden>
     <div class="modal__backdrop" data-close-contact></div>
     <div class="modal__box">
       <div class="modal__head">
         <div>
-          <span class="mono-label">DIRECT CONTACT • EMAIL</span>
-          <h2 class="modal__title" id="contact-modal-title">คุยกับผู้สร้าง</h2>
+          <span class="contact-kicker">ช่องทางติดต่อโดยตรง</span>
+          <h2 class="modal__title" id="contact-modal-title">ติดต่อผู้สร้าง</h2>
         </div>
         <button type="button" class="modal__close" aria-label="ปิดหน้าต่าง" data-close-contact>&times;</button>
       </div>
       <p class="modal__desc">
-        สอบถามเกี่ยวกับ Track &amp; Invest (49฿), Solo Shop (199฿), Team &amp; Scale หรือแจ้งความต้องการเพิ่มเติมได้โดยตรงทางอีเมลด้านล่างครับ
+        สอบถามการใช้งาน Track &amp; Invest (49฿), Solo Shop (199฿), Team &amp; Scale หรือแนะนำฟีเจอร์ที่อยากใช้ ส่งอีเมลมาคุยกันได้โดยตรงเลยครับ
       </p>
 
       <div class="contact-email-box">
-        <span class="mono-label">EMAIL ADDRESS</span>
+        <span class="contact-email-box__label">อีเมลสำหรับติดต่อ</span>
         <strong class="contact-email-box__value">Thaweesak.prom@gmail.com</strong>
       </div>
 
@@ -789,7 +763,7 @@
           href="mailto:Thaweesak.prom@gmail.com?subject=สอบถามเกี่ยวกับ%20bankprompt"
           class="btn btn--primary btn--full"
         >
-          ส่งอีเมลทันที
+          เปิดแอปอีเมล
         </a>
         <button type="button" class="btn btn--outline btn--full" id="copy-email-btn">
           คัดลอกอีเมล
