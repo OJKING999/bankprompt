@@ -1,12 +1,12 @@
 <!DOCTYPE html>
-<html lang="th">
+<html lang="en">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>bankprompt. — เครื่องมือ Track เงิน พอร์ตหุ้น และร้านค้า จบในมือคุณ</title>
+  <title>bankprompt. — Standalone Finance &amp; Portfolio Web Apps</title>
   <meta
     name="description"
-    content="bankprompt. เว็บแอปการเงินแบบแยกอิสระ (Standalone) สำหรับคนที่อยากเริ่ม Tracking เงิน ดูพอร์ตลงทุน และเจ้าของร้าน เปิดใช้งานแล้ว: Track & Invest ราคาปกติ 99 บาท ลดพิเศษเหลือ 49 บาท / 30 วัน ถึงสิ้นปีหน้า (31 ธ.ค. 2569 / 2027) ข้อมูลอยู่บน Google Drive / OneDrive ของคุณ 100%"
+    content="bankprompt. is a collection of standalone web apps designed to make daily life and money management effortless. Start with Track & Invest: regular 99฿, promo 49฿ / 30 days until 31 Dec 2026 / 2027."
   />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -20,22 +20,36 @@
   <!-- Top Bar -->
   <header class="topbar" id="top">
     <div class="container topbar__inner">
-      <a href="#top" class="brand" aria-label="หน้าแรก bankprompt.">
+      <a href="#top" class="brand" aria-label="bankprompt. Home" data-i18n-aria="brand_home_aria">
         <span class="brand__mark" aria-hidden="true">
           <span class="brand__dot"></span>
         </span>
         <span class="brand__text">bankprompt<span class="brand__accent">.</span></span>
       </a>
 
-      <nav class="topbar__nav" aria-label="เมนูหลัก">
-        <a href="#packages">แพ็กเกจ</a>
-        <a href="#how-it-works">วิธีเริ่มใช้</a>
-        <a href="#faq">คำถามที่พบบ่อย</a>
+      <nav class="topbar__nav" aria-label="Main navigation" data-i18n-aria="nav_aria">
+        <a href="#packages" data-i18n="nav_packages">Packages</a>
+        <a href="#how-it-works" data-i18n="nav_how">How it works</a>
+        <a href="#faq" data-i18n="nav_faq">FAQ</a>
       </nav>
 
       <div class="topbar__actions">
-        <a href="#packages" class="btn btn--primary btn--sm">
-          เริ่มใช้ 49฿
+        <button
+          type="button"
+          class="lang-toggle"
+          id="lang-toggle"
+          aria-label="Switch language to Thai"
+        >
+          <svg class="lang-toggle__icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="10"></circle>
+            <path d="M2 12h20"></path>
+            <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path>
+          </svg>
+          <span class="lang-toggle__code" id="lang-toggle-code">EN</span>
+        </button>
+
+        <a href="#packages" class="btn btn--primary btn--sm" data-i18n="nav_cta">
+          Start 49฿
         </a>
       </div>
     </div>
@@ -49,36 +63,35 @@
         <div class="hero__inner">
           <p class="eyebrow">
             <span class="eyebrow__dot" aria-hidden="true"></span>
-            <span>STANDALONE WEBAPPS • เริ่มต้น 49฿ / 30 วัน</span>
+            <span data-i18n="hero_eyebrow">STANDALONE WEBAPPS • FROM 49฿ / 30 DAYS</span>
           </p>
 
           <h1 class="hero__title" id="hero-title">
             <span class="hero__brand-line">bankprompt<span class="hero__brand-dot">.</span></span>
-            เริ่ม Track เงินและดูพอร์ตลงทุน ให้ชัดจบในจอเดียว
+            <span data-i18n="hero_headline">Track your money &amp; portfolio clearly in one screen</span>
           </h1>
 
-          <p class="hero__subtitle">
-            เว็บแอปการเงินแบบแยกอิสระ สำหรับคนที่อยากเริ่ม Tracking เงินและเจ้าของร้าน
-          </p>
-
-          <ul class="hero__points" aria-label="จุดเด่นสำคัญ">
-            <li>เห็นยอดเงิน รายจ่าย และพอร์ตหุ้นรายตัวครบในจอเดียว</li>
-            <li>เก็บข้อมูลบน Google Drive / OneDrive ส่วนตัว 100%</li>
-            <li>ไม่ต้องโหลดแอป ไม่ผูกบัตร เติมวันผ่าน PromptPay</li>
-          </ul>
+          <div class="hero__intro">
+            <p class="hero__subtitle" data-i18n-html="hero_intro_1">
+              <strong>bankprompt<span class="hero__brand-dot">.</span></strong> is a collection of standalone web apps designed to make your daily life and money management effortless.
+            </p>
+            <p class="hero__lead" data-i18n="hero_intro_2">
+              Launching with our first product to track income, expenses, and investment portfolios — simple, clear, all in one screen. Runs smoothly on both mobile and desktop, with your data stored in your own Drive.
+            </p>
+          </div>
 
           <div class="hero__actions">
-            <a href="#packages" class="btn btn--primary btn--lg">
-              เริ่มใช้ Track &amp; Invest (49฿)
+            <a href="#packages" class="btn btn--primary btn--lg" data-i18n="hero_cta">
+              Start Track &amp; Invest (49฿)
             </a>
-            <button type="button" class="btn-link" data-open-contact>
-              ทักคุยผู้สร้าง →
+            <button type="button" class="btn-link" data-open-contact data-i18n="hero_contact">
+              Contact Creator →
             </button>
           </div>
         </div>
 
         <!-- Hero Right: Dark Fintech App Preview (2 Switchable Views) -->
-        <aside class="bento-preview" aria-label="ตัวอย่างหน้าจอแอป Track & Invest">
+        <aside class="bento-preview" aria-label="Track & Invest App Preview" data-i18n-aria="preview_aria">
           <div class="bento-preview__header">
             <div class="bento-preview__title-group">
               <span class="bento-preview__app">Track &amp; Invest</span>
@@ -86,12 +99,12 @@
             </div>
             <span class="bento-preview__sync">
               <span class="bento-preview__sync-dot" aria-hidden="true"></span>
-              ซิงก์ Drive &amp; Sheets
+              <span data-i18n="preview_sync">Drive &amp; Sheets Sync</span>
             </span>
           </div>
 
           <!-- 2 Main View Switcher -->
-          <div class="bento-tabs" role="tablist" aria-label="สลับมุมมองตัวอย่างหน้าจอ">
+          <div class="bento-tabs" role="tablist" aria-label="Switch preview views" data-i18n-aria="preview_tabs_aria">
             <button
               type="button"
               class="bento-tab is-active"
@@ -100,8 +113,9 @@
               aria-controls="preview-panel-overview"
               id="preview-tab-overview"
               data-preview-tab="overview"
+              data-i18n="preview_tab_overview"
             >
-              ภาพรวมการเงิน
+              Financial Overview
             </button>
             <button
               type="button"
@@ -111,12 +125,13 @@
               aria-controls="preview-panel-portfolio"
               id="preview-tab-portfolio"
               data-preview-tab="portfolio"
+              data-i18n="preview_tab_portfolio"
             >
-              พอร์ตการลงทุน
+              Investment Portfolio
             </button>
           </div>
 
-          <!-- VIEW 1: ภาพรวมการเงิน & หมวดหมู่ -->
+          <!-- VIEW 1: Financial Overview & Categories -->
           <div
             class="bento-panel"
             id="preview-panel-overview"
@@ -127,41 +142,41 @@
             <!-- 4 KPI Summary Cards -->
             <div class="kpi-grid-2">
               <div class="bento-tile">
-                <span class="bento-label">ยอดเงินคงเหลือ</span>
+                <span class="bento-label" data-i18n="kpi_balance_label">Total Balance</span>
                 <strong class="bento-kpi">฿14,300</strong>
-                <span class="bento-meta">โอน 12,450 • สด 1,850</span>
+                <span class="bento-meta" data-i18n="kpi_balance_meta">Bank 12,450 • Cash 1,850</span>
               </div>
 
               <div class="bento-tile">
-                <span class="bento-label">รายรับเดือนนี้</span>
+                <span class="bento-label" data-i18n="kpi_income_label">Monthly Income</span>
                 <strong class="bento-kpi bento-kpi--green">+฿18,500</strong>
-                <span class="bento-meta">เงินเดือน &amp; งานเสริม</span>
+                <span class="bento-meta" data-i18n="kpi_income_meta">Salary &amp; Side Income</span>
               </div>
 
               <div class="bento-tile">
-                <span class="bento-label">รายจ่ายเดือนนี้</span>
+                <span class="bento-label" data-i18n="kpi_spend_label">Monthly Spend</span>
                 <strong class="bento-kpi bento-kpi--red">-฿6,420</strong>
-                <span class="bento-meta">4 หมวดหมู่หลัก</span>
+                <span class="bento-meta" data-i18n="kpi_spend_meta">4 Main Categories</span>
               </div>
 
               <div class="bento-tile bento-tile--gold">
-                <span class="bento-label">กระแสเงินสดสุทธิ</span>
+                <span class="bento-label" data-i18n="kpi_net_label">Net Cashflow</span>
                 <strong class="bento-kpi bento-kpi--gold">+฿12,080</strong>
-                <span class="bento-meta">ออมได้ 65.3%</span>
+                <span class="bento-meta" data-i18n="kpi_net_meta">Saved 65.3%</span>
               </div>
             </div>
 
             <!-- Category Breakdown (%) Donut + Bars -->
             <div class="bento-tile bento-tile--chart">
               <div class="bento-tile__head">
-                <span class="bento-label">สัดส่วนรายจ่าย • Category Breakdown (%)</span>
+                <span class="bento-label" data-i18n="cat_title">Category Breakdown (%)</span>
                 <span class="bento-pill bento-pill--gold">฿6,420</span>
               </div>
 
               <div class="donut-layout">
                 <div class="donut-chart donut-chart--spend" aria-hidden="true">
                   <div class="donut-chart__hole">
-                    <span class="donut-chart__sub">รายจ่ายรวม</span>
+                    <span class="donut-chart__sub" data-i18n="cat_total_label">Total Spend</span>
                     <strong class="donut-chart__val">100%</strong>
                   </div>
                 </div>
@@ -169,7 +184,7 @@
                 <div class="cat-list">
                   <div class="cat-item">
                     <div class="cat-item__top">
-                      <span class="cat-item__name"><i class="dot dot--gold"></i>อาหารและเครื่องดื่ม</span>
+                      <span class="cat-item__name"><i class="dot dot--gold"></i><span data-i18n="cat_food">Food &amp; Drinks</span></span>
                       <span class="cat-item__pct">46% • ฿2,950</span>
                     </div>
                     <div class="cat-bar"><span style="width: 46%; background: #eab308;"></span></div>
@@ -177,7 +192,7 @@
 
                   <div class="cat-item">
                     <div class="cat-item__top">
-                      <span class="cat-item__name"><i class="dot dot--green"></i>เดินทางและน้ำมัน</span>
+                      <span class="cat-item__name"><i class="dot dot--green"></i><span data-i18n="cat_transport">Transport &amp; Fuel</span></span>
                       <span class="cat-item__pct">26% • ฿1,670</span>
                     </div>
                     <div class="cat-bar"><span style="width: 26%; background: #10b981;"></span></div>
@@ -185,7 +200,7 @@
 
                   <div class="cat-item">
                     <div class="cat-item__top">
-                      <span class="cat-item__name"><i class="dot dot--amber"></i>ของใช้และบิล</span>
+                      <span class="cat-item__name"><i class="dot dot--amber"></i><span data-i18n="cat_bills">Essentials &amp; Bills</span></span>
                       <span class="cat-item__pct">18% • ฿1,155</span>
                     </div>
                     <div class="cat-bar"><span style="width: 18%; background: #f59e0b;"></span></div>
@@ -193,7 +208,7 @@
 
                   <div class="cat-item">
                     <div class="cat-item__top">
-                      <span class="cat-item__name"><i class="dot dot--red"></i>อื่นๆ</span>
+                      <span class="cat-item__name"><i class="dot dot--red"></i><span data-i18n="cat_other">Others</span></span>
                       <span class="cat-item__pct">10% • ฿645</span>
                     </div>
                     <div class="cat-bar"><span style="width: 10%; background: #ef4444;"></span></div>
@@ -203,7 +218,7 @@
             </div>
           </div>
 
-          <!-- VIEW 2: พอร์ตการลงทุน -->
+          <!-- VIEW 2: Investment Portfolio -->
           <div
             class="bento-panel"
             id="preview-panel-portfolio"
@@ -215,31 +230,31 @@
             <!-- Portfolio KPI Summary Grid -->
             <div class="kpi-grid-2">
               <div class="bento-tile">
-                <span class="bento-label">เปลี่ยนแปลงรายวัน</span>
+                <span class="bento-label" data-i18n="port_daily_label">Daily Change</span>
                 <strong class="bento-kpi bento-kpi--green">+฿420</strong>
-                <span class="bento-meta bento-meta--green">+0.99% วันนี้</span>
+                <span class="bento-meta bento-meta--green" data-i18n="port_daily_meta">+0.99% Today</span>
               </div>
 
               <div class="bento-tile">
-                <span class="bento-label">กำไร / ขาดทุน</span>
+                <span class="bento-label" data-i18n="port_pl_label">Total P/L</span>
                 <strong class="bento-kpi bento-kpi--green">+฿5,450</strong>
-                <span class="bento-meta">ต้นทุน ฿37,400</span>
+                <span class="bento-meta" data-i18n="port_pl_meta">Cost ฿37,400</span>
               </div>
             </div>
 
             <div class="kpi-grid-3">
               <div class="bento-tile bento-tile--compact bento-tile--gold">
-                <span class="bento-label">เงินลงทุนรวม</span>
+                <span class="bento-label" data-i18n="port_total_label">Total Value</span>
                 <strong class="bento-kpi bento-kpi--sm bento-kpi--gold">฿42,850</strong>
               </div>
 
               <div class="bento-tile bento-tile--compact">
-                <span class="bento-label">ผลตอบแทนเริ่มต้น</span>
+                <span class="bento-label" data-i18n="port_return_label">All-Time Return</span>
                 <strong class="bento-kpi bento-kpi--sm bento-kpi--green">+14.57%</strong>
               </div>
 
               <div class="bento-tile bento-tile--compact">
-                <span class="bento-label">อัตราแลกเปลี่ยน</span>
+                <span class="bento-label" data-i18n="port_fx_label">FX Rate</span>
                 <strong class="bento-kpi bento-kpi--sm">34.25 ฿/USD</strong>
               </div>
             </div>
@@ -247,15 +262,15 @@
             <!-- Asset Allocation Donut + Individual Assets -->
             <div class="bento-tile bento-tile--chart">
               <div class="bento-tile__head">
-                <span class="bento-label">Asset Allocation • พอร์ตสินทรัพย์รายตัว</span>
+                <span class="bento-label" data-i18n="alloc_title">Asset Allocation • Holdings</span>
                 <span class="bento-pill bento-pill--green">Google Finance</span>
               </div>
 
               <div class="donut-layout">
                 <div class="donut-chart donut-chart--alloc" aria-hidden="true">
                   <div class="donut-chart__hole">
-                    <span class="donut-chart__sub">พอร์ตรวม</span>
-                    <strong class="donut-chart__val">3 ตัว</strong>
+                    <span class="donut-chart__sub" data-i18n="alloc_center_sub">Portfolio</span>
+                    <strong class="donut-chart__val" data-i18n="alloc_center_val">3 Assets</strong>
                   </div>
                 </div>
 
@@ -263,7 +278,7 @@
                   <div class="asset-row">
                     <div class="asset-row__left">
                       <span class="asset-ticker"><i class="dot dot--gold"></i>NVDA</span>
-                      <span class="asset-sub">43% • ทุน ฿15,200</span>
+                      <span class="asset-sub" data-i18n="asset_nvda_sub">43% • Cost ฿15,200</span>
                     </div>
                     <div class="asset-row__right">
                       <strong class="asset-val">฿18,450</strong>
@@ -274,7 +289,7 @@
                   <div class="asset-row">
                     <div class="asset-row__left">
                       <span class="asset-ticker"><i class="dot dot--green"></i>AAPL</span>
-                      <span class="asset-sub">34% • ทุน ฿12,800</span>
+                      <span class="asset-sub" data-i18n="asset_aapl_sub">34% • Cost ฿12,800</span>
                     </div>
                     <div class="asset-row__right">
                       <strong class="asset-val">฿14,600</strong>
@@ -285,7 +300,7 @@
                   <div class="asset-row">
                     <div class="asset-row__left">
                       <span class="asset-ticker"><i class="dot dot--amber"></i>PTT.BK</span>
-                      <span class="asset-sub">23% • ทุน ฿9,400</span>
+                      <span class="asset-sub" data-i18n="asset_ptt_sub">23% • Cost ฿9,400</span>
                     </div>
                     <div class="asset-row__right">
                       <strong class="asset-val">฿9,800</strong>
@@ -306,8 +321,9 @@
               data-app-name="Track & Invest"
               data-price="49.00"
               data-regular-price="99.00"
+              data-i18n="preview_add_btn"
             >
-              + บันทึกรายการใหม่
+              + Add Transaction
             </button>
           </div>
         </aside>
@@ -318,25 +334,25 @@
     <section class="section section--packages" id="packages" aria-labelledby="packages-title">
       <div class="container">
         <div class="section__head">
-          <span class="section__kicker">STANDALONE APPS • แยกอิสระตามการใช้งาน</span>
-          <h2 class="section__title" id="packages-title">เลือกแพ็กเกจที่ตรงกับเป้าหมายของคุณ</h2>
-          <p class="section__desc">
-            ทุกแพ็กเกจแยกใช้งานอิสระ ไม่บังคับผูกซ้อนกัน เริ่มจากตัวที่พร้อมใช้ได้ทันที
+          <span class="section__kicker" data-i18n="pkg_kicker">STANDALONE APPS • INDEPENDENT MODULES</span>
+          <h2 class="section__title" id="packages-title" data-i18n="pkg_title">Choose the app that fits your goals</h2>
+          <p class="section__desc" data-i18n="pkg_desc">
+            Every app works independently with no forced bundles. Start with our first live app today.
           </p>
         </div>
 
         <!-- Bento Highlights Strip -->
-        <div class="highlights-bar" aria-label="จุดเด่นหลัก">
+        <div class="highlights-bar" aria-label="Core highlights" data-i18n-aria="highlights_aria">
           <div class="highlight-card">
             <span class="highlight-card__label">01 / YOUR OWN DRIVE</span>
-            <p class="highlight-card__text">
-              <strong>Google Drive / OneDrive ส่วนตัว</strong> — เชื่อม Google Sheets &amp; Google Finance เอง ข้อมูลอยู่กับคุณ 100%
+            <p class="highlight-card__text" data-i18n-html="hl_drive">
+              <strong>Personal Google Drive / OneDrive</strong> — Connect your own Google Sheets &amp; Google Finance. You own 100% of your data.
             </p>
           </div>
           <div class="highlight-card">
             <span class="highlight-card__label">02 / PREPAID 30 DAYS</span>
-            <p class="highlight-card__text">
-              <strong>สแกน PromptPay เติม 30 วันเต็ม</strong> — ไม่ตัดบัตรอัตโนมัติ พร้อมใบเสร็จ (E-Receipt) เข้าอีเมล
+            <p class="highlight-card__text" data-i18n-html="hl_prepaid">
+              <strong>Scan PromptPay for 30 Full Days</strong> — No automatic credit card billing. E-Receipt sent directly to your email.
             </p>
           </div>
         </div>
@@ -347,27 +363,29 @@
           <article class="pkg-card pkg-card--active">
             <div class="pkg-card__top">
               <span class="mono-label mono-label--dark">01 / STANDALONE • ACTIVE</span>
-              <span class="badge badge--yellow">เปิดใช้งานแล้ว</span>
+              <span class="badge badge--yellow" data-i18n="badge_active">Active Now</span>
             </div>
 
             <div class="pkg-card__header">
               <h3 class="pkg-card__name">Track &amp; Invest</h3>
               <div class="pkg-card__price">
-                <s class="pkg-card__regular" aria-label="ราคาปกติ 99 บาท">99฿</s>
+                <s class="pkg-card__regular" aria-label="Regular price 99 THB" data-i18n-aria="pkg1_regular_aria">99฿</s>
                 <span class="pkg-card__amount">49</span>
-                <span class="pkg-card__unit">บาท / 30 วัน</span>
+                <span class="pkg-card__unit" data-i18n="pkg1_unit">THB / 30 Days</span>
               </div>
-              <p class="price-compare">ราคาปกติ 99฿ • ลดพิเศษเหลือ 49฿ ถึงสิ้นปีหน้า (31 ธ.ค. 2569 / 2027) • ไม่มีตัดบัตรอัตโนมัติ</p>
-              <p class="pkg-card__summary">
-                สำหรับคนที่อยากเริ่ม Tracking เงินและดูพอร์ตหุ้นรายตัวในจอเดียว
+              <p class="price-compare" data-i18n="pkg1_promo">
+                Regular 99฿ • Special 49฿ until end of next year (31 Dec 2026 / 2027) • No auto-billing
+              </p>
+              <p class="pkg-card__summary" data-i18n="pkg1_summary">
+                For anyone starting to track personal finances and monitor individual stock holdings in one clear screen.
               </p>
             </div>
 
             <ul class="pkg-features">
-              <li>จดยอดเงินสด/เงินโอน รายรับ-รายจ่าย และสัดส่วนหมวดหมู่ (%)</li>
-              <li>ดูพอร์ตลงทุนรายตัว กำไร/ขาดทุน และ Asset Allocation</li>
-              <li>เก็บข้อมูลบน Google Drive / OneDrive ส่วนตัว 100%</li>
-              <li>ปักหมุดลงหน้าจอมือถือ เปิดใช้งานได้เหมือนแอปจริง</li>
+              <li data-i18n="pkg1_f1">Track cash/bank balances, income, expenses, and category breakdown (%)</li>
+              <li data-i18n="pkg1_f2">Monitor individual investments, P/L, returns, and Asset Allocation</li>
+              <li data-i18n="pkg1_f3">Store 100% of your data in your personal Google Drive / OneDrive</li>
+              <li data-i18n="pkg1_f4">Add to Home Screen on iOS &amp; Android — feels like a native app</li>
             </ul>
 
             <div class="pkg-card__footer">
@@ -378,13 +396,14 @@
                 data-app-name="Track & Invest"
                 data-price="49.00"
                 data-regular-price="99.00"
+                data-i18n="pkg1_cta"
               >
-                สมัครใช้งานโปร 49฿ (ปกติ 99฿)
+                Start Track &amp; Invest — 49฿ (Reg. 99฿)
               </button>
             </div>
           </article>
 
-          <!-- Package 02: Solo Shop (Coming Soon) -->
+          <!-- Package 02: Solo Shop (Coming Soon — No Price Shown) -->
           <article class="pkg-card pkg-card--soon" aria-disabled="true">
             <div class="pkg-card__top">
               <span class="mono-label">02 / STANDALONE</span>
@@ -394,26 +413,25 @@
             <div class="pkg-card__header">
               <h3 class="pkg-card__name">Solo Shop</h3>
               <div class="pkg-card__price">
-                <span class="pkg-card__amount pkg-card__amount--soon">199</span>
-                <span class="pkg-card__unit">บาท / 30 วัน</span>
+                <span class="pkg-card__amount pkg-card__amount--soon" data-i18n="soon_price_label">Coming Soon</span>
               </div>
-              <p class="pkg-card__summary">
-                สำหรับร้านเจ้าของคนเดียว (อาหาร / เสื้อผ้า / ร้านเล็ก) เน้นกดขายไวและแยกเงินร้านชัด
+              <p class="pkg-card__summary" data-i18n="pkg2_summary">
+                Built for solo business owners (food, apparel, small shops) — fast POS checkout, separate shop cashflow, and clear P&amp;L.
               </p>
             </div>
 
             <ul class="pkg-features">
-              <li>POS กดขายไว รับเงินสด-เงินโอน แยกหน้าร้านและออนไลน์</li>
-              <li>แยกเงินร้านไม่ปนเงินส่วนตัว พร้อมจดต้นทุนซื้อของเข้าร้าน</li>
-              <li>สรุปงบกำไรขาดทุน (P&amp;L) และส่งออก Excel / CSV</li>
+              <li data-i18n="pkg2_f1">Fast POS checkout for cash &amp; bank transfers, in-store and online</li>
+              <li data-i18n="pkg2_f2">Keep shop finances separate from personal money with stock purchase logs</li>
+              <li data-i18n="pkg2_f3">Automatic Profit &amp; Loss (P&amp;L) summaries with Excel / CSV export</li>
             </ul>
 
             <div class="pkg-card__footer">
-              <span class="btn btn--disabled btn--full">กำลังพัฒนา — ยังไม่เปิดใช้งาน</span>
+              <span class="btn btn--disabled btn--full" data-i18n="soon_btn">In Development — Coming Soon</span>
             </div>
           </article>
 
-          <!-- Package 03: Team & Scale (Coming Soon) -->
+          <!-- Package 03: Team & Scale (Coming Soon — No Price Shown) -->
           <article class="pkg-card pkg-card--soon" aria-disabled="true">
             <div class="pkg-card__top">
               <span class="mono-label">03 / STANDALONE</span>
@@ -423,21 +441,21 @@
             <div class="pkg-card__header">
               <h3 class="pkg-card__name">Team &amp; Scale</h3>
               <div class="pkg-card__price">
-                <span class="pkg-card__amount pkg-card__amount--soon">เร็วๆ นี้</span>
+                <span class="pkg-card__amount pkg-card__amount--soon" data-i18n="soon_price_label">Coming Soon</span>
               </div>
-              <p class="pkg-card__summary">
-                สำหรับร้านที่มีลูกน้องหรือกำลังขยายระบบ ครบทั้งฝั่งพนักงานและบัญชี
+              <p class="pkg-card__summary" data-i18n="pkg3_summary">
+                For growing shops with staff — dedicated staff order app, full accounting &amp; tax workflows, and future delivery integrations.
               </p>
             </div>
 
             <ul class="pkg-features">
-              <li>แยกแอปฝั่งพนักงานรับออเดอร์หน้าร้าน</li>
-              <li>ระบบบัญชีและเอกสารภาษีเต็มรูปแบบ</li>
-              <li>รองรับการเชื่อมแพลตฟอร์มเดลิเวอรีในอนาคต</li>
+              <li data-i18n="pkg3_f1">Separate staff order-taking app with role-based access</li>
+              <li data-i18n="pkg3_f2">Full accounting and tax documentation for growing teams</li>
+              <li data-i18n="pkg3_f3">Ready for future food &amp; parcel delivery integrations</li>
             </ul>
 
             <div class="pkg-card__footer">
-              <span class="btn btn--disabled btn--full">กำลังพัฒนา — ยังไม่เปิดใช้งาน</span>
+              <span class="btn btn--disabled btn--full" data-i18n="soon_btn">In Development — Coming Soon</span>
             </div>
           </article>
         </div>
@@ -449,26 +467,26 @@
       <div class="container">
         <div class="section__head">
           <span class="section__kicker">WORKFLOW • 01—03</span>
-          <h2 class="section__title" id="steps-title">เริ่มใช้งานใน 3 ขั้นตอน</h2>
+          <h2 class="section__title" id="steps-title" data-i18n="steps_title">Get started in 3 simple steps</h2>
         </div>
 
         <ol class="steps-grid">
           <li class="step-card">
             <span class="step-card__num">01</span>
-            <h3 class="step-card__title">เลือกแพ็กเกจที่พร้อมใช้</h3>
-            <p class="step-card__desc">เริ่มที่ Track &amp; Invest โปร 49฿ / 30 วัน (ปกติ 99฿) ถึง 31 ธ.ค. 2569 / 2027</p>
+            <h3 class="step-card__title" data-i18n="step1_title">Pick your active app</h3>
+            <p class="step-card__desc" data-i18n="step1_desc">Start with Track &amp; Invest at promo 49฿ / 30 days (regular 99฿) until 31 Dec 2026 / 2027.</p>
           </li>
 
           <li class="step-card">
             <span class="step-card__num">02</span>
-            <h3 class="step-card__title">ล็อกอิน &amp; สแกน PromptPay</h3>
-            <p class="step-card__desc">เติมวัน 30 วันเต็ม ไม่ตัดบัตรอัตโนมัติ แนบสลิปแล้วรับ E-Receipt ทางอีเมล</p>
+            <h3 class="step-card__title" data-i18n="step2_title">Log in &amp; Scan PromptPay</h3>
+            <p class="step-card__desc" data-i18n="step2_desc">Prepay 30 full days with no auto-billing. Upload your slip and receive an E-Receipt by email.</p>
           </li>
 
           <li class="step-card">
             <span class="step-card__num">03</span>
-            <h3 class="step-card__title">เชื่อม Drive &amp; ปักหมุดลงมือถือ</h3>
-            <p class="step-card__desc">เชื่อม Google Sheets ใน Drive คุณ แล้วกด Add to Home Screen ใช้งานได้ทันที</p>
+            <h3 class="step-card__title" data-i18n="step3_title">Connect Drive &amp; Pin to Home Screen</h3>
+            <p class="step-card__desc" data-i18n="step3_desc">Link Google Sheets in your own Drive and tap Add to Home Screen to launch like a native app.</p>
           </li>
         </ol>
       </div>
@@ -479,7 +497,7 @@
       <div class="container container--narrow">
         <div class="section__head">
           <span class="section__kicker">FAQ</span>
-          <h2 class="section__title" id="faq-title">คำถามที่พบบ่อย</h2>
+          <h2 class="section__title" id="faq-title" data-i18n="faq_title">Frequently Asked Questions</h2>
         </div>
 
         <div class="faq-list" data-faq>
@@ -491,13 +509,13 @@
               aria-controls="faq-panel-1"
               id="faq-btn-1"
             >
-              <span>ตอนนี้เปิดให้ใช้งานแพ็กเกจไหนบ้าง? Solo Shop และ Team &amp; Scale เปิดเมื่อไหร่?</span>
+              <span data-i18n="faq1_q">Which app is available now? When are Solo Shop and Team &amp; Scale launching?</span>
               <span class="faq-icon" aria-hidden="true"></span>
             </button>
             <div class="faq-panel" id="faq-panel-1" role="region" aria-labelledby="faq-btn-1" hidden>
               <ul class="faq-bullets">
-                <li><strong>Track &amp; Invest (เปิดใช้งานแล้ว):</strong> ราคาปกติ 99฿ ช่วงโปรลดพิเศษเหลือ 49฿ / 30 วัน ถึงสิ้นปีหน้า (31 ธ.ค. 2569 / 2027)</li>
-                <li><strong>Solo Shop (199฿) &amp; Team &amp; Scale:</strong> กำลังพัฒนาและจะทยอยเปิดให้ใช้งานเร็วๆ นี้</li>
+                <li data-i18n-html="faq1_a1"><strong>Track &amp; Invest (Active Now):</strong> Regular 99฿ / 30 days, special launch promo 49฿ / 30 days until 31 Dec 2026 / 2027.</li>
+                <li data-i18n-html="faq1_a2"><strong>Solo Shop &amp; Team &amp; Scale:</strong> Currently in development and rolling out soon.</li>
               </ul>
             </div>
           </div>
@@ -510,14 +528,14 @@
               aria-controls="faq-panel-2"
               id="faq-btn-2"
             >
-              <span>ชำระเงินยังไง มีตัดบัตรอัตโนมัติไหม และได้ใบเสร็จหรือเปล่า?</span>
+              <span data-i18n="faq2_q">How do I pay? Is there any auto-renewal or credit card charge?</span>
               <span class="faq-icon" aria-hidden="true"></span>
             </button>
             <div class="faq-panel" id="faq-panel-2" role="region" aria-labelledby="faq-btn-2" hidden>
               <ul class="faq-bullets">
-                <li>ล็อกอินด้วยอีเมล แล้วสแกน PromptPay QR พร้อมแนบสลิป</li>
-                <li>เป็นแบบเติมวัน 30 วันเต็ม ไม่มีตัดบัตรเครดิตอัตโนมัติ</li>
-                <li>ส่งใบเสร็จ (E-Receipt) เข้าอีเมลให้ทุกครั้ง</li>
+                <li data-i18n="faq2_a1">Log in with your email, scan the PromptPay QR, and upload your transfer slip.</li>
+                <li data-i18n="faq2_a2">Prepaid 30 full days with zero automatic credit card billing.</li>
+                <li data-i18n="faq2_a3">An E-Receipt is sent to your email every time you top up.</li>
               </ul>
             </div>
           </div>
@@ -530,11 +548,11 @@
               aria-controls="faq-panel-3"
               id="faq-btn-3"
             >
-              <span>ถ้าครบ 30 วันแล้วไม่ต่ออายุ ข้อมูลใน Google Drive / OneDrive จะหายไหม?</span>
+              <span data-i18n="faq3_q">If I don't renew after 30 days, will I lose my data in Google Drive / OneDrive?</span>
               <span class="faq-icon" aria-hidden="true"></span>
             </button>
             <div class="faq-panel" id="faq-panel-3" role="region" aria-labelledby="faq-btn-3" hidden>
-              <p>ไม่หายครับ ข้อมูลบน Google Drive หรือ OneDrive ส่วนตัวของคุณยังอยู่ครบ 100% เปิดดูใน Google Sheets หรือนำไปใช้งานต่อได้ตลอดเวลา</p>
+              <p data-i18n="faq3_a">Not at all. Your data stays 100% intact in your own Google Drive or OneDrive. You can open it in Google Sheets or export it anytime.</p>
             </div>
           </div>
 
@@ -546,14 +564,14 @@
               aria-controls="faq-panel-4"
               id="faq-btn-4"
             >
-              <span>Track &amp; Invest (49฿) ดูพอร์ตลงทุนยังไง?</span>
+              <span data-i18n="faq4_q">How does Track &amp; Invest track my stock portfolio?</span>
               <span class="faq-icon" aria-hidden="true"></span>
             </button>
             <div class="faq-panel" id="faq-panel-4" role="region" aria-labelledby="faq-btn-4" hidden>
               <ul class="faq-bullets">
-                <li>เชื่อมข้อมูลผ่าน Google Sheets และ Google Finance ใน Drive ของคุณเอง</li>
-                <li>เห็นการเปลี่ยนแปลงรายวัน กำไร/ขาดทุน เงินลงทุนรวม อัตราแลกเปลี่ยน และ Asset Allocation</li>
-                <li>ดูควบคู่กับภาพรวมเงินสด เงินโอน และรายจ่ายประจำวันได้ในหน้าเดียว</li>
+                <li data-i18n="faq4_a1">Syncs directly with Google Sheets and Google Finance inside your own Drive.</li>
+                <li data-i18n="faq4_a2">Displays daily change, P/L, total invested, FX rate, and Asset Allocation.</li>
+                <li data-i18n="faq4_a3">Works alongside your cash/bank balances and daily spending in one clean dashboard.</li>
               </ul>
             </div>
           </div>
@@ -566,11 +584,11 @@
               aria-controls="faq-panel-5"
               id="faq-btn-5"
             >
-              <span>ต้องโหลดแอปจาก App Store / Play Store ไหม?</span>
+              <span data-i18n="faq5_q">Do I need to download an app from the App Store or Play Store?</span>
               <span class="faq-icon" aria-hidden="true"></span>
             </button>
             <div class="faq-panel" id="faq-panel-5" role="region" aria-labelledby="faq-btn-5" hidden>
-              <p>ไม่ต้องโหลดครับ เปิดผ่านเบราว์เซอร์บน iPhone หรือ Android แล้วกด Add to Home Screen เพื่อปักหมุดใช้งานเต็มจอเหมือนแอปจริงได้ทันที</p>
+              <p data-i18n="faq5_a">No download required. Open it in Safari or Chrome on iOS/Android and tap Add to Home Screen for a full-screen native app experience.</p>
             </div>
           </div>
         </div>
@@ -589,29 +607,29 @@
             </span>
             <span class="brand__text">bankprompt<span class="brand__accent">.</span></span>
           </a>
-          <p class="footer__tagline">
-            เครื่องมือจัดการเงิน พอร์ตลงทุน และร้านค้าแบบแยกอิสระ — จบในมือ ข้อมูลอยู่บน Drive คุณ 100%
+          <p class="footer__tagline" data-i18n="footer_tagline">
+            Standalone web apps for personal finance, investing, and shops — 100% stored on your own Drive.
           </p>
         </div>
 
         <div class="footer__cta-col">
-          <p class="footer__cta-label">เริ่มใช้งาน Track &amp; Invest หรือสอบถามเพิ่มเติมโดยตรง</p>
+          <p class="footer__cta-label" data-i18n="footer_cta_label">Start Track &amp; Invest or reach out directly</p>
           <div class="footer__actions">
-            <a href="#packages" class="btn btn--primary">
-              ดูแพ็กเกจทั้งหมด
+            <a href="#packages" class="btn btn--primary" data-i18n="footer_btn_packages">
+              View Packages
             </a>
-            <button type="button" class="btn btn--inverse-outline" data-open-contact>
-              ติดต่อผู้สร้าง
+            <button type="button" class="btn btn--inverse-outline" data-open-contact data-i18n="footer_btn_contact">
+              Contact Creator
             </button>
           </div>
         </div>
       </div>
 
       <div class="footer__bottom">
-        <nav class="footer__nav" aria-label="ลิงก์ส่วนท้าย">
-          <a href="#packages">แพ็กเกจทั้งหมด</a>
-          <a href="#how-it-works">ขั้นตอนการทำงาน</a>
-          <a href="#faq">คำถามที่พบบ่อย</a>
+        <nav class="footer__nav" aria-label="Footer links" data-i18n-aria="footer_nav_aria">
+          <a href="#packages" data-i18n="footer_nav_packages">Packages</a>
+          <a href="#how-it-works" data-i18n="footer_nav_how">How it works</a>
+          <a href="#faq" data-i18n="footer_nav_faq">FAQ</a>
         </nav>
         <p class="footer__copy">&copy; 2026 bankprompt.</p>
       </div>
@@ -625,21 +643,21 @@
       <div class="modal__head">
         <div>
           <span class="mono-label" id="payment-step-kicker">STEP 01 / 02 • LOGIN EMAIL</span>
-          <h2 class="modal__title" id="payment-modal-title">สมัครใช้งาน Track &amp; Invest</h2>
+          <h2 class="modal__title" id="payment-modal-title">Start Track &amp; Invest</h2>
         </div>
-        <button type="button" class="modal__close" aria-label="ปิดหน้าต่าง" data-close-payment>&times;</button>
+        <button type="button" class="modal__close" aria-label="Close dialog" data-i18n-aria="modal_close_aria" data-close-payment>&times;</button>
       </div>
 
       <!-- Step Indicator -->
       <div class="step-pills" aria-hidden="true">
-        <span class="step-pill is-active" id="pill-step-1">01 ล็อกอินอีเมล</span>
-        <span class="step-pill" id="pill-step-2">02 ชำระเงิน &amp; แนบสลิป</span>
+        <span class="step-pill is-active" id="pill-step-1" data-i18n="pay_pill_1">01 Email Login</span>
+        <span class="step-pill" id="pill-step-2" data-i18n="pay_pill_2">02 PromptPay &amp; Slip</span>
       </div>
 
       <!-- STEP 1: Email Login -->
       <form class="payment-form" id="payment-step-1">
-        <p class="modal__desc">
-          เข้าสู่ระบบด้วยอีเมลเพื่อผูกสิทธิ์ใช้งาน 30 วัน และรับใบเสร็จ (E-Receipt)
+        <p class="modal__desc" data-i18n="pay_step1_desc">
+          Sign in with your email to link your 30-day access and receive your E-Receipt.
         </p>
 
         <button type="button" class="btn btn--google btn--full" id="google-login-btn">
@@ -649,58 +667,60 @@
             <path fill="#FBBC05" d="M5.27 14.29c-.25-.72-.38-1.49-.38-2.29s.14-1.57.38-2.29V6.62H1.29C.47 8.24 0 10.06 0 12s.47 3.76 1.29 5.38l3.98-3.09z"/>
             <path fill="#EA4335" d="M12 4.75c1.77 0 3.35.61 4.6 1.8l3.42-3.42C17.95 1.19 15.24 0 12 0 7.31 0 3.26 2.7 1.29 6.62l3.98 3.09c.95-2.85 3.6-4.96 6.73-4.96z"/>
           </svg>
-          ดำเนินการต่อด้วย Google
+          <span data-i18n="pay_google_btn">Continue with Google</span>
         </button>
 
-        <div class="divider"><span>หรือกรอกอีเมลของคุณ</span></div>
+        <div class="divider"><span data-i18n="pay_or_email">or enter your email (Google / Outlook)</span></div>
 
         <label class="field">
-          <span class="field__label">อีเมลผู้ใช้งาน</span>
+          <span class="field__label" data-i18n="pay_email_label">Account Email</span>
           <input type="email" name="email" id="payment-email" required placeholder="name@example.com" />
         </label>
 
-        <button type="submit" class="btn btn--primary btn--full">ไปหน้าชำระเงิน →</button>
+        <button type="submit" class="btn btn--primary btn--full" data-i18n="pay_next_btn">Continue to Payment →</button>
       </form>
 
       <!-- STEP 2: PromptPay QR + Slip Upload -->
       <form class="payment-form" id="payment-step-2" hidden>
         <div class="payment-summary">
           <div class="payment-summary__row">
-            <span class="payment-summary__label">อีเมลผู้ใช้งาน</span>
+            <span class="payment-summary__label" data-i18n="pay_sum_email">Account Email</span>
             <strong class="payment-summary__email" id="summary-email">name@example.com</strong>
           </div>
           <div class="payment-summary__row">
-            <span class="payment-summary__label">แอปที่เลือก</span>
+            <span class="payment-summary__label" data-i18n="pay_sum_app">Selected App</span>
             <strong class="payment-summary__app" id="payment-app-name">Track &amp; Invest</strong>
           </div>
           <div class="payment-summary__row">
-            <span class="payment-summary__label">ยอดชำระช่วงโปรโมชัน</span>
+            <span class="payment-summary__label" data-i18n="pay_sum_amount">Promo Amount</span>
             <div class="payment-summary__price-group">
-              <s class="payment-summary__regular" id="payment-regular-price">99.00 บาท</s>
-              <strong class="payment-summary__amount" id="payment-amount">49.00 บาท</strong>
+              <s class="payment-summary__regular" id="payment-regular-price">99.00 THB</s>
+              <strong class="payment-summary__amount" id="payment-amount">49.00 THB</strong>
             </div>
           </div>
-          <p class="payment-summary__note">ราคาปกติ 99฿ • ลดพิเศษเหลือ 49฿ ถึงสิ้นปีหน้า (31 ธ.ค. 2569 / 2027) • ไม่มีตัดบัตรอัตโนมัติ</p>
+          <p class="payment-summary__note" data-i18n="pay_sum_note">
+            Regular 99฿ • Special 49฿ until 31 Dec 2026 / 2027 • No auto-billing
+          </p>
         </div>
 
         <!-- PromptPay Account Info -->
         <div class="account-box">
           <div class="account-box__info">
-            <span class="mono-label">PROMPTPAY • ธนาคารกสิกรไทย</span>
-            <p class="account-box__text">
-              พร้อมเพย์ (PromptPay): <strong>064-723-8802</strong> • ธนาคารกสิกรไทย
+            <span class="mono-label" data-i18n="pay_bank_kicker">PROMPTPAY • KASIKORNBANK</span>
+            <p class="account-box__text" data-i18n-html="pay_bank_text">
+              PromptPay: <strong>064-723-8802</strong> • Kasikornbank
             </p>
           </div>
-          <button type="button" class="btn btn--outline btn--xs" id="copy-promptpay-btn">คัดลอกเบอร์</button>
+          <button type="button" class="btn btn--outline btn--xs" id="copy-promptpay-btn" data-i18n="pay_copy_num">Copy Number</button>
         </div>
 
         <!-- PromptPay QR Code -->
         <div class="qr-box">
           <div class="qr-box__head">
             <span class="mono-label">THAI QR PAYMENT • 49.00 THB</span>
-            <button type="button" class="btn btn--outline btn--xs" id="save-qr-btn">บันทึก QR</button>
+            <button type="button" class="btn btn--outline btn--xs" id="save-qr-btn" data-i18n="pay_save_qr">Save QR</button>
           </div>
-          <div class="qr-box__frame" id="qr-svg-wrap" aria-label="PromptPay QR Code 064-723-8802 ยอด 49.00 บาท">
+          <div class="qr-box__frame" id="qr-svg-wrap" aria-label="PromptPay QR Code 064-723-8802 Amount 49.00 THB">
             <svg id="promptpay-qr-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 180" width="168" height="168" role="img" aria-label="PromptPay QR Code">
               <rect width="180" height="180" fill="#ffffff" />
               <rect x="12" y="12" width="44" height="44" fill="none" stroke="#0e0e0e" stroke-width="6" />
@@ -737,53 +757,55 @@
               <rect x="138" y="158" width="16" height="10" fill="#0e0e0e" />
             </svg>
           </div>
-          <p class="qr-box__hint" id="qr-save-status">สแกนผ่านแอปธนาคารใดก็ได้ แล้วแนบสลิปด้านล่าง</p>
+          <p class="qr-box__hint" id="qr-save-status" data-i18n="pay_qr_hint">Scan with any Thai banking app, then upload your slip below</p>
         </div>
 
         <label class="field">
-          <span class="field__label">อัปโหลดรูปสลิปการโอนเงิน</span>
+          <span class="field__label" data-i18n="pay_slip_label">Upload Transfer Slip</span>
           <input type="file" name="slip" id="payment-slip" accept="image/*" required class="file-input" />
-          <span class="file-name" id="payment-slip-name">ยังไม่ได้เลือกไฟล์สลิป</span>
+          <span class="file-name" id="payment-slip-name" data-i18n="pay_slip_none">No slip file selected</span>
         </label>
 
         <div class="payment-actions">
-          <button type="button" class="btn btn--outline btn--sm" id="back-to-step-1-btn">← เปลี่ยนอีเมล</button>
-          <button type="submit" class="btn btn--primary btn--full">ยืนยันการโอนเงิน</button>
+          <button type="button" class="btn btn--outline btn--sm" id="back-to-step-1-btn" data-i18n="pay_back_btn">← Change Email</button>
+          <button type="submit" class="btn btn--primary btn--full" data-i18n="pay_confirm_btn">Confirm Transfer</button>
         </div>
         <p class="form-status" id="payment-status" role="status" aria-live="polite"></p>
       </form>
     </div>
   </div>
 
-  <!-- Contact Modal (Natural Thai Copy) -->
+  <!-- Contact Modal -->
   <div class="modal" id="contact-modal" role="dialog" aria-modal="true" aria-labelledby="contact-modal-title" hidden>
     <div class="modal__backdrop" data-close-contact></div>
     <div class="modal__box">
       <div class="modal__head">
         <div>
-          <span class="contact-kicker">ช่องทางติดต่อโดยตรง</span>
-          <h2 class="modal__title" id="contact-modal-title">ติดต่อผู้สร้าง</h2>
+          <span class="contact-kicker" data-i18n="contact_kicker">Direct Contact</span>
+          <h2 class="modal__title" id="contact-modal-title" data-i18n="contact_title">Contact Creator</h2>
         </div>
-        <button type="button" class="modal__close" aria-label="ปิดหน้าต่าง" data-close-contact>&times;</button>
+        <button type="button" class="modal__close" aria-label="Close dialog" data-i18n-aria="modal_close_aria" data-close-contact>&times;</button>
       </div>
-      <p class="modal__desc">
-        สอบถามการใช้งาน Track &amp; Invest, Solo Shop, Team &amp; Scale หรือแนะนำฟีเจอร์เพิ่มเติม ส่งอีเมลมาคุยกันได้โดยตรงครับ
+      <p class="modal__desc" data-i18n="contact_desc">
+        Questions about Track &amp; Invest, Solo Shop, Team &amp; Scale, or feature ideas? Reach out directly by email below.
       </p>
 
       <div class="contact-email-box">
-        <span class="contact-email-box__label">อีเมลสำหรับติดต่อ</span>
+        <span class="contact-email-box__label" data-i18n="contact_email_label">Contact Email</span>
         <strong class="contact-email-box__value">Thaweesak.prom@gmail.com</strong>
       </div>
 
       <div class="contact-email-actions">
         <a
-          href="mailto:Thaweesak.prom@gmail.com?subject=สอบถามเกี่ยวกับ%20bankprompt"
+          href="mailto:Thaweesak.prom@gmail.com?subject=Inquiry%20about%20bankprompt"
           class="btn btn--primary btn--full"
+          id="contact-mailto-btn"
+          data-i18n="contact_open_mail"
         >
-          เปิดแอปอีเมล
+          Open Email App
         </a>
-        <button type="button" class="btn btn--outline btn--full" id="copy-email-btn">
-          คัดลอกอีเมล
+        <button type="button" class="btn btn--outline btn--full" id="copy-email-btn" data-i18n="contact_copy_btn">
+          Copy Email
         </button>
       </div>
       <p class="form-status" id="contact-status" role="status" aria-live="polite"></p>

@@ -22,15 +22,21 @@
   - Soft Surface / Borders: `#F6F6F3`, `#E5E5DE`
   - Semantic Fintech Accents (for directional numbers): Green `#10B981` / `#34D399`, Red `#EF4444` / `#F87171`
 
-## 4. Typography Rules
-- **Headings Only (`h1`, `h2`, section titles):** Use `Mali` (`--font-display`) with generous Thai-friendly line-height (`1.45`–`1.55`) so upper/lower Thai vowels and tone marks never collide.
+## 4. Typography & Bilingual (EN / TH) Rules
+- **Bilingual Default & Switcher:**
+  - **Default Language:** English (`<html lang="en">`) on first visit.
+  - **Persistence:** Store user selection in `localStorage` under key `bp_lang` (`"en"` or `"th"`), updating `<html lang>`, `document.title`, meta description, and all `data-i18n` / `data-i18n-html` / `data-i18n-aria` nodes instantaneously without page reload.
+  - **Top-Right Switcher:** Compact pill button (`#lang-toggle`) with inline SVG Globe icon + short code (`EN` / `TH`) placed next to the primary CTA in the Top Bar, responsive down to 320px without crowding.
+- **Headings (`h1`, `h2`, section titles, modal titles):**
+  - English (`html[lang="en"]`): `Plus Jakarta Sans` (`--font-display-en`) with crisp tight tracking (`-0.025em`) and `line-height: 1.22`–`1.26`.
+  - Thai (`html[lang="th"]`): `Mali` (`--font-display-th`) with generous Thai-friendly `line-height: 1.45`–`1.55` so upper/lower Thai vowels and tone marks never collide.
 - **Body Copy:** Use `IBM Plex Sans Thai` + `Plus Jakarta Sans` (`--font-sans`) with `line-height: 1.6` for crisp, airy readability on both mobile and desktop.
 - **Numbers, Tickers & Mono Labels:** Use `Plus Jakarta Sans` (with `tabular-nums`) for large numeric KPIs and `IBM Plex Mono` (`--font-mono`) for badges, stock tickers, percentages, and technical labels.
 
 ## 5. Hero Section & Interactive Preview Specification
 - **Hero Left:**
   - Short, sharp headline introducing `bankprompt.`
-  - Subtitle tailored for people starting to track money & investments, plus shop owners
+  - Official Brand Intro copy: `"bankprompt. พื้นที่รวมเว็บแอปแยกอิสระที่ออกแบบมาเพื่อให้ชีวิตและการจัดการเงินของคุณสะดวกขึ้นในทุกๆ วัน เปิดตัวด้วยโปรดักต์แรกที่ช่วย Track รายรับ-รายจ่ายและติดตามพอร์ตลงทุน แบบเข้าใจง่าย ครบจบในจอเดียว ใช้งานลื่นได้ทั้งบนมือถือและคอมพิวเตอร์ พร้อมเก็บข้อมูลไว้บน Drive ส่วนตัวของคุณเอง"`
   - Primary Dark Yellow (`#E0A100`) CTA button
   - Natural Thai `"ทักคุยผู้สร้าง →"` button opening the Contact Modal (`Thaweesak.prom@gmail.com`)
 - **Hero Right (Pitch-Black Fintech Preview — 2 Switchable Views):**
@@ -53,7 +59,7 @@ All packages are independent Standalone WebApps:
    - เก็บข้อมูลบน Google Drive / OneDrive ส่วนตัว (รองรับ Google Sheets / Google Finance)
    - ปักหมุดลงหน้าจอมือถือ (Add to Home Screen) ใช้งานได้เหมือนแอป
    - **Roadmap (Not Active Yet):** ในอนาคตจะมีการเพิ่มตัวเลือกโปรเหมาจ่าย `3 / 6 / 12 เดือน` (ยังไม่เปิดใช้งานในรอบนี้)
-2. **02 — Solo Shop (Coming Soon):** `199 บาท / 30 วัน`
+2. **02 — Solo Shop (Coming Soon):** ไม่แสดงตัวเลขราคา (แสดง `เร็วๆ นี้` และ `aria-disabled="true"`)
    - สำหรับร้านเจ้าของคนเดียว (อาหาร / เสื้อผ้า / ร้านเล็ก)
    - เน้น POS กดขายไว แยกเงินร้าน และงบกำไรขาดทุน (P&L)
 3. **03 — Team & Scale (Coming Soon):**

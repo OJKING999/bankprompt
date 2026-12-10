@@ -1,5 +1,450 @@
 document.addEventListener("DOMContentLoaded", () => {
-  // Hero Bento Preview Tabs (ภาพรวมการเงิน / พอร์ตการลงทุน)
+  // =========================================================================
+  // Bilingual Dictionary (Default: English "en" | Switchable: Thai "th")
+  // =========================================================================
+  const LANG_STORAGE_KEY = "bp_lang";
+
+  const I18N = {
+    en: {
+      page_title: "bankprompt. — Standalone Finance & Portfolio Web Apps",
+      page_desc:
+        "bankprompt. is a collection of standalone web apps designed to make daily life and money management effortless. Start with Track & Invest: regular 99฿, promo 49฿ / 30 days until 31 Dec 2026 / 2027.",
+      brand_home_aria: "bankprompt. Home",
+      nav_aria: "Main navigation",
+      nav_packages: "Packages",
+      nav_how: "How it works",
+      nav_faq: "FAQ",
+      nav_cta: "Start 49฿",
+      lang_code: "EN",
+      lang_toggle_aria: "Switch language to Thai",
+
+      hero_eyebrow: "STANDALONE WEBAPPS • FROM 49฿ / 30 DAYS",
+      hero_headline: "Track your money & portfolio clearly in one screen",
+      hero_intro_1:
+        '<strong>bankprompt<span class="hero__brand-dot">.</span></strong> is a collection of standalone web apps designed to make your daily life and money management effortless.',
+      hero_intro_2:
+        "Launching with our first product to track income, expenses, and investment portfolios — simple, clear, all in one screen. Runs smoothly on both mobile and desktop, with your data stored in your own Drive.",
+      hero_cta: "Start Track & Invest (49฿)",
+      hero_contact: "Contact Creator →",
+
+      preview_aria: "Track & Invest App Preview",
+      preview_sync: "Drive & Sheets Sync",
+      preview_tabs_aria: "Switch preview views",
+      preview_tab_overview: "Financial Overview",
+      preview_tab_portfolio: "Investment Portfolio",
+
+      kpi_balance_label: "Total Balance",
+      kpi_balance_meta: "Bank 12,450 • Cash 1,850",
+      kpi_income_label: "Monthly Income",
+      kpi_income_meta: "Salary & Side Income",
+      kpi_spend_label: "Monthly Spend",
+      kpi_spend_meta: "4 Main Categories",
+      kpi_net_label: "Net Cashflow",
+      kpi_net_meta: "Saved 65.3%",
+
+      cat_title: "Category Breakdown (%)",
+      cat_total_label: "Total Spend",
+      cat_food: "Food & Drinks",
+      cat_transport: "Transport & Fuel",
+      cat_bills: "Essentials & Bills",
+      cat_other: "Others",
+
+      port_daily_label: "Daily Change",
+      port_daily_meta: "+0.99% Today",
+      port_pl_label: "Total P/L",
+      port_pl_meta: "Cost ฿37,400",
+      port_total_label: "Total Value",
+      port_return_label: "All-Time Return",
+      port_fx_label: "FX Rate",
+      alloc_title: "Asset Allocation • Holdings",
+      alloc_center_sub: "Portfolio",
+      alloc_center_val: "3 Assets",
+      asset_nvda_sub: "43% • Cost ฿15,200",
+      asset_aapl_sub: "34% • Cost ฿12,800",
+      asset_ptt_sub: "23% • Cost ฿9,400",
+      preview_add_btn: "+ Add Transaction",
+
+      pkg_kicker: "STANDALONE APPS • INDEPENDENT MODULES",
+      pkg_title: "Choose the app that fits your goals",
+      pkg_desc:
+        "Every app works independently with no forced bundles. Start with our first live app today.",
+      highlights_aria: "Core highlights",
+      hl_drive:
+        "<strong>Personal Google Drive / OneDrive</strong> — Connect your own Google Sheets &amp; Google Finance. You own 100% of your data.",
+      hl_prepaid:
+        "<strong>Scan PromptPay for 30 Full Days</strong> — No automatic credit card billing. E-Receipt sent directly to your email.",
+
+      badge_active: "Active Now",
+      pkg1_regular_aria: "Regular price 99 THB",
+      pkg1_unit: "THB / 30 Days",
+      pkg1_promo:
+        "Regular 99฿ • Special 49฿ until end of next year (31 Dec 2026 / 2027) • No auto-billing",
+      pkg1_summary:
+        "For anyone starting to track personal finances and monitor individual stock holdings in one clear screen.",
+      pkg1_f1: "Track cash/bank balances, income, expenses, and category breakdown (%)",
+      pkg1_f2: "Monitor individual investments, P/L, returns, and Asset Allocation",
+      pkg1_f3: "Store 100% of your data in your personal Google Drive / OneDrive",
+      pkg1_f4: "Add to Home Screen on iOS & Android — feels like a native app",
+      pkg1_cta: "Start Track & Invest — 49฿ (Reg. 99฿)",
+
+      soon_price_label: "Coming Soon",
+      soon_btn: "In Development — Coming Soon",
+      pkg2_summary:
+        "Built for solo business owners (food, apparel, small shops) — fast POS checkout, separate shop cashflow, and clear P&L.",
+      pkg2_f1: "Fast POS checkout for cash & bank transfers, in-store and online",
+      pkg2_f2: "Keep shop finances separate from personal money with stock purchase logs",
+      pkg2_f3: "Automatic Profit & Loss (P&L) summaries with Excel / CSV export",
+
+      pkg3_summary:
+        "For growing shops with staff — dedicated staff order app, full accounting & tax workflows, and future delivery integrations.",
+      pkg3_f1: "Separate staff order-taking app with role-based access",
+      pkg3_f2: "Full accounting and tax documentation for growing teams",
+      pkg3_f3: "Ready for future food & parcel delivery integrations",
+
+      steps_title: "Get started in 3 simple steps",
+      step1_title: "Pick your active app",
+      step1_desc:
+        "Start with Track & Invest at promo 49฿ / 30 days (regular 99฿) until 31 Dec 2026 / 2027.",
+      step2_title: "Log in & Scan PromptPay",
+      step2_desc:
+        "Prepay 30 full days with no auto-billing. Upload your slip and receive an E-Receipt by email.",
+      step3_title: "Connect Drive & Pin to Home Screen",
+      step3_desc:
+        "Link Google Sheets in your own Drive and tap Add to Home Screen to launch like a native app.",
+
+      faq_title: "Frequently Asked Questions",
+      faq1_q: "Which app is available now? When are Solo Shop and Team & Scale launching?",
+      faq1_a1:
+        "<strong>Track &amp; Invest (Active Now):</strong> Regular 99฿ / 30 days, special launch promo 49฿ / 30 days until 31 Dec 2026 / 2027.",
+      faq1_a2:
+        "<strong>Solo Shop &amp; Team &amp; Scale:</strong> Currently in development and rolling out soon.",
+      faq2_q: "How do I pay? Is there any auto-renewal or credit card charge?",
+      faq2_a1: "Log in with your email, scan the PromptPay QR, and upload your transfer slip.",
+      faq2_a2: "Prepaid 30 full days with zero automatic credit card billing.",
+      faq2_a3: "An E-Receipt is sent to your email every time you top up.",
+      faq3_q: "If I don't renew after 30 days, will I lose my data in Google Drive / OneDrive?",
+      faq3_a:
+        "Not at all. Your data stays 100% intact in your own Google Drive or OneDrive. You can open it in Google Sheets or export it anytime.",
+      faq4_q: "How does Track & Invest track my stock portfolio?",
+      faq4_a1: "Syncs directly with Google Sheets and Google Finance inside your own Drive.",
+      faq4_a2: "Displays daily change, P/L, total invested, FX rate, and Asset Allocation.",
+      faq4_a3: "Works alongside your cash/bank balances and daily spending in one clean dashboard.",
+      faq5_q: "Do I need to download an app from the App Store or Play Store?",
+      faq5_a:
+        "No download required. Open it in Safari or Chrome on iOS/Android and tap Add to Home Screen for a full-screen native app experience.",
+
+      footer_tagline:
+        "Standalone web apps for personal finance, investing, and shops — 100% stored on your own Drive.",
+      footer_cta_label: "Start Track & Invest or reach out directly",
+      footer_btn_packages: "View Packages",
+      footer_btn_contact: "Contact Creator",
+      footer_nav_aria: "Footer links",
+      footer_nav_packages: "Packages",
+      footer_nav_how: "How it works",
+      footer_nav_faq: "FAQ",
+
+      modal_close_aria: "Close dialog",
+      pay_modal_title_prefix: "Start",
+      pay_pill_1: "01 Email Login",
+      pay_pill_2: "02 PromptPay & Slip",
+      pay_step1_desc:
+        "Sign in with your email to link your 30-day access and receive your E-Receipt.",
+      pay_google_btn: "Continue with Google",
+      pay_or_email: "or enter your email (Google / Outlook)",
+      pay_email_label: "Account Email",
+      pay_next_btn: "Continue to Payment →",
+      pay_sum_email: "Account Email",
+      pay_sum_app: "Selected App",
+      pay_sum_amount: "Promo Amount",
+      pay_currency: "THB",
+      pay_sum_note:
+        "Regular 99฿ • Special 49฿ until 31 Dec 2026 / 2027 • No auto-billing",
+      pay_bank_kicker: "PROMPTPAY • KASIKORNBANK",
+      pay_bank_text: "PromptPay: <strong>064-723-8802</strong> • Kasikornbank",
+      pay_copy_num: "Copy Number",
+      pay_copied: "Copied ✓",
+      pay_save_qr: "Save QR",
+      pay_qr_hint: "Scan with any Thai banking app, then upload your slip below",
+      pay_qr_saved: "QR image saved successfully",
+      pay_slip_label: "Upload Transfer Slip",
+      pay_slip_none: "No slip file selected",
+      pay_slip_selected: "Selected file:",
+      pay_back_btn: "← Change Email",
+      pay_confirm_btn: "Confirm Transfer",
+      pay_submitted:
+        "Slip received — ready to connect verification API and activate your 30-day access.",
+
+      contact_kicker: "Direct Contact",
+      contact_title: "Contact Creator",
+      contact_desc:
+        "Questions about Track & Invest, Solo Shop, Team & Scale, or feature ideas? Reach out directly by email below.",
+      contact_email_label: "Contact Email",
+      contact_open_mail: "Open Email App",
+      contact_mailto_subject: "Inquiry about bankprompt",
+      contact_copy_btn: "Copy Email",
+      contact_copied_btn: "Email Copied ✓",
+      contact_copied_status: "Email copied"
+    },
+    th: {
+      page_title: "bankprompt. — เครื่องมือ Track เงิน พอร์ตหุ้น และร้านค้า จบในมือคุณ",
+      page_desc:
+        "bankprompt. พื้นที่รวมเว็บแอปแยกอิสระที่ออกแบบมาเพื่อให้ชีวิตและการจัดการเงินของคุณสะดวกขึ้นในทุกๆ วัน เปิดตัวด้วย Track & Invest ราคาปกติ 99฿ ลดเหลือ 49฿ / 30 วัน ถึง 31 ธ.ค. 2569 / 2027",
+      brand_home_aria: "หน้าแรก bankprompt.",
+      nav_aria: "เมนูหลัก",
+      nav_packages: "แพ็กเกจ",
+      nav_how: "วิธีเริ่มใช้",
+      nav_faq: "คำถามที่พบบ่อย",
+      nav_cta: "เริ่มใช้ 49฿",
+      lang_code: "TH",
+      lang_toggle_aria: "สลับภาษาเป็นภาษาอังกฤษ",
+
+      hero_eyebrow: "STANDALONE WEBAPPS • เริ่มต้น 49฿ / 30 วัน",
+      hero_headline: "เริ่ม Track เงินและดูพอร์ตลงทุน ให้ชัดจบในจอเดียว",
+      hero_intro_1:
+        '<strong>bankprompt<span class="hero__brand-dot">.</span></strong> พื้นที่รวมเว็บแอปแยกอิสระที่ออกแบบมาเพื่อให้ชีวิตและการจัดการเงินของคุณสะดวกขึ้นในทุกๆ วัน',
+      hero_intro_2:
+        "เปิดตัวด้วยโปรดักต์แรกที่ช่วย Track รายรับ-รายจ่ายและติดตามพอร์ตลงทุน แบบเข้าใจง่าย ครบจบในจอเดียว ใช้งานลื่นได้ทั้งบนมือถือและคอมพิวเตอร์ พร้อมเก็บข้อมูลไว้บน Drive ส่วนตัวของคุณเอง",
+      hero_cta: "เริ่มใช้ Track & Invest (49฿)",
+      hero_contact: "ทักคุยผู้สร้าง →",
+
+      preview_aria: "ตัวอย่างหน้าจอแอป Track & Invest",
+      preview_sync: "ซิงก์ Drive & Sheets",
+      preview_tabs_aria: "สลับมุมมองตัวอย่างหน้าจอ",
+      preview_tab_overview: "ภาพรวมการเงิน",
+      preview_tab_portfolio: "พอร์ตการลงทุน",
+
+      kpi_balance_label: "ยอดเงินคงเหลือ",
+      kpi_balance_meta: "โอน 12,450 • สด 1,850",
+      kpi_income_label: "รายรับเดือนนี้",
+      kpi_income_meta: "เงินเดือน & งานเสริม",
+      kpi_spend_label: "รายจ่ายเดือนนี้",
+      kpi_spend_meta: "4 หมวดหมู่หลัก",
+      kpi_net_label: "กระแสเงินสดสุทธิ",
+      kpi_net_meta: "ออมได้ 65.3%",
+
+      cat_title: "สัดส่วนรายจ่าย • Category Breakdown (%)",
+      cat_total_label: "รายจ่ายรวม",
+      cat_food: "อาหารและเครื่องดื่ม",
+      cat_transport: "เดินทางและน้ำมัน",
+      cat_bills: "ของใช้และบิล",
+      cat_other: "อื่นๆ",
+
+      port_daily_label: "เปลี่ยนแปลงรายวัน",
+      port_daily_meta: "+0.99% วันนี้",
+      port_pl_label: "กำไร / ขาดทุน",
+      port_pl_meta: "ต้นทุน ฿37,400",
+      port_total_label: "เงินลงทุนรวม",
+      port_return_label: "ผลตอบแทนเริ่มต้น",
+      port_fx_label: "อัตราแลกเปลี่ยน",
+      alloc_title: "Asset Allocation • พอร์ตสินทรัพย์รายตัว",
+      alloc_center_sub: "พอร์ตรวม",
+      alloc_center_val: "3 ตัว",
+      asset_nvda_sub: "43% • ทุน ฿15,200",
+      asset_aapl_sub: "34% • ทุน ฿12,800",
+      asset_ptt_sub: "23% • ทุน ฿9,400",
+      preview_add_btn: "+ บันทึกรายการใหม่",
+
+      pkg_kicker: "STANDALONE APPS • แยกอิสระตามการใช้งาน",
+      pkg_title: "เลือกแพ็กเกจที่ตรงกับเป้าหมายของคุณ",
+      pkg_desc:
+        "ทุกแพ็กเกจแยกใช้งานอิสระ ไม่บังคับผูกซ้อนกัน เริ่มจากตัวที่พร้อมใช้ได้ทันที",
+      highlights_aria: "จุดเด่นหลัก",
+      hl_drive:
+        "<strong>Google Drive / OneDrive ส่วนตัว</strong> — เชื่อม Google Sheets &amp; Google Finance เอง ข้อมูลอยู่กับคุณ 100%",
+      hl_prepaid:
+        "<strong>สแกน PromptPay เติม 30 วันเต็ม</strong> — ไม่ตัดบัตรอัตโนมัติ พร้อมใบเสร็จ (E-Receipt) เข้าอีเมล",
+
+      badge_active: "เปิดใช้งานแล้ว",
+      pkg1_regular_aria: "ราคาปกติ 99 บาท",
+      pkg1_unit: "บาท / 30 วัน",
+      pkg1_promo:
+        "ราคาปกติ 99฿ • ลดพิเศษเหลือ 49฿ ถึงสิ้นปีหน้า (31 ธ.ค. 2569 / 2027) • ไม่มีตัดบัตรอัตโนมัติ",
+      pkg1_summary:
+        "สำหรับคนที่อยากเริ่ม Tracking เงินและดูพอร์ตหุ้นรายตัวในจอเดียว",
+      pkg1_f1: "จดยอดเงินสด/เงินโอน รายรับ-รายจ่าย และสัดส่วนหมวดหมู่ (%)",
+      pkg1_f2: "ดูพอร์ตลงทุนรายตัว กำไร/ขาดทุน และ Asset Allocation",
+      pkg1_f3: "เก็บข้อมูลบน Google Drive / OneDrive ส่วนตัว 100%",
+      pkg1_f4: "ปักหมุดลงหน้าจอมือถือ เปิดใช้งานได้เหมือนแอปจริง",
+      pkg1_cta: "สมัครใช้งานโปร 49฿ (ปกติ 99฿)",
+
+      soon_price_label: "เร็วๆ นี้",
+      soon_btn: "กำลังพัฒนา — ยังไม่เปิดใช้งาน",
+      pkg2_summary:
+        "สำหรับร้านเจ้าของคนเดียว (อาหาร / เสื้อผ้า / ร้านเล็ก) เน้น POS กดขายไว แยกเงินร้าน และงบกำไรขาดทุน (P&L)",
+      pkg2_f1: "POS กดขายไว รับเงินสด-เงินโอน แยกหน้าร้านและออนไลน์",
+      pkg2_f2: "แยกเงินร้านไม่ปนเงินส่วนตัว พร้อมจดต้นทุนซื้อของเข้าร้าน",
+      pkg2_f3: "สรุปงบกำไรขาดทุน (P&L) และส่งออก Excel / CSV",
+
+      pkg3_summary:
+        "สำหรับร้านที่มีลูกน้องหรือกำลังขยายระบบ ครบทั้งฝั่งพนักงานและบัญชี",
+      pkg3_f1: "แยกแอปฝั่งพนักงานรับออเดอร์หน้าร้าน",
+      pkg3_f2: "ระบบบัญชีและเอกสารภาษีเต็มรูปแบบ",
+      pkg3_f3: "รองรับการเชื่อมแพลตฟอร์มเดลิเวอรีในอนาคต",
+
+      steps_title: "เริ่มใช้งานใน 3 ขั้นตอน",
+      step1_title: "เลือกแพ็กเกจที่พร้อมใช้",
+      step1_desc:
+        "เริ่มที่ Track & Invest โปร 49฿ / 30 วัน (ปกติ 99฿) ถึง 31 ธ.ค. 2569 / 2027",
+      step2_title: "ล็อกอิน & สแกน PromptPay",
+      step2_desc:
+        "เติมวัน 30 วันเต็ม ไม่ตัดบัตรอัตโนมัติ แนบสลิปแล้วรับ E-Receipt ทางอีเมล",
+      step3_title: "เชื่อม Drive & ปักหมุดลงมือถือ",
+      step3_desc:
+        "เชื่อม Google Sheets ใน Drive คุณ แล้วกด Add to Home Screen ใช้งานได้ทันที",
+
+      faq_title: "คำถามที่พบบ่อย",
+      faq1_q: "ตอนนี้เปิดให้ใช้งานแพ็กเกจไหนบ้าง? Solo Shop และ Team & Scale เปิดเมื่อไหร่?",
+      faq1_a1:
+        "<strong>Track &amp; Invest (เปิดใช้งานแล้ว):</strong> ราคาปกติ 99฿ ช่วงโปรลดพิเศษเหลือ 49฿ / 30 วัน ถึงสิ้นปีหน้า (31 ธ.ค. 2569 / 2027)",
+      faq1_a2:
+        "<strong>Solo Shop &amp; Team &amp; Scale:</strong> กำลังพัฒนาและจะทยอยเปิดให้ใช้งานเร็วๆ นี้",
+      faq2_q: "ชำระเงินยังไง มีตัดบัตรอัตโนมัติไหม และได้ใบเสร็จหรือเปล่า?",
+      faq2_a1: "ล็อกอินด้วยอีเมล แล้วสแกน PromptPay QR พร้อมแนบสลิป",
+      faq2_a2: "เป็นแบบเติมวัน 30 วันเต็ม ไม่มีตัดบัตรเครดิตอัตโนมัติ",
+      faq2_a3: "ส่งใบเสร็จ (E-Receipt) เข้าอีเมลให้ทุกครั้ง",
+      faq3_q: "ถ้าครบ 30 วันแล้วไม่ต่ออายุ ข้อมูลใน Google Drive / OneDrive จะหายไหม?",
+      faq3_a:
+        "ไม่หายครับ ข้อมูลบน Google Drive หรือ OneDrive ส่วนตัวของคุณยังอยู่ครบ 100% เปิดดูใน Google Sheets หรือนำไปใช้งานต่อได้ตลอดเวลา",
+      faq4_q: "Track & Invest (49฿) ดูพอร์ตลงทุนยังไง?",
+      faq4_a1: "เชื่อมข้อมูลผ่าน Google Sheets และ Google Finance ใน Drive ของคุณเอง",
+      faq4_a2: "เห็นการเปลี่ยนแปลงรายวัน กำไร/ขาดทุน เงินลงทุนรวม อัตราแลกเปลี่ยน และ Asset Allocation",
+      faq4_a3: "ดูควบคู่กับภาพรวมเงินสด เงินโอน และรายจ่ายประจำวันได้ในหน้าเดียว",
+      faq5_q: "ต้องโหลดแอปจาก App Store / Play Store ไหม?",
+      faq5_a:
+        "ไม่ต้องโหลดครับ เปิดผ่านเบราว์เซอร์บน iPhone หรือ Android แล้วกด Add to Home Screen เพื่อปักหมุดใช้งานเต็มจอเหมือนแอปจริงได้ทันที",
+
+      footer_tagline:
+        "เครื่องมือจัดการเงิน พอร์ตลงทุน และร้านค้าแบบแยกอิสระ — จบในมือ ข้อมูลอยู่บน Drive คุณ 100%",
+      footer_cta_label: "เริ่มใช้งาน Track & Invest หรือสอบถามเพิ่มเติมโดยตรง",
+      footer_btn_packages: "ดูแพ็กเกจทั้งหมด",
+      footer_btn_contact: "ติดต่อผู้สร้าง",
+      footer_nav_aria: "ลิงก์ส่วนท้าย",
+      footer_nav_packages: "แพ็กเกจทั้งหมด",
+      footer_nav_how: "ขั้นตอนการทำงาน",
+      footer_nav_faq: "คำถามที่พบบ่อย",
+
+      modal_close_aria: "ปิดหน้าต่าง",
+      pay_modal_title_prefix: "สมัครใช้งาน",
+      pay_pill_1: "01 ล็อกอินอีเมล",
+      pay_pill_2: "02 ชำระเงิน & แนบสลิป",
+      pay_step1_desc:
+        "เข้าสู่ระบบด้วยอีเมลเพื่อผูกสิทธิ์ใช้งาน 30 วัน และรับใบเสร็จ (E-Receipt)",
+      pay_google_btn: "ดำเนินการต่อด้วย Google",
+      pay_or_email: "หรือกรอกอีเมลของคุณ (Google / Outlook)",
+      pay_email_label: "อีเมลผู้ใช้งาน",
+      pay_next_btn: "ไปหน้าชำระเงิน →",
+      pay_sum_email: "อีเมลผู้ใช้งาน",
+      pay_sum_app: "แอปที่เลือก",
+      pay_sum_amount: "ยอดชำระช่วงโปรโมชัน",
+      pay_currency: "บาท",
+      pay_sum_note:
+        "ราคาปกติ 99฿ • ลดพิเศษเหลือ 49฿ ถึงสิ้นปีหน้า (31 ธ.ค. 2569 / 2027) • ไม่มีตัดบัตรอัตโนมัติ",
+      pay_bank_kicker: "PROMPTPAY • ธนาคารกสิกรไทย",
+      pay_bank_text: "พร้อมเพย์ (PromptPay): <strong>064-723-8802</strong> • ธนาคารกสิกรไทย",
+      pay_copy_num: "คัดลอกเบอร์",
+      pay_copied: "คัดลอกแล้ว ✓",
+      pay_save_qr: "บันทึก QR",
+      pay_qr_hint: "สแกนผ่านแอปธนาคารใดก็ได้ แล้วแนบสลิปด้านล่าง",
+      pay_qr_saved: "บันทึกไฟล์ QR เรียบร้อยแล้ว",
+      pay_slip_label: "อัปโหลดรูปสลิปการโอนเงิน",
+      pay_slip_none: "ยังไม่ได้เลือกไฟล์สลิป",
+      pay_slip_selected: "ไฟล์ที่เลือก:",
+      pay_back_btn: "← เปลี่ยนอีเมล",
+      pay_confirm_btn: "ยืนยันการโอนเงิน",
+      pay_submitted:
+        "ได้รับสลิปเรียบร้อย — ระบบพร้อมเชื่อมต่อ API ตรวจสลิปและเปิดสิทธิ์ 30 วันในขั้นถัดไป",
+
+      contact_kicker: "ช่องทางติดต่อโดยตรง",
+      contact_title: "ติดต่อผู้สร้าง",
+      contact_desc:
+        "สอบถามการใช้งาน Track & Invest, Solo Shop, Team & Scale หรือแนะนำฟีเจอร์เพิ่มเติม ส่งอีเมลมาคุยกันได้โดยตรงครับ",
+      contact_email_label: "อีเมลสำหรับติดต่อ",
+      contact_open_mail: "เปิดแอปอีเมล",
+      contact_mailto_subject: "สอบถามเกี่ยวกับ bankprompt",
+      contact_copy_btn: "คัดลอกอีเมล",
+      contact_copied_btn: "คัดลอกอีเมลแล้ว ✓",
+      contact_copied_status: "คัดลอกอีเมลเรียบร้อยแล้ว"
+    }
+  };
+
+  let currentLang = "en";
+  try {
+    const saved = localStorage.getItem(LANG_STORAGE_KEY);
+    if (saved === "en" || saved === "th") {
+      currentLang = saved;
+    }
+  } catch (_) {
+    currentLang = "en";
+  }
+
+  const t = (key) => (I18N[currentLang] && I18N[currentLang][key]) || I18N.en[key] || "";
+
+  const langToggleBtn = document.getElementById("lang-toggle");
+  const langToggleCode = document.getElementById("lang-toggle-code");
+  const metaDesc = document.querySelector('meta[name="description"]');
+  const contactMailtoBtn = document.getElementById("contact-mailto-btn");
+
+  const applyLanguage = (lang) => {
+    currentLang = lang === "th" ? "th" : "en";
+    document.documentElement.lang = currentLang;
+
+    try {
+      localStorage.setItem(LANG_STORAGE_KEY, currentLang);
+    } catch (_) {
+      // Ignore storage errors in private mode
+    }
+
+    document.title = t("page_title");
+    if (metaDesc) metaDesc.setAttribute("content", t("page_desc"));
+
+    if (langToggleCode) langToggleCode.textContent = t("lang_code");
+    if (langToggleBtn) langToggleBtn.setAttribute("aria-label", t("lang_toggle_aria"));
+
+    document.querySelectorAll("[data-i18n]").forEach((el) => {
+      const key = el.getAttribute("data-i18n");
+      if (key && I18N[currentLang][key] !== undefined) {
+        el.textContent = I18N[currentLang][key];
+      }
+    });
+
+    document.querySelectorAll("[data-i18n-html]").forEach((el) => {
+      const key = el.getAttribute("data-i18n-html");
+      if (key && I18N[currentLang][key] !== undefined) {
+        el.innerHTML = I18N[currentLang][key];
+      }
+    });
+
+    document.querySelectorAll("[data-i18n-aria]").forEach((el) => {
+      const key = el.getAttribute("data-i18n-aria");
+      if (key && I18N[currentLang][key] !== undefined) {
+        el.setAttribute("aria-label", I18N[currentLang][key]);
+      }
+    });
+
+    if (contactMailtoBtn) {
+      contactMailtoBtn.href = `mailto:Thaweesak.prom@gmail.com?subject=${encodeURIComponent(t("contact_mailto_subject"))}`;
+    }
+
+    // Sync dynamic modal text when switching languages
+    if (modalTitle) modalTitle.textContent = `${t("pay_modal_title_prefix")} ${activeApp}`;
+    if (paymentAmount) paymentAmount.textContent = `${activePrice} ${t("pay_currency")}`;
+    if (paymentRegularPrice) {
+      paymentRegularPrice.textContent = `${activeRegularPrice} ${t("pay_currency")}`;
+    }
+    if (paymentSlipName && (!paymentSlip || !paymentSlip.files || !paymentSlip.files[0])) {
+      paymentSlipName.textContent = t("pay_slip_none");
+    }
+  };
+
+  if (langToggleBtn) {
+    langToggleBtn.addEventListener("click", () => {
+      applyLanguage(currentLang === "en" ? "th" : "en");
+    });
+  }
+
+  // =========================================================================
+  // Hero Bento Preview Tabs (Financial Overview / Investment Portfolio)
+  // =========================================================================
   const previewTabs = document.querySelectorAll("[data-preview-tab]");
   const previewPanels = document.querySelectorAll("[data-preview-panel]");
 
@@ -20,7 +465,9 @@ document.addEventListener("DOMContentLoaded", () => {
     });
   });
 
-  // FAQ Accordion: toggle any FAQ item open/closed
+  // =========================================================================
+  // FAQ Accordion
+  // =========================================================================
   const faqTriggers = document.querySelectorAll(".faq-trigger");
 
   faqTriggers.forEach((trigger) => {
@@ -43,16 +490,14 @@ document.addEventListener("DOMContentLoaded", () => {
 
       const nextExpanded = !isExpanded;
       trigger.setAttribute("aria-expanded", String(nextExpanded));
-      if (panel) {
-        panel.hidden = !nextExpanded;
-      }
-      if (item) {
-        item.classList.toggle("is-open", nextExpanded);
-      }
+      if (panel) panel.hidden = !nextExpanded;
+      if (item) item.classList.toggle("is-open", nextExpanded);
     });
   });
 
+  // =========================================================================
   // Thai PromptPay EMVCo Payload Generator (CRC16-CCITT)
+  // =========================================================================
   const PROMPTPAY_NUMBER = "0647238802";
 
   const formatTLV = (tag, value) => {
@@ -111,7 +556,7 @@ document.addEventListener("DOMContentLoaded", () => {
         svgEl.setAttribute("role", "img");
         svgEl.setAttribute(
           "aria-label",
-          `PromptPay QR Code 064-723-8802 ยอด ${Number(amountStr).toFixed(2)} บาท`
+          `PromptPay QR Code 064-723-8802 ${Number(amountStr).toFixed(2)} ${t("pay_currency")}`
         );
       }
     } catch (_) {
@@ -119,7 +564,9 @@ document.addEventListener("DOMContentLoaded", () => {
     }
   };
 
-  // Modal helpers
+  // =========================================================================
+  // Modal Helpers
+  // =========================================================================
   const showModal = (modalEl, focusSelector) => {
     if (!modalEl) return;
     modalEl.hidden = false;
@@ -134,7 +581,9 @@ document.addEventListener("DOMContentLoaded", () => {
     document.body.style.overflow = "";
   };
 
-  // 2-Step Payment Modal
+  // =========================================================================
+  // 2-Step Payment Modal (PromptPay 064-723-8802 Kasikornbank)
+  // =========================================================================
   const paymentModal = document.getElementById("payment-modal");
   const paymentOpenButtons = document.querySelectorAll("[data-open-payment]");
   const paymentCloseButtons = document.querySelectorAll("[data-close-payment]");
@@ -182,20 +631,18 @@ document.addEventListener("DOMContentLoaded", () => {
       activePrice = btn.getAttribute("data-price") || "49.00";
       activeRegularPrice = btn.getAttribute("data-regular-price") || "99.00";
 
-      if (modalTitle) modalTitle.textContent = `สมัครใช้งาน ${activeApp}`;
+      if (modalTitle) modalTitle.textContent = `${t("pay_modal_title_prefix")} ${activeApp}`;
       if (paymentAppName) paymentAppName.textContent = activeApp;
-      if (paymentAmount) paymentAmount.textContent = `${activePrice} บาท`;
+      if (paymentAmount) paymentAmount.textContent = `${activePrice} ${t("pay_currency")}`;
       if (paymentRegularPrice) {
-        paymentRegularPrice.textContent = `${activeRegularPrice} บาท`;
+        paymentRegularPrice.textContent = `${activeRegularPrice} ${t("pay_currency")}`;
         paymentRegularPrice.hidden = activeRegularPrice === activePrice;
       }
       if (step1Form) step1Form.reset();
       if (step2Form) step2Form.reset();
-      if (paymentSlipName) paymentSlipName.textContent = "ยังไม่ได้เลือกไฟล์สลิป";
+      if (paymentSlipName) paymentSlipName.textContent = t("pay_slip_none");
       if (paymentStatus) paymentStatus.textContent = "";
-      if (qrSaveStatus) {
-        qrSaveStatus.textContent = "สแกนผ่านแอปธนาคารใดก็ได้ แล้วแนบสลิปด้านล่าง";
-      }
+      if (qrSaveStatus) qrSaveStatus.textContent = t("pay_qr_hint");
 
       goToStep(1);
       showModal(paymentModal, "#payment-email");
@@ -243,12 +690,12 @@ document.addEventListener("DOMContentLoaded", () => {
     copyPromptPayBtn.addEventListener("click", async () => {
       try {
         await navigator.clipboard.writeText(PROMPTPAY_NUMBER);
-        copyPromptPayBtn.textContent = "คัดลอกแล้ว ✓";
+        copyPromptPayBtn.textContent = t("pay_copied");
       } catch (_) {
         copyPromptPayBtn.textContent = "064-723-8802";
       }
       setTimeout(() => {
-        copyPromptPayBtn.textContent = "คัดลอกเบอร์";
+        copyPromptPayBtn.textContent = t("pay_copy_num");
       }, 2000);
     });
   }
@@ -257,8 +704,8 @@ document.addEventListener("DOMContentLoaded", () => {
     paymentSlip.addEventListener("change", () => {
       const file = paymentSlip.files && paymentSlip.files[0];
       paymentSlipName.textContent = file
-        ? `ไฟล์ที่เลือก: ${file.name}`
-        : "ยังไม่ได้เลือกไฟล์สลิป";
+        ? `${t("pay_slip_selected")} ${file.name}`
+        : t("pay_slip_none");
     });
   }
 
@@ -280,23 +727,22 @@ document.addEventListener("DOMContentLoaded", () => {
       document.body.removeChild(link);
       URL.revokeObjectURL(url);
 
-      if (qrSaveStatus) {
-        qrSaveStatus.textContent = "บันทึกไฟล์ QR เรียบร้อยแล้ว";
-      }
+      if (qrSaveStatus) qrSaveStatus.textContent = t("pay_qr_saved");
     });
   }
 
   if (step2Form && paymentStatus) {
     step2Form.addEventListener("submit", (event) => {
       event.preventDefault();
-      paymentStatus.textContent =
-        "ได้รับสลิปเรียบร้อย — ระบบพร้อมเชื่อมต่อ API ตรวจสลิปและเปิดสิทธิ์ 30 วันในขั้นถัดไป";
+      paymentStatus.textContent = t("pay_submitted");
       step2Form.reset();
-      if (paymentSlipName) paymentSlipName.textContent = "ยังไม่ได้เลือกไฟล์สลิป";
+      if (paymentSlipName) paymentSlipName.textContent = t("pay_slip_none");
     });
   }
 
-  // Contact Modal ("ทักคุยผู้สร้าง" / "ติดต่อผู้สร้าง")
+  // =========================================================================
+  // Contact Modal (Thaweesak.prom@gmail.com)
+  // =========================================================================
   const CONTACT_EMAIL = "Thaweesak.prom@gmail.com";
   const contactModal = document.getElementById("contact-modal");
   const contactOpenButtons = document.querySelectorAll("[data-open-contact], a[href='#contact']");
@@ -308,7 +754,7 @@ document.addEventListener("DOMContentLoaded", () => {
     btn.addEventListener("click", (event) => {
       event.preventDefault();
       if (contactStatus) contactStatus.textContent = "";
-      if (copyEmailBtn) copyEmailBtn.textContent = "คัดลอกอีเมล";
+      if (copyEmailBtn) copyEmailBtn.textContent = t("contact_copy_btn");
       showModal(contactModal, ".btn--primary");
     });
   });
@@ -324,12 +770,12 @@ document.addEventListener("DOMContentLoaded", () => {
       } catch (_) {
         // Fallback when clipboard API is unavailable
       }
-      copyEmailBtn.textContent = "คัดลอกอีเมลแล้ว ✓";
+      copyEmailBtn.textContent = t("contact_copied_btn");
       if (contactStatus) {
-        contactStatus.textContent = `คัดลอกอีเมลเรียบร้อยแล้ว (${CONTACT_EMAIL})`;
+        contactStatus.textContent = `${t("contact_copied_status")} (${CONTACT_EMAIL})`;
       }
       setTimeout(() => {
-        copyEmailBtn.textContent = "คัดลอกอีเมล";
+        copyEmailBtn.textContent = t("contact_copy_btn");
       }, 2200);
     });
   }
@@ -340,4 +786,7 @@ document.addEventListener("DOMContentLoaded", () => {
     if (paymentModal && !paymentModal.hidden) hideModal(paymentModal);
     if (contactModal && !contactModal.hidden) hideModal(contactModal);
   });
+
+  // Apply initial language (defaults to "en" if bp_lang is unset)
+  applyLanguage(currentLang);
 });
