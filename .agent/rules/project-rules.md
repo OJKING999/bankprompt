@@ -8,7 +8,7 @@
 - **Target Audience:**
   1. คนที่อยากเริ่ม Tracking เงินและดูพอร์ตลงทุน/สินทรัพย์รายตัว
   2. เจ้าของร้าน (ร้านเจ้าของคนเดียว และร้านที่มีทีม/กำลังขยายระบบ)
-- **Forbidden Terms:** Do NOT use `"นักเรียน"`, `"นักศึกษา"`, `"วัยเรียน"`, or outdated package names anywhere on the site (including headings, body copy, badges, FAQ, and meta tags).
+- **Forbidden Terms:** Do NOT use `"นักเรียน"`, `"นักศึกษา"`, `"วัยเรียน"`, `"ชานม"`, or outdated package names anywhere on the site (including headings, body copy, badges, FAQ, and meta tags).
 - **Natural Thai Contact Copy:** Use natural Thai labels for contacting the creator (e.g., `"ทักคุยผู้สร้าง"`, `"ติดต่อผู้สร้าง"`, `"ช่องทางติดต่อโดยตรง"`, `"อีเมลสำหรับติดต่อ"`, `"เปิดแอปอีเมล"`, `"คัดลอกอีเมล"`). Avoid stiff English labels in the creator-contact flow.
 
 ## 3. Visual Direction & Design Tokens (Mobile-First)
@@ -39,15 +39,18 @@
   - **View 2 — พอร์ตการลงทุน:**
     - Summary cards: การเปลี่ยนแปลงรายวัน, กำไร/ขาดทุน, เงินลงทุนรวม, ผลตอบแทนตั้งแต่เริ่มต้น, อัตราแลกเปลี่ยน
     - Asset Allocation donut chart paired with individual asset holdings (`NVDA`, `AAPL`, `PTT.BK`)
+  - **No "บันทึกล่าสุด" Tab:** แอป `Track & Invest` ไม่มีแท็บ `"บันทึกล่าสุด"` ในหน้า Preview หรือหน้าหลัก เพื่อคงหน้าจอให้กระชับและโฟกัสเฉพาะ **ภาพรวมการเงิน** กับ **พอร์ตการลงทุน** เท่านั้น
   - **Bottom Action:** Realistic `"+ บันทึกรายการใหม่"` gold button at the bottom of the preview shell.
   - **Mobile Overflow Safety:** Must never overflow horizontally on mobile screens (320px–390px).
 
 ## 6. Standalone Packages Structure
 All packages are independent Standalone WebApps:
-1. **01 — Track & Invest (Active):** `49 บาท / 30 วัน`
+1. **01 — Track & Invest (Active):**
+   - ราคาปกติ `99 บาท / 30 วัน` — โปรโมชันลดพิเศษเหลือ `49 บาท / 30 วัน` ถึงสิ้นปีหน้า (`31 ธ.ค. 2569 / 2027`) • ไม่มีตัดบัตรอัตโนมัติ
    - สำหรับคนที่อยากเริ่ม Tracking เงินและดูพอร์ตหุ้น/สินทรัพย์รายตัว
    - เก็บข้อมูลบน Google Drive / OneDrive ส่วนตัว (รองรับ Google Sheets / Google Finance)
    - ปักหมุดลงหน้าจอมือถือ (Add to Home Screen) ใช้งานได้เหมือนแอป
+   - **Roadmap (Not Active Yet):** ในอนาคตจะมีการเพิ่มตัวเลือกโปรเหมาจ่าย `3 / 6 / 12 เดือน` (ยังไม่เปิดใช้งานในรอบนี้)
 2. **02 — Solo Shop (Coming Soon):** `199 บาท / 30 วัน`
    - สำหรับร้านเจ้าของคนเดียว (อาหาร / เสื้อผ้า / ร้านเล็ก)
    - เน้น POS กดขายไว แยกเงินร้าน และงบกำไรขาดทุน (P&L)

@@ -149,6 +149,7 @@ document.addEventListener("DOMContentLoaded", () => {
   const summaryEmail = document.getElementById("summary-email");
   const paymentAppName = document.getElementById("payment-app-name");
   const paymentAmount = document.getElementById("payment-amount");
+  const paymentRegularPrice = document.getElementById("payment-regular-price");
   const backToStep1Btn = document.getElementById("back-to-step-1-btn");
   const copyPromptPayBtn = document.getElementById("copy-promptpay-btn");
   const saveQrBtn = document.getElementById("save-qr-btn");
@@ -159,6 +160,7 @@ document.addEventListener("DOMContentLoaded", () => {
   const paymentStatus = document.getElementById("payment-status");
 
   let activePrice = "49.00";
+  let activeRegularPrice = "99.00";
   let activeApp = "Track & Invest";
 
   const goToStep = (stepNumber) => {
@@ -178,10 +180,15 @@ document.addEventListener("DOMContentLoaded", () => {
     btn.addEventListener("click", () => {
       activeApp = btn.getAttribute("data-app-name") || "Track & Invest";
       activePrice = btn.getAttribute("data-price") || "49.00";
+      activeRegularPrice = btn.getAttribute("data-regular-price") || "99.00";
 
       if (modalTitle) modalTitle.textContent = `สมัครใช้งาน ${activeApp}`;
       if (paymentAppName) paymentAppName.textContent = activeApp;
       if (paymentAmount) paymentAmount.textContent = `${activePrice} บาท`;
+      if (paymentRegularPrice) {
+        paymentRegularPrice.textContent = `${activeRegularPrice} บาท`;
+        paymentRegularPrice.hidden = activeRegularPrice === activePrice;
+      }
       if (step1Form) step1Form.reset();
       if (step2Form) step2Form.reset();
       if (paymentSlipName) paymentSlipName.textContent = "ยังไม่ได้เลือกไฟล์สลิป";

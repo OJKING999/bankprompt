@@ -6,7 +6,7 @@
   <title>bankprompt. — เครื่องมือ Track เงิน พอร์ตหุ้น และร้านค้า จบในมือคุณ</title>
   <meta
     name="description"
-    content="bankprompt. เว็บแอปการเงินแบบแยกอิสระ (Standalone) สำหรับคนที่อยากเริ่ม Tracking เงิน ดูพอร์ตลงทุน และเจ้าของร้าน เปิดใช้งานแล้ว: Track & Invest (49 บาท / 30 วัน) ข้อมูลอยู่บน Google Drive / OneDrive ของคุณ 100%"
+    content="bankprompt. เว็บแอปการเงินแบบแยกอิสระ (Standalone) สำหรับคนที่อยากเริ่ม Tracking เงิน ดูพอร์ตลงทุน และเจ้าของร้าน เปิดใช้งานแล้ว: Track & Invest ราคาปกติ 99 บาท ลดพิเศษเหลือ 49 บาท / 30 วัน ถึงสิ้นปีหน้า (31 ธ.ค. 2569 / 2027) ข้อมูลอยู่บน Google Drive / OneDrive ของคุณ 100%"
   />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -305,6 +305,7 @@
               data-open-payment
               data-app-name="Track & Invest"
               data-price="49.00"
+              data-regular-price="99.00"
             >
               + บันทึกรายการใหม่
             </button>
@@ -352,10 +353,11 @@
             <div class="pkg-card__header">
               <h3 class="pkg-card__name">Track &amp; Invest</h3>
               <div class="pkg-card__price">
+                <s class="pkg-card__regular" aria-label="ราคาปกติ 99 บาท">99฿</s>
                 <span class="pkg-card__amount">49</span>
                 <span class="pkg-card__unit">บาท / 30 วัน</span>
               </div>
-              <p class="price-compare">เฉลี่ยวันละ 1.6 บาท • ไม่มีค่าใช้จ่ายแอบแฝง</p>
+              <p class="price-compare">ราคาปกติ 99฿ • ลดพิเศษเหลือ 49฿ ถึงสิ้นปีหน้า (31 ธ.ค. 2569 / 2027) • ไม่มีตัดบัตรอัตโนมัติ</p>
               <p class="pkg-card__summary">
                 สำหรับคนที่อยากเริ่ม Tracking เงินและดูพอร์ตหุ้น/สินทรัพย์รายตัว ให้เห็นภาพรวมชัดในหน้าเดียว
               </p>
@@ -375,8 +377,9 @@
                 data-open-payment
                 data-app-name="Track & Invest"
                 data-price="49.00"
+                data-regular-price="99.00"
               >
-                สมัครใช้งาน Track &amp; Invest (49฿)
+                สมัครใช้งานโปร 49฿ (ปกติ 99฿)
               </button>
             </div>
           </article>
@@ -453,7 +456,7 @@
           <li class="step-card">
             <span class="step-card__num">01</span>
             <h3 class="step-card__title">เลือกแพ็กเกจที่พร้อมใช้งาน</h3>
-            <p class="step-card__desc">เริ่มจาก Track &amp; Invest (49฿ / 30 วัน) แยกอิสระ 100% ไม่มีเงื่อนไขผูกมัด</p>
+            <p class="step-card__desc">เริ่มจาก Track &amp; Invest ราคาปกติ 99฿ ช่วงโปรลดพิเศษเหลือ 49฿ / 30 วัน ถึงสิ้นปีหน้า (31 ธ.ค. 2569 / 2027)</p>
           </li>
 
           <li class="step-card">
@@ -492,7 +495,7 @@
               <span class="faq-icon" aria-hidden="true"></span>
             </button>
             <div class="faq-panel" id="faq-panel-1" role="region" aria-labelledby="faq-btn-1" hidden>
-              <p>ตอนนี้เปิดให้สมัครใช้งาน Track &amp; Invest (49 บาท / 30 วัน) เป็นตัวแรกครับ ส่วน Solo Shop (199 บาท / 30 วัน) และ Team &amp; Scale กำลังพัฒนาและจะทยอยเปิดให้ใช้งานเร็วๆ นี้</p>
+              <p>ตอนนี้เปิดให้สมัครใช้งาน Track &amp; Invest เป็นตัวแรกครับ ราคาปกติ 99 บาท / 30 วัน แต่ช่วงโปรโมชันลดพิเศษเหลือ 49 บาท / 30 วัน ถึงสิ้นปีหน้า (31 ธ.ค. 2569 / 2027) ส่วน Solo Shop (199 บาท / 30 วัน) และ Team &amp; Scale กำลังพัฒนาและจะทยอยเปิดให้ใช้งานเร็วๆ นี้</p>
             </div>
           </div>
 
@@ -660,10 +663,13 @@
             <strong class="payment-summary__app" id="payment-app-name">Track &amp; Invest</strong>
           </div>
           <div class="payment-summary__row">
-            <span class="payment-summary__label">ยอดชำระ</span>
-            <strong class="payment-summary__amount" id="payment-amount">49.00 บาท</strong>
+            <span class="payment-summary__label">ยอดชำระช่วงโปรโมชัน</span>
+            <div class="payment-summary__price-group">
+              <s class="payment-summary__regular" id="payment-regular-price">99.00 บาท</s>
+              <strong class="payment-summary__amount" id="payment-amount">49.00 บาท</strong>
+            </div>
           </div>
-          <p class="payment-summary__note">ใช้งานได้ 30 วันเต็ม • ไม่ตัดบัตรอัตโนมัติ</p>
+          <p class="payment-summary__note">ราคาปกติ 99฿ • ลดพิเศษเหลือ 49฿ ถึงสิ้นปีหน้า (31 ธ.ค. 2569 / 2027) • ไม่มีตัดบัตรอัตโนมัติ</p>
         </div>
 
         <!-- PromptPay Account Info -->

@@ -1139,8 +1139,19 @@ textarea {
 .pkg-card__price {
   display: flex;
   align-items: baseline;
+  flex-wrap: wrap;
   gap: 8px;
   margin-bottom: 10px;
+}
+
+.pkg-card__regular {
+  font-family: var(--font-num);
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: rgba(255, 255, 255, 0.45);
+  text-decoration: line-through;
+  text-decoration-thickness: 2px;
+  font-variant-numeric: tabular-nums;
 }
 
 .pkg-card__amount {
@@ -1648,6 +1659,23 @@ textarea {
 .payment-summary__app {
   font-size: 0.94rem;
   font-weight: 700;
+}
+
+.payment-summary__price-group {
+  display: inline-flex;
+  align-items: baseline;
+  gap: 8px;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+}
+
+.payment-summary__regular {
+  font-family: var(--font-num);
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: rgba(255, 255, 255, 0.48);
+  text-decoration: line-through;
+  font-variant-numeric: tabular-nums;
 }
 
 .payment-summary__amount {
