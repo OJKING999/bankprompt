@@ -21,7 +21,7 @@ const initBankpromptApp = () => {
       hero_eyebrow: "ONE-TIME 199฿ • LIFETIME ACCESS",
       hero_headline: "Track your bank, cash & credit clearly in one screen",
       hero_intro_1:
-        '<strong>bankprompt<span class="hero__brand-dot">.</span></strong> is a collection of standalone web apps designed to make your daily life and money management effortless.',
+        '<strong>bank<span class="hero__brand-dot">prompt</span>.</strong> is a collection of standalone web apps designed to make your daily life and money management effortless.',
       hero_intro_2:
         "Launching with B-Money — track bank accounts, cash wallet, credit card bills, and monthly cashflow in one clean screen. Runs smoothly on mobile & desktop, stored 100% in your own Drive.",
       hero_cta: "Get B-Money (199฿ Lifetime)",
@@ -218,7 +218,7 @@ const initBankpromptApp = () => {
       hero_eyebrow: "จ่ายครั้งเดียว 199฿ • ใช้ได้ตลอดชีพ",
       hero_headline: "จัดการเงินบัญชี เงินสด และบัตรเครดิต ให้ชัดจบในจอเดียว",
       hero_intro_1:
-        '<strong>bankprompt<span class="hero__brand-dot">.</span></strong> พื้นที่รวมเว็บแอปแยกอิสระที่ออกแบบมาเพื่อให้ชีวิตและการจัดการเงินของคุณสะดวกขึ้นในทุกๆ วัน',
+        '<strong>bank<span class="hero__brand-dot">prompt</span>.</strong> พื้นที่รวมเว็บแอปแยกอิสระที่ออกแบบมาเพื่อให้ชีวิตและการจัดการเงินของคุณสะดวกขึ้นในทุกๆ วัน',
       hero_intro_2:
         "เปิดตัวด้วย B-Money แอปจัดการเงินส่วนบุคคลที่แยกบัญชีธนาคาร เงินสด และยอดค้างบัตรเครดิตอย่างชัดเจน ครบจบในจอเดียว ใช้งานลื่นทั้งมือถือและคอม เก็บข้อมูลไว้บน Drive ส่วนตัว 100%",
       hero_cta: "เริ่มใช้ B-Money (199฿ ตลอดชีพ)",

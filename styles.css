@@ -279,40 +279,24 @@ html[lang="th"] .section__title {
 .brand {
   display: inline-flex;
   align-items: center;
-  gap: 10px;
   font-family: var(--font-num);
   font-weight: 800;
-  font-size: 1.2rem;
-  letter-spacing: -0.03em;
-}
-
-.brand__mark {
-  width: 28px;
-  height: 28px;
-  border-radius: 8px;
-  background-color: var(--ink-primary);
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-}
-
-.brand__dot {
-  width: 9px;
-  height: 9px;
-  border-radius: 3px;
-  background-color: var(--yellow-primary);
+  font-size: 1.42rem;
+  line-height: 1;
+  letter-spacing: -0.04em;
+  color: #111315;
 }
 
 .brand__accent {
-  color: var(--yellow-primary);
-}
-
-.brand--inverse .brand__mark {
-  background-color: var(--ink-inverse);
+  color: #f5b700;
 }
 
 .brand--inverse .brand__text {
   color: var(--ink-inverse);
+}
+
+.brand--inverse .brand__accent {
+  color: #f5b700;
 }
 
 .topbar__nav {
@@ -481,7 +465,7 @@ html[lang="th"] .hero__title {
 }
 
 .hero__brand-dot {
-  color: var(--yellow-primary);
+  color: #f5b700;
 }
 
 .hero__intro {
