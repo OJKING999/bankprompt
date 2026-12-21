@@ -8,23 +8,23 @@ const initBankpromptApp = () => {
     en: {
       page_title: "bankprompt. — Standalone Finance & Portfolio Web Apps",
       page_desc:
-        "bankprompt. is a collection of standalone web apps designed to make daily life and money management effortless. Start with Track & Invest: regular 99฿, promo 49฿ / 30 days until 31 Dec 2026 / 2027.",
+        "bankprompt. is a collection of standalone web apps designed to make daily life and money management effortless. Start with Track & Invest: one-time 199฿ lifetime promo (regularly 299฿), valid until Dec 31, 2027.",
       brand_home_aria: "bankprompt. Home",
       nav_aria: "Main navigation",
       nav_packages: "Packages",
       nav_how: "How it works",
       nav_faq: "FAQ",
-      nav_cta: "Start 49฿",
+      nav_cta: "Lifetime 199฿",
       lang_code: "EN",
       lang_toggle_aria: "Switch language to Thai",
 
-      hero_eyebrow: "STANDALONE WEBAPPS • FROM 49฿ / 30 DAYS",
+      hero_eyebrow: "ONE-TIME 199฿ • LIFETIME ACCESS",
       hero_headline: "Track your money & portfolio clearly in one screen",
       hero_intro_1:
         '<strong>bankprompt<span class="hero__brand-dot">.</span></strong> is a collection of standalone web apps designed to make your daily life and money management effortless.',
       hero_intro_2:
         "Launching with our first product to track income, expenses, and investment portfolios — simple, clear, all in one screen. Runs smoothly on both mobile and desktop, with your data stored in your own Drive.",
-      hero_cta: "Start Track & Invest (49฿)",
+      hero_cta: "Start Track & Invest (199฿ Lifetime)",
       hero_contact: "Contact Creator →",
 
       preview_aria: "Track & Invest App Preview",
@@ -71,21 +71,21 @@ const initBankpromptApp = () => {
       highlights_aria: "Core highlights",
       hl_drive:
         "<strong>Personal Google Drive / OneDrive</strong> — Connect your own Google Sheets &amp; Google Finance. You own 100% of your data.",
-      hl_prepaid:
-        "<strong>Scan PromptPay for 30 Full Days</strong> — No automatic credit card billing. E-Receipt sent directly to your email.",
+      hl_lifetime:
+        "<strong>Pay Once, Use for Life</strong> — No recurring fees, PromptPay supported, free bug fixes, and E-Receipt sent to your email.",
 
       badge_active: "Active Now",
-      pkg1_regular_aria: "Regular price 99 THB",
-      pkg1_unit: "THB / 30 Days",
+      pkg1_regular_aria: "Regular price 299 THB",
+      pkg1_unit: "THB • One-time payment",
       pkg1_promo:
-        "Regular 99฿ • Special 49฿ until end of next year (31 Dec 2026 / 2027) • No auto-billing",
+        "Regular 299฿ • Promo 199฿ valid until Dec 31, 2027 • Lifetime access",
       pkg1_summary:
         "For anyone starting to track personal finances and monitor individual stock holdings in one clear screen.",
-      pkg1_f1: "Track cash/bank balances, income, expenses, and category breakdown (%)",
-      pkg1_f2: "Monitor individual investments, P/L, returns, and Asset Allocation",
+      pkg1_f1: "Track cash/bank balances, income, expenses, and individual stock portfolios (P/L & Asset Allocation)",
+      pkg1_f2: "Lifetime access with a one-time payment — no recurring fees & free bug fixes",
       pkg1_f3: "Store 100% of your data in your personal Google Drive / OneDrive",
-      pkg1_f4: "Add to Home Screen on iOS & Android — feels like a native app",
-      pkg1_cta: "Start Track & Invest — 49฿ (Reg. 99฿)",
+      pkg1_f4: "Add to Home Screen on iOS & Android (PWA) — feels like a native app",
+      pkg1_cta: "Get Lifetime Access — 199฿ (Reg. 299฿)",
 
       soon_price_label: "Coming Soon",
       soon_details_locked: "Details revealed soon",
@@ -105,27 +105,27 @@ const initBankpromptApp = () => {
       steps_title: "Get started in 3 simple steps",
       step1_title: "Pick your active app",
       step1_desc:
-        "Start with Track & Invest at promo 49฿ / 30 days (regular 99฿) until 31 Dec 2026 / 2027.",
+        "Start with Track & Invest — one-time 199฿ promo (regularly 299฿), valid until Dec 31, 2027.",
       step2_title: "Log in & Scan PromptPay",
       step2_desc:
-        "Prepay 30 full days with no auto-billing. Upload your slip and receive an E-Receipt by email.",
+        "Pay once via PromptPay to unlock your lifetime license — no recurring charges, with E-Receipt by email.",
       step3_title: "Connect Drive & Pin to Home Screen",
       step3_desc:
-        "Link Google Sheets in your own Drive and tap Add to Home Screen to launch like a native app.",
+        "Link Google Sheets in your own Drive and tap Add to Home Screen — use across devices anytime.",
 
       faq_title: "Frequently Asked Questions",
       faq1_q: "Which app is available now? When are Solo Shop and Team & Scale launching?",
       faq1_a1:
-        "<strong>Track &amp; Invest (Active Now):</strong> Regular 99฿ / 30 days, special launch promo 49฿ / 30 days until 31 Dec 2026 / 2027.",
+        "<strong>Track &amp; Invest (Active Now):</strong> One-time lifetime purchase at 199฿ promo (regularly 299฿), valid until Dec 31, 2027.",
       faq1_a2:
         "<strong>Solo Shop &amp; Team &amp; Scale:</strong> Currently in development and rolling out soon.",
-      faq2_q: "How do I pay? Is there any auto-renewal or credit card charge?",
+      faq2_q: "How do I pay and unlock my lifetime license? Are bug fixes included?",
       faq2_a1: "Log in with your email, scan the PromptPay QR, and upload your transfer slip.",
-      faq2_a2: "Prepaid 30 full days with zero automatic credit card billing.",
-      faq2_a3: "An E-Receipt is sent to your email every time you top up.",
-      faq3_q: "If I don't renew after 30 days, will I lose my data in Google Drive / OneDrive?",
+      faq2_a2: "One-time payment unlocks lifetime access tied to your email — zero recurring charges and free bug-fix updates.",
+      faq2_a3: "An E-Receipt is sent directly to your email after verification.",
+      faq3_q: "What happens if I switch phones or use multiple devices?",
       faq3_a:
-        "Not at all. Your data stays 100% intact in your own Google Drive or OneDrive. You can open it in Google Sheets or export it anytime.",
+        "Not at all. Your lifetime license stays tied to your email, and 100% of your data lives in your personal Google Drive / OneDrive. Just sign in on any device and reconnect Drive.",
       faq4_q: "How does Track & Invest track my stock portfolio?",
       faq4_a1: "Syncs directly with Google Sheets and Google Finance inside your own Drive.",
       faq4_a2: "Displays daily change, P/L, total invested, FX rate, and Asset Allocation.",
@@ -149,7 +149,7 @@ const initBankpromptApp = () => {
       pay_pill_1: "01 Email Login",
       pay_pill_2: "02 PromptPay & Slip",
       pay_step1_desc:
-        "Sign in with your email to link your 30-day access and receive your E-Receipt.",
+        "Sign in with your email to link your lifetime license and receive your E-Receipt.",
       pay_google_btn: "Continue with Google",
       pay_or_email: "or enter your email (Google / Outlook)",
       pay_email_label: "Account Email",
@@ -159,7 +159,7 @@ const initBankpromptApp = () => {
       pay_sum_amount: "Promo Amount",
       pay_currency: "THB",
       pay_sum_note:
-        "Regular 99฿ • Special 49฿ until 31 Dec 2026 / 2027 • No auto-billing",
+        "Regular 299฿ • Promo 199฿ until Dec 31, 2027 • Lifetime license & free bug fixes",
       pay_bank_kicker: "PROMPTPAY • KASIKORNBANK",
       pay_bank_text: "PromptPay: <strong>064-723-8802</strong> • Kasikornbank",
       pay_copy_num: "Copy Number",
@@ -173,7 +173,7 @@ const initBankpromptApp = () => {
       pay_back_btn: "← Change Email",
       pay_confirm_btn: "Confirm Transfer",
       pay_submitted:
-        "Slip received — ready to connect verification API and activate your 30-day access.",
+        "Slip received — ready to connect verification API and activate your lifetime license.",
 
       contact_kicker: "Direct Contact",
       contact_title: "Contact Creator",
@@ -189,23 +189,23 @@ const initBankpromptApp = () => {
     th: {
       page_title: "bankprompt. — เครื่องมือ Track เงิน พอร์ตหุ้น และร้านค้า จบในมือคุณ",
       page_desc:
-        "bankprompt. พื้นที่รวมเว็บแอปแยกอิสระที่ออกแบบมาเพื่อให้ชีวิตและการจัดการเงินของคุณสะดวกขึ้นในทุกๆ วัน เปิดตัวด้วย Track & Invest ราคาปกติ 99฿ ลดเหลือ 49฿ / 30 วัน ถึง 31 ธ.ค. 2569 / 2027",
+        "bankprompt. พื้นที่รวมเว็บแอปแยกอิสระที่ออกแบบมาเพื่อให้ชีวิตและการจัดการเงินของคุณสะดวกขึ้นในทุกๆ วัน เปิดตัวด้วย Track & Invest จ่ายครั้งเดียว 199฿ ใช้ได้ตลอดชีพ (ปกติ 299฿) ถึง 31 ธันวาคม 2027",
       brand_home_aria: "หน้าแรก bankprompt.",
       nav_aria: "เมนูหลัก",
       nav_packages: "แพ็กเกจ",
       nav_how: "วิธีเริ่มใช้",
       nav_faq: "คำถามที่พบบ่อย",
-      nav_cta: "เริ่มใช้ 49฿",
+      nav_cta: "ตลอดชีพ 199฿",
       lang_code: "TH",
       lang_toggle_aria: "สลับภาษาเป็นภาษาอังกฤษ",
 
-      hero_eyebrow: "STANDALONE WEBAPPS • เริ่มต้น 49฿ / 30 วัน",
+      hero_eyebrow: "จ่ายครั้งเดียว 199฿ • ใช้ได้ตลอดชีพ",
       hero_headline: "เริ่ม Track เงินและดูพอร์ตลงทุน ให้ชัดจบในจอเดียว",
       hero_intro_1:
         '<strong>bankprompt<span class="hero__brand-dot">.</span></strong> พื้นที่รวมเว็บแอปแยกอิสระที่ออกแบบมาเพื่อให้ชีวิตและการจัดการเงินของคุณสะดวกขึ้นในทุกๆ วัน',
       hero_intro_2:
         "เปิดตัวด้วยโปรดักต์แรกที่ช่วย Track รายรับ-รายจ่ายและติดตามพอร์ตลงทุน แบบเข้าใจง่าย ครบจบในจอเดียว ใช้งานลื่นได้ทั้งบนมือถือและคอมพิวเตอร์ พร้อมเก็บข้อมูลไว้บน Drive ส่วนตัวของคุณเอง",
-      hero_cta: "เริ่มใช้ Track & Invest (49฿)",
+      hero_cta: "เริ่มใช้ Track & Invest (199฿ ตลอดชีพ)",
       hero_contact: "ทักคุยผู้สร้าง →",
 
       preview_aria: "ตัวอย่างหน้าจอแอป Track & Invest",
@@ -252,21 +252,21 @@ const initBankpromptApp = () => {
       highlights_aria: "จุดเด่นหลัก",
       hl_drive:
         "<strong>Google Drive / OneDrive ส่วนตัว</strong> — เชื่อม Google Sheets &amp; Google Finance เอง ข้อมูลอยู่กับคุณ 100%",
-      hl_prepaid:
-        "<strong>สแกน PromptPay เติม 30 วันเต็ม</strong> — ไม่ตัดบัตรอัตโนมัติ พร้อมใบเสร็จ (E-Receipt) เข้าอีเมล",
+      hl_lifetime:
+        "<strong>จ่ายครั้งเดียว ใช้ได้ตลอดชีพ</strong> — ไม่มีค่ารายเดือน รองรับ PromptPay พร้อมอัปเดตแก้บัคฟรีและใบเสร็จ (E-Receipt) เข้าอีเมล",
 
       badge_active: "เปิดใช้งานแล้ว",
-      pkg1_regular_aria: "ราคาปกติ 99 บาท",
-      pkg1_unit: "บาท / 30 วัน",
+      pkg1_regular_aria: "ราคาปกติ 299 บาท",
+      pkg1_unit: "บาท • จ่ายครั้งเดียว",
       pkg1_promo:
-        "ราคาปกติ 99฿ • ลดพิเศษเหลือ 49฿ ถึงสิ้นปีหน้า (31 ธ.ค. 2569 / 2027) • ไม่มีตัดบัตรอัตโนมัติ",
+        "ราคาปกติ 299฿ • โปรโมชัน 199฿ ถึง 31 ธันวาคม 2027 • ใช้ได้ตลอดชีพ",
       pkg1_summary:
         "สำหรับคนที่อยากเริ่ม Tracking เงินและดูพอร์ตหุ้นรายตัวในจอเดียว",
-      pkg1_f1: "จดยอดเงินสด/เงินโอน รายรับ-รายจ่าย และสัดส่วนหมวดหมู่ (%)",
-      pkg1_f2: "ดูพอร์ตลงทุนรายตัว กำไร/ขาดทุน และ Asset Allocation",
+      pkg1_f1: "จดยอดเงินสด/เงินโอน รายรับ-รายจ่าย สัดส่วนหมวดหมู่ (%) และพอร์ตหุ้นรายตัว",
+      pkg1_f2: "สิทธิ์ใช้งานตลอดชีพ จ่ายครั้งเดียวจบ ไม่มีค่ารายเดือน พร้อมอัปเดตแก้บัคฟรี",
       pkg1_f3: "เก็บข้อมูลบน Google Drive / OneDrive ส่วนตัว 100%",
-      pkg1_f4: "ปักหมุดลงหน้าจอมือถือ เปิดใช้งานได้เหมือนแอปจริง",
-      pkg1_cta: "สมัครใช้งานโปร 49฿ (ปกติ 99฿)",
+      pkg1_f4: "ปักหมุดลงหน้าจอมือถือ (PWA) เปิดใช้งานได้เหมือนแอปจริง",
+      pkg1_cta: "ซื้อสิทธิ์ตลอดชีพ 199฿ (ปกติ 299฿)",
 
       soon_price_label: "เร็วๆ นี้",
       soon_details_locked: "รายละเอียดเปิดเผยเร็วๆ นี้",
@@ -286,28 +286,28 @@ const initBankpromptApp = () => {
       steps_title: "เริ่มใช้งานใน 3 ขั้นตอน",
       step1_title: "เลือกแพ็กเกจที่พร้อมใช้",
       step1_desc:
-        "เริ่มที่ Track & Invest โปร 49฿ / 30 วัน (ปกติ 99฿) ถึง 31 ธ.ค. 2569 / 2027",
+        "เริ่มที่ Track & Invest จ่ายครั้งเดียว 199฿ ตลอดชีพ (ปกติ 299฿) ถึง 31 ธันวาคม 2027",
       step2_title: "ล็อกอิน & สแกน PromptPay",
       step2_desc:
-        "เติมวัน 30 วันเต็ม ไม่ตัดบัตรอัตโนมัติ แนบสลิปแล้วรับ E-Receipt ทางอีเมล",
+        "จ่ายครั้งเดียวผ่าน PromptPay เพื่อปลดล็อกสิทธิ์ตลอดชีพ ไม่มีค่ารายเดือน พร้อมรับ E-Receipt ทางอีเมล",
       step3_title: "เชื่อม Drive & ปักหมุดลงมือถือ",
       step3_desc:
-        "เชื่อม Google Sheets ใน Drive คุณ แล้วกด Add to Home Screen ใช้งานได้ทันที",
+        "เชื่อม Google Sheets ใน Drive คุณ แล้วกด Add to Home Screen ใช้งานข้ามเครื่องได้ทันที",
 
       faq_title: "คำถามที่พบบ่อย",
       faq1_q: "ตอนนี้เปิดให้ใช้งานแพ็กเกจไหนบ้าง? Solo Shop และ Team & Scale เปิดเมื่อไหร่?",
       faq1_a1:
-        "<strong>Track &amp; Invest (เปิดใช้งานแล้ว):</strong> ราคาปกติ 99฿ ช่วงโปรลดพิเศษเหลือ 49฿ / 30 วัน ถึงสิ้นปีหน้า (31 ธ.ค. 2569 / 2027)",
+        "<strong>Track &amp; Invest (เปิดใช้งานแล้ว):</strong> จ่ายครั้งเดียวใช้ได้ตลอดชีพ โปรโมชัน 199฿ (ปกติ 299฿) ถึง 31 ธันวาคม 2027",
       faq1_a2:
         "<strong>Solo Shop &amp; Team &amp; Scale:</strong> กำลังพัฒนาและจะทยอยเปิดให้ใช้งานเร็วๆ นี้",
-      faq2_q: "ชำระเงินยังไง มีตัดบัตรอัตโนมัติไหม และได้ใบเสร็จหรือเปล่า?",
+      faq2_q: "ชำระเงินและปลดล็อกสิทธิ์ตลอดชีพยังไง? มีอัปเดตแก้บัคฟรีไหม?",
       faq2_a1: "ล็อกอินด้วยอีเมล แล้วสแกน PromptPay QR พร้อมแนบสลิป",
-      faq2_a2: "เป็นแบบเติมวัน 30 วันเต็ม ไม่มีตัดบัตรเครดิตอัตโนมัติ",
-      faq2_a3: "ส่งใบเสร็จ (E-Receipt) เข้าอีเมลให้ทุกครั้ง",
-      faq3_q: "ถ้าครบ 30 วันแล้วไม่ต่ออายุ ข้อมูลใน Google Drive / OneDrive จะหายไหม?",
+      faq2_a2: "จ่ายครั้งเดียวปลดล็อกสิทธิ์ตลอดชีพผูกกับอีเมล ไม่มีค่ารายเดือน และรวมอัปเดตแก้บัคฟรี",
+      faq2_a3: "ส่งใบเสร็จ (E-Receipt) เข้าอีเมลให้ทันทีหลังตรวจสอบเรียบร้อย",
+      faq3_q: "ถ้าเปลี่ยนมือถือหรือใช้งานหลายเครื่อง สิทธิ์และข้อมูลใน Drive จะหายไหม?",
       faq3_a:
-        "ไม่หายครับ ข้อมูลบน Google Drive หรือ OneDrive ส่วนตัวของคุณยังอยู่ครบ 100% เปิดดูใน Google Sheets หรือนำไปใช้งานต่อได้ตลอดเวลา",
-      faq4_q: "Track & Invest (49฿) ดูพอร์ตลงทุนยังไง?",
+        "ไม่หายครับ สิทธิ์ตลอดชีพผูกกับอีเมลของคุณ และข้อมูลทั้งหมดอยู่บน Google Drive หรือ OneDrive ส่วนตัว 100% เปลี่ยนเครื่องใหม่แค่ล็อกอินด้วยอีเมลเดิมและเชื่อม Drive ก็ใช้ต่อได้ทันที",
+      faq4_q: "Track & Invest ดูพอร์ตลงทุนยังไง?",
       faq4_a1: "เชื่อมข้อมูลผ่าน Google Sheets และ Google Finance ใน Drive ของคุณเอง",
       faq4_a2: "เห็นการเปลี่ยนแปลงรายวัน กำไร/ขาดทุน เงินลงทุนรวม อัตราแลกเปลี่ยน และ Asset Allocation",
       faq4_a3: "ดูควบคู่กับภาพรวมเงินสด เงินโอน และรายจ่ายประจำวันได้ในหน้าเดียว",
@@ -330,7 +330,7 @@ const initBankpromptApp = () => {
       pay_pill_1: "01 ล็อกอินอีเมล",
       pay_pill_2: "02 ชำระเงิน & แนบสลิป",
       pay_step1_desc:
-        "เข้าสู่ระบบด้วยอีเมลเพื่อผูกสิทธิ์ใช้งาน 30 วัน และรับใบเสร็จ (E-Receipt)",
+        "เข้าสู่ระบบด้วยอีเมลเพื่อผูกสิทธิ์ใช้งานตลอดชีพ และรับใบเสร็จ (E-Receipt)",
       pay_google_btn: "ดำเนินการต่อด้วย Google",
       pay_or_email: "หรือกรอกอีเมลของคุณ (Google / Outlook)",
       pay_email_label: "อีเมลผู้ใช้งาน",
@@ -340,7 +340,7 @@ const initBankpromptApp = () => {
       pay_sum_amount: "ยอดชำระช่วงโปรโมชัน",
       pay_currency: "บาท",
       pay_sum_note:
-        "ราคาปกติ 99฿ • ลดพิเศษเหลือ 49฿ ถึงสิ้นปีหน้า (31 ธ.ค. 2569 / 2027) • ไม่มีตัดบัตรอัตโนมัติ",
+        "ราคาปกติ 299฿ • โปรโมชัน 199฿ ถึง 31 ธันวาคม 2027 • ใช้ได้ตลอดชีพ พร้อมแก้บัคฟรี",
       pay_bank_kicker: "PROMPTPAY • ธนาคารกสิกรไทย",
       pay_bank_text: "พร้อมเพย์ (PromptPay): <strong>064-723-8802</strong> • ธนาคารกสิกรไทย",
       pay_copy_num: "คัดลอกเบอร์",
@@ -354,7 +354,7 @@ const initBankpromptApp = () => {
       pay_back_btn: "← เปลี่ยนอีเมล",
       pay_confirm_btn: "ยืนยันการโอนเงิน",
       pay_submitted:
-        "ได้รับสลิปเรียบร้อย — ระบบพร้อมเชื่อมต่อ API ตรวจสลิปและเปิดสิทธิ์ 30 วันในขั้นถัดไป",
+        "ได้รับสลิปเรียบร้อย — ระบบพร้อมเชื่อมต่อ API ตรวจสลิปและเปิดสิทธิ์ตลอดชีพในขั้นถัดไป",
 
       contact_kicker: "ช่องทางติดต่อโดยตรง",
       contact_title: "ติดต่อผู้สร้าง",
@@ -611,8 +611,8 @@ const initBankpromptApp = () => {
   const paymentSlipName = document.getElementById("payment-slip-name");
   const paymentStatus = document.getElementById("payment-status");
 
-  let activePrice = "49.00";
-  let activeRegularPrice = "99.00";
+  let activePrice = "199.00";
+  let activeRegularPrice = "299.00";
   let activeApp = "Track & Invest";
 
   const goToStep = (stepNumber) => {
@@ -631,8 +631,8 @@ const initBankpromptApp = () => {
   paymentOpenButtons.forEach((btn) => {
     btn.addEventListener("click", () => {
       activeApp = btn.getAttribute("data-app-name") || "Track & Invest";
-      activePrice = btn.getAttribute("data-price") || "49.00";
-      activeRegularPrice = btn.getAttribute("data-regular-price") || "99.00";
+      activePrice = btn.getAttribute("data-price") || "199.00";
+      activeRegularPrice = btn.getAttribute("data-regular-price") || "299.00";
 
       if (modalTitle) modalTitle.textContent = `${t("pay_modal_title_prefix")} ${activeApp}`;
       if (paymentAppName) paymentAppName.textContent = activeApp;
