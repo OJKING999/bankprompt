@@ -573,7 +573,7 @@ html[lang="th"] .hero__title {
 }
 
 /* ==========================================================================
-   Hero Right: Pitch-Black Fintech App Preview (2 Switchable Views)
+   Hero Right: Pitch-Black B-Money App Preview (3 Switchable Views)
    ========================================================================== */
 .bento-preview {
   width: 100%;
@@ -621,6 +621,39 @@ html[lang="th"] .hero__title {
   letter-spacing: 0.03em;
 }
 
+.bento-preview__header-right {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  flex-shrink: 0;
+}
+
+.bento-privacy-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 28px;
+  height: 28px;
+  padding: 0;
+  border-radius: 999px;
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  background-color: var(--bg-dark-card);
+  color: rgba(255, 255, 255, 0.7);
+  cursor: pointer;
+  transition: border-color 0.18s ease, color 0.18s ease, background-color 0.18s ease;
+}
+
+.bento-privacy-btn:hover {
+  border-color: rgba(255, 255, 255, 0.32);
+  color: #ffffff;
+}
+
+.bento-privacy-btn[aria-pressed="true"] {
+  border-color: var(--yellow-bright);
+  background-color: rgba(234, 179, 8, 0.16);
+  color: var(--yellow-bright);
+}
+
 .bento-preview__sync {
   display: inline-flex;
   align-items: center;
@@ -644,10 +677,10 @@ html[lang="th"] .hero__title {
   flex-shrink: 0;
 }
 
-/* 2-Tab Switcher */
+/* 3-Tab B-Money Switcher */
 .bento-tabs {
   display: grid;
-  grid-template-columns: repeat(2, 1fr);
+  grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 4px;
   padding: 4px;
   border-radius: 12px;
@@ -658,14 +691,16 @@ html[lang="th"] .hero__title {
 .bento-tab {
   border: 0;
   background: transparent;
-  padding: 8px 10px;
+  padding: 7px 6px;
   border-radius: 8px;
-  font-size: 0.8rem;
+  font-size: 0.74rem;
   font-weight: 600;
   color: rgba(255, 255, 255, 0.58);
   cursor: pointer;
   transition: background-color 0.18s ease, color 0.18s ease;
   white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
 }
 
 .bento-tab:hover {
@@ -770,6 +805,110 @@ html[lang="th"] .hero__title {
 
 .bento-kpi--gold {
   color: var(--yellow-bright);
+}
+
+.bento-kpi--sky {
+  color: #7dd3fc;
+}
+
+.bento-tile--sky {
+  border-color: rgba(125, 211, 252, 0.28);
+  background: linear-gradient(180deg, rgba(125, 211, 252, 0.08) 0%, #171717 100%);
+}
+
+.bento-pill--sky {
+  background-color: rgba(125, 211, 252, 0.14);
+  color: #7dd3fc;
+}
+
+.bmoney-list {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.bmoney-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 9px 11px;
+  border-radius: 10px;
+  background-color: rgba(255, 255, 255, 0.03);
+  border: 1px solid rgba(255, 255, 255, 0.07);
+}
+
+.bmoney-row__left {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  min-width: 0;
+}
+
+.bmoney-row__title {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  font-size: 0.78rem;
+  font-weight: 600;
+  color: var(--ink-inverse);
+}
+
+.bmoney-row__sub {
+  font-size: 0.66rem;
+  color: rgba(255, 255, 255, 0.5);
+  padding-left: 14px;
+}
+
+.bmoney-row__right {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 2px;
+  flex-shrink: 0;
+}
+
+.bmoney-row__val {
+  font-family: var(--font-num);
+  font-size: 0.84rem;
+  font-weight: 700;
+  color: var(--ink-inverse);
+  font-variant-numeric: tabular-nums;
+}
+
+.bmoney-row__val--sky {
+  color: #7dd3fc;
+}
+
+.bmoney-row__val--green {
+  color: var(--green-bright);
+}
+
+.bmoney-row__tag {
+  font-family: var(--font-mono);
+  font-size: 0.62rem;
+  color: rgba(255, 255, 255, 0.5);
+}
+
+.bmoney-note-strip {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 11px;
+  border-radius: 10px;
+  background-color: rgba(16, 185, 129, 0.1);
+  border: 1px solid rgba(16, 185, 129, 0.24);
+  font-size: 0.7rem;
+  color: #a7f3d0;
+  line-height: 1.4;
+}
+
+.dot--sky {
+  background-color: #7dd3fc;
+}
+
+.dot--silver {
+  background-color: #e4e4e7;
 }
 
 .bento-meta {

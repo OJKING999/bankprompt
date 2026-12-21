@@ -3,10 +3,10 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>bankprompt. — Standalone Finance &amp; Portfolio Web Apps</title>
+  <title>bankprompt. — B-Money &amp; Standalone Personal Finance Web Apps</title>
   <meta
     name="description"
-    content="bankprompt. is a collection of standalone web apps designed to make daily life and money management effortless. Start with Track & Invest: one-time 199฿ lifetime promo (regularly 299฿), valid until Dec 31, 2027."
+    content="bankprompt. is a collection of standalone web apps designed to make daily life and money management effortless. Start with B-Money: one-time 199฿ lifetime promo (regularly 299฿), valid until Dec 31, 2027."
   />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -14,7 +14,7 @@
     href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@500;600&family=IBM+Plex+Sans+Thai:wght@400;500;600;700&family=Mali:wght@600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap"
     rel="stylesheet"
   />
-  <link rel="stylesheet" href="styles.css?v=20261221" />
+  <link rel="stylesheet" href="styles.css?v=20261221b" />
 </head>
 <body>
   <!-- Top Bar -->
@@ -68,7 +68,7 @@
 
           <h1 class="hero__title" id="hero-title">
             <span class="hero__brand-line">bankprompt<span class="hero__brand-dot">.</span></span>
-            <span data-i18n="hero_headline">Track your money &amp; portfolio clearly in one screen</span>
+            <span data-i18n="hero_headline">Track your bank, cash &amp; credit clearly in one screen</span>
           </h1>
 
           <div class="hero__intro">
@@ -76,13 +76,13 @@
               <strong>bankprompt<span class="hero__brand-dot">.</span></strong> is a collection of standalone web apps designed to make your daily life and money management effortless.
             </p>
             <p class="hero__lead" data-i18n="hero_intro_2">
-              Launching with our first product to track income, expenses, and investment portfolios — simple, clear, all in one screen. Runs smoothly on both mobile and desktop, with your data stored in your own Drive.
+              Launching with B-Money — track bank accounts, cash wallet, credit card bills, and monthly cashflow in one clean screen. Runs smoothly on mobile &amp; desktop, stored 100% in your own Drive.
             </p>
           </div>
 
           <div class="hero__actions">
             <a href="#packages" class="btn btn--primary btn--lg" data-i18n="hero_cta">
-              Start Track &amp; Invest (199฿ Lifetime)
+              Get B-Money (199฿ Lifetime)
             </a>
             <button type="button" class="btn-link" data-open-contact data-i18n="hero_contact">
               Contact Creator →
@@ -90,79 +90,107 @@
           </div>
         </div>
 
-        <!-- Hero Right: Dark Fintech App Preview (2 Switchable Views) -->
-        <aside class="bento-preview" aria-label="Track & Invest App Preview" data-i18n-aria="preview_aria">
+        <!-- Hero Right: Dark B-Money App Preview (3 Switchable Views + Privacy Toggle) -->
+        <aside class="bento-preview" aria-label="B-Money App Preview" data-i18n-aria="preview_aria">
           <div class="bento-preview__header">
             <div class="bento-preview__title-group">
-              <span class="bento-preview__app">Track &amp; Invest</span>
-              <span class="bento-preview__sub">Google Sheets • Drive Sync</span>
+              <span class="bento-preview__app">B-Money</span>
+              <span class="bento-preview__sub">Personal Finance • Sheets Sync</span>
             </div>
-            <span class="bento-preview__sync">
-              <span class="bento-preview__sync-dot" aria-hidden="true"></span>
-              <span data-i18n="preview_sync">Drive &amp; Sheets Sync</span>
-            </span>
+            <div class="bento-preview__header-right">
+              <button
+                type="button"
+                class="bento-privacy-btn"
+                id="preview-privacy-toggle"
+                aria-pressed="false"
+                aria-label="Toggle privacy mode"
+                data-i18n-aria="preview_privacy_aria"
+                title="Privacy Mode (*****)"
+              >
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"></path>
+                  <circle cx="12" cy="12" r="3"></circle>
+                </svg>
+              </button>
+              <span class="bento-preview__sync">
+                <span class="bento-preview__sync-dot" aria-hidden="true"></span>
+                <span data-i18n="preview_sync">Drive &amp; Sheets Sync</span>
+              </span>
+            </div>
           </div>
 
-          <!-- 2 Main View Switcher -->
+          <!-- 3 Real B-Money View Tabs -->
           <div class="bento-tabs" role="tablist" aria-label="Switch preview views" data-i18n-aria="preview_tabs_aria">
             <button
               type="button"
               class="bento-tab is-active"
               role="tab"
               aria-selected="true"
-              aria-controls="preview-panel-overview"
-              id="preview-tab-overview"
-              data-preview-tab="overview"
-              data-i18n="preview_tab_overview"
+              aria-controls="preview-panel-dashboard"
+              id="preview-tab-dashboard"
+              data-preview-tab="dashboard"
+              data-i18n="preview_tab_dashboard"
             >
-              Financial Overview
+              Dashboard
             </button>
             <button
               type="button"
               class="bento-tab"
               role="tab"
               aria-selected="false"
-              aria-controls="preview-panel-portfolio"
-              id="preview-tab-portfolio"
-              data-preview-tab="portfolio"
-              data-i18n="preview_tab_portfolio"
+              aria-controls="preview-panel-accounts"
+              id="preview-tab-accounts"
+              data-preview-tab="accounts"
+              data-i18n="preview_tab_accounts"
             >
-              Investment Portfolio
+              Accounts
+            </button>
+            <button
+              type="button"
+              class="bento-tab"
+              role="tab"
+              aria-selected="false"
+              aria-controls="preview-panel-credit"
+              id="preview-tab-credit"
+              data-preview-tab="credit"
+              data-i18n="preview_tab_credit"
+            >
+              Pending Credit
             </button>
           </div>
 
-          <!-- VIEW 1: Financial Overview & Categories -->
+          <!-- VIEW 1: B-Money Dashboard (KPIs + Category Breakdown) -->
           <div
             class="bento-panel"
-            id="preview-panel-overview"
+            id="preview-panel-dashboard"
             role="tabpanel"
-            aria-labelledby="preview-tab-overview"
-            data-preview-panel="overview"
+            aria-labelledby="preview-tab-dashboard"
+            data-preview-panel="dashboard"
           >
-            <!-- 4 KPI Summary Cards -->
+            <!-- 4 Core B-Money KPI Cards -->
             <div class="kpi-grid-2">
               <div class="bento-tile">
-                <span class="bento-label" data-i18n="kpi_balance_label">Total Balance</span>
-                <strong class="bento-kpi">฿14,300</strong>
-                <span class="bento-meta" data-i18n="kpi_balance_meta">Bank 12,450 • Cash 1,850</span>
+                <span class="bento-label" data-i18n="kpi_balance_label">Bank Balance</span>
+                <strong class="bento-kpi" data-mask-value="฿42,850">฿42,850</strong>
+                <span class="bento-meta" data-i18n="kpi_balance_meta">2 Bank Accounts</span>
               </div>
 
               <div class="bento-tile">
-                <span class="bento-label" data-i18n="kpi_income_label">Monthly Income</span>
-                <strong class="bento-kpi bento-kpi--green">+฿18,500</strong>
-                <span class="bento-meta" data-i18n="kpi_income_meta">Salary &amp; Side Income</span>
+                <span class="bento-label" data-i18n="kpi_cash_label">Cash Wallet</span>
+                <strong class="bento-kpi" data-mask-value="฿3,420">฿3,420</strong>
+                <span class="bento-meta" data-i18n="kpi_cash_meta">In +5,000 • Out 1,580</span>
               </div>
 
-              <div class="bento-tile">
-                <span class="bento-label" data-i18n="kpi_spend_label">Monthly Spend</span>
-                <strong class="bento-kpi bento-kpi--red">-฿6,420</strong>
-                <span class="bento-meta" data-i18n="kpi_spend_meta">4 Main Categories</span>
+              <div class="bento-tile bento-tile--sky">
+                <span class="bento-label" data-i18n="kpi_credit_label">Credit Debt</span>
+                <strong class="bento-kpi bento-kpi--sky" data-mask-value="฿4,890">฿4,890</strong>
+                <span class="bento-meta" data-i18n="kpi_credit_meta">Pending Cycle 17–18</span>
               </div>
 
               <div class="bento-tile bento-tile--gold">
                 <span class="bento-label" data-i18n="kpi_net_label">Net Cashflow</span>
-                <strong class="bento-kpi bento-kpi--gold">+฿12,080</strong>
-                <span class="bento-meta" data-i18n="kpi_net_meta">Saved 65.3%</span>
+                <strong class="bento-kpi bento-kpi--gold" data-mask-value="+฿16,420">+฿16,420</strong>
+                <span class="bento-meta" data-i18n="kpi_net_meta">Income 38,500 • Spend 22,080</span>
               </div>
             </div>
 
@@ -170,7 +198,7 @@
             <div class="bento-tile bento-tile--chart">
               <div class="bento-tile__head">
                 <span class="bento-label" data-i18n="cat_title">Category Breakdown (%)</span>
-                <span class="bento-pill bento-pill--gold">฿6,420</span>
+                <span class="bento-pill bento-pill--gold" data-mask-value="฿22,080">฿22,080</span>
               </div>
 
               <div class="donut-layout">
@@ -185,129 +213,178 @@
                   <div class="cat-item">
                     <div class="cat-item__top">
                       <span class="cat-item__name"><i class="dot dot--gold"></i><span data-i18n="cat_food">Food &amp; Drinks</span></span>
-                      <span class="cat-item__pct">46% • ฿2,950</span>
+                      <span class="cat-item__pct" data-mask-value="42% • ฿9,270">42% • ฿9,270</span>
                     </div>
-                    <div class="cat-bar"><span style="width: 46%; background: #eab308;"></span></div>
+                    <div class="cat-bar"><span style="width: 42%; background: #eab308;"></span></div>
                   </div>
 
                   <div class="cat-item">
                     <div class="cat-item__top">
-                      <span class="cat-item__name"><i class="dot dot--green"></i><span data-i18n="cat_transport">Transport &amp; Fuel</span></span>
-                      <span class="cat-item__pct">26% • ฿1,670</span>
+                      <span class="cat-item__name"><i class="dot dot--green"></i><span data-i18n="cat_bills">Essentials &amp; Bills</span></span>
+                      <span class="cat-item__pct" data-mask-value="27% • ฿5,960">27% • ฿5,960</span>
                     </div>
-                    <div class="cat-bar"><span style="width: 26%; background: #10b981;"></span></div>
+                    <div class="cat-bar"><span style="width: 27%; background: #10b981;"></span></div>
                   </div>
 
                   <div class="cat-item">
                     <div class="cat-item__top">
-                      <span class="cat-item__name"><i class="dot dot--amber"></i><span data-i18n="cat_bills">Essentials &amp; Bills</span></span>
-                      <span class="cat-item__pct">18% • ฿1,155</span>
+                      <span class="cat-item__name"><i class="dot dot--amber"></i><span data-i18n="cat_transport">Transport &amp; Fuel</span></span>
+                      <span class="cat-item__pct" data-mask-value="19% • ฿4,200">19% • ฿4,200</span>
                     </div>
-                    <div class="cat-bar"><span style="width: 18%; background: #f59e0b;"></span></div>
+                    <div class="cat-bar"><span style="width: 19%; background: #f59e0b;"></span></div>
                   </div>
 
                   <div class="cat-item">
                     <div class="cat-item__top">
                       <span class="cat-item__name"><i class="dot dot--red"></i><span data-i18n="cat_other">Others</span></span>
-                      <span class="cat-item__pct">10% • ฿645</span>
+                      <span class="cat-item__pct" data-mask-value="12% • ฿2,650">12% • ฿2,650</span>
                     </div>
-                    <div class="cat-bar"><span style="width: 10%; background: #ef4444;"></span></div>
+                    <div class="cat-bar"><span style="width: 12%; background: #ef4444;"></span></div>
                   </div>
                 </div>
               </div>
             </div>
           </div>
 
-          <!-- VIEW 2: Investment Portfolio -->
+          <!-- VIEW 2: B-Money Accounts Overview (Bank, Cash, Credit Cards) -->
           <div
             class="bento-panel"
-            id="preview-panel-portfolio"
+            id="preview-panel-accounts"
             role="tabpanel"
-            aria-labelledby="preview-tab-portfolio"
-            data-preview-panel="portfolio"
+            aria-labelledby="preview-tab-accounts"
+            data-preview-panel="accounts"
             hidden
           >
-            <!-- Portfolio KPI Summary Grid -->
-            <div class="kpi-grid-2">
-              <div class="bento-tile">
-                <span class="bento-label" data-i18n="port_daily_label">Daily Change</span>
-                <strong class="bento-kpi bento-kpi--green">+฿420</strong>
-                <span class="bento-meta bento-meta--green" data-i18n="port_daily_meta">+0.99% Today</span>
-              </div>
-
-              <div class="bento-tile">
-                <span class="bento-label" data-i18n="port_pl_label">Total P/L</span>
-                <strong class="bento-kpi bento-kpi--green">+฿5,450</strong>
-                <span class="bento-meta" data-i18n="port_pl_meta">Cost ฿37,400</span>
-              </div>
-            </div>
-
             <div class="kpi-grid-3">
+              <div class="bento-tile bento-tile--compact">
+                <span class="bento-label" data-i18n="acc_total_bank">Total Bank</span>
+                <strong class="bento-kpi bento-kpi--sm bento-kpi--green" data-mask-value="฿42,850">฿42,850</strong>
+              </div>
+              <div class="bento-tile bento-tile--compact bento-tile--sky">
+                <span class="bento-label" data-i18n="acc_total_credit">Credit Pending</span>
+                <strong class="bento-kpi bento-kpi--sm bento-kpi--sky" data-mask-value="฿4,890">฿4,890</strong>
+              </div>
               <div class="bento-tile bento-tile--compact bento-tile--gold">
-                <span class="bento-label" data-i18n="port_total_label">Total Value</span>
-                <strong class="bento-kpi bento-kpi--sm bento-kpi--gold">฿42,850</strong>
-              </div>
-
-              <div class="bento-tile bento-tile--compact">
-                <span class="bento-label" data-i18n="port_return_label">All-Time Return</span>
-                <strong class="bento-kpi bento-kpi--sm bento-kpi--green">+14.57%</strong>
-              </div>
-
-              <div class="bento-tile bento-tile--compact">
-                <span class="bento-label" data-i18n="port_fx_label">FX Rate</span>
-                <strong class="bento-kpi bento-kpi--sm">34.25 ฿/USD</strong>
+                <span class="bento-label" data-i18n="acc_net_pos">Net Position</span>
+                <strong class="bento-kpi bento-kpi--sm bento-kpi--gold" data-mask-value="฿37,960">฿37,960</strong>
               </div>
             </div>
 
-            <!-- Asset Allocation Donut + Individual Assets -->
             <div class="bento-tile bento-tile--chart">
               <div class="bento-tile__head">
-                <span class="bento-label" data-i18n="alloc_title">Asset Allocation • Holdings</span>
-                <span class="bento-pill bento-pill--green">Google Finance</span>
+                <span class="bento-label" data-i18n="acc_list_title">Accounts &amp; Wallets</span>
+                <span class="bento-pill bento-pill--green" data-i18n="acc_transfer_badge">Transfer-Safe</span>
               </div>
 
-              <div class="donut-layout">
-                <div class="donut-chart donut-chart--alloc" aria-hidden="true">
-                  <div class="donut-chart__hole">
-                    <span class="donut-chart__sub" data-i18n="alloc_center_sub">Portfolio</span>
-                    <strong class="donut-chart__val" data-i18n="alloc_center_val">3 Assets</strong>
+              <div class="bmoney-list">
+                <div class="bmoney-row">
+                  <div class="bmoney-row__left">
+                    <span class="bmoney-row__title"><i class="dot dot--green"></i><span data-i18n="acc_main_name">Main Bank Account</span></span>
+                    <span class="bmoney-row__sub" data-i18n="acc_main_sub">Daily Spending &amp; Salary</span>
+                  </div>
+                  <div class="bmoney-row__right">
+                    <strong class="bmoney-row__val bmoney-row__val--green" data-mask-value="฿28,450">฿28,450</strong>
+                    <span class="bmoney-row__tag">BANK</span>
                   </div>
                 </div>
 
-                <div class="asset-list">
-                  <div class="asset-row">
-                    <div class="asset-row__left">
-                      <span class="asset-ticker"><i class="dot dot--gold"></i>NVDA</span>
-                      <span class="asset-sub" data-i18n="asset_nvda_sub">43% • Cost ฿15,200</span>
-                    </div>
-                    <div class="asset-row__right">
-                      <strong class="asset-val">฿18,450</strong>
-                      <span class="asset-pl asset-pl--up">+฿3,250 (+21.4%)</span>
-                    </div>
+                <div class="bmoney-row">
+                  <div class="bmoney-row__left">
+                    <span class="bmoney-row__title"><i class="dot dot--gold"></i><span data-i18n="acc_save_name">Savings Reserve</span></span>
+                    <span class="bmoney-row__sub" data-i18n="acc_save_sub">Emergency &amp; Goals</span>
                   </div>
-
-                  <div class="asset-row">
-                    <div class="asset-row__left">
-                      <span class="asset-ticker"><i class="dot dot--green"></i>AAPL</span>
-                      <span class="asset-sub" data-i18n="asset_aapl_sub">34% • Cost ฿12,800</span>
-                    </div>
-                    <div class="asset-row__right">
-                      <strong class="asset-val">฿14,600</strong>
-                      <span class="asset-pl asset-pl--up">+฿1,800 (+14.1%)</span>
-                    </div>
-                  </div>
-
-                  <div class="asset-row">
-                    <div class="asset-row__left">
-                      <span class="asset-ticker"><i class="dot dot--amber"></i>PTT.BK</span>
-                      <span class="asset-sub" data-i18n="asset_ptt_sub">23% • Cost ฿9,400</span>
-                    </div>
-                    <div class="asset-row__right">
-                      <strong class="asset-val">฿9,800</strong>
-                      <span class="asset-pl asset-pl--up">+฿400 (+4.3%)</span>
-                    </div>
+                  <div class="bmoney-row__right">
+                    <strong class="bmoney-row__val" data-mask-value="฿14,400">฿14,400</strong>
+                    <span class="bmoney-row__tag">BANK</span>
                   </div>
                 </div>
+
+                <div class="bmoney-row">
+                  <div class="bmoney-row__left">
+                    <span class="bmoney-row__title"><i class="dot dot--silver"></i><span data-i18n="acc_cash_name">Cash Wallet</span></span>
+                    <span class="bmoney-row__sub" data-i18n="acc_cash_sub">Tracked Separately from Bank</span>
+                  </div>
+                  <div class="bmoney-row__right">
+                    <strong class="bmoney-row__val" data-mask-value="฿3,420">฿3,420</strong>
+                    <span class="bmoney-row__tag">CASH</span>
+                  </div>
+                </div>
+
+                <div class="bmoney-row">
+                  <div class="bmoney-row__left">
+                    <span class="bmoney-row__title"><i class="dot dot--sky"></i><span data-i18n="acc_card_name">Primary Credit Card</span></span>
+                    <span class="bmoney-row__sub" data-i18n="acc_card_sub">Unpaid Current Cycle</span>
+                  </div>
+                  <div class="bmoney-row__right">
+                    <strong class="bmoney-row__val bmoney-row__val--sky" data-mask-value="-฿4,890">-฿4,890</strong>
+                    <span class="bmoney-row__tag">CREDIT</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- VIEW 3: B-Money Pending Credit & Settlement -->
+          <div
+            class="bento-panel"
+            id="preview-panel-credit"
+            role="tabpanel"
+            aria-labelledby="preview-tab-credit"
+            data-preview-panel="credit"
+            hidden
+          >
+            <div class="bento-tile bento-tile--sky">
+              <div class="bento-tile__head">
+                <span class="bento-label" data-i18n="cre_pending_label">Pending Credit Total</span>
+                <span class="bento-pill bento-pill--sky" data-i18n="cre_cycle_pill">Cycle 17–18 • 3 Items</span>
+              </div>
+              <strong class="bento-kpi bento-kpi--sky" data-mask-value="฿4,890">฿4,890</strong>
+              <span class="bento-meta" data-i18n="cre_pending_meta">Ready for batch bill settlement</span>
+            </div>
+
+            <div class="bento-tile bento-tile--chart">
+              <div class="bento-tile__head">
+                <span class="bento-label" data-i18n="cre_breakdown_title">Pending Breakdown</span>
+                <span class="bento-pill bento-pill--gold" data-i18n="cre_status_pill">Unpaid</span>
+              </div>
+
+              <div class="bmoney-list">
+                <div class="bmoney-row">
+                  <div class="bmoney-row__left">
+                    <span class="bmoney-row__title"><i class="dot dot--gold"></i><span data-i18n="cre_item1_name">Online Shopping</span></span>
+                    <span class="bmoney-row__sub" data-i18n="cre_item1_sub">Card • 14 Dec</span>
+                  </div>
+                  <div class="bmoney-row__right">
+                    <strong class="bmoney-row__val bmoney-row__val--sky" data-mask-value="฿1,920">฿1,920</strong>
+                    <span class="bmoney-row__tag">39%</span>
+                  </div>
+                </div>
+
+                <div class="bmoney-row">
+                  <div class="bmoney-row__left">
+                    <span class="bmoney-row__title"><i class="dot dot--green"></i><span data-i18n="cre_item2_name">Dining &amp; Coffee</span></span>
+                    <span class="bmoney-row__sub" data-i18n="cre_item2_sub">Card • 11 Dec</span>
+                  </div>
+                  <div class="bmoney-row__right">
+                    <strong class="bmoney-row__val bmoney-row__val--sky" data-mask-value="฿1,850">฿1,850</strong>
+                    <span class="bmoney-row__tag">38%</span>
+                  </div>
+                </div>
+
+                <div class="bmoney-row">
+                  <div class="bmoney-row__left">
+                    <span class="bmoney-row__title"><i class="dot dot--sky"></i><span data-i18n="cre_item3_name">Subscriptions &amp; Bills</span></span>
+                    <span class="bmoney-row__sub" data-i18n="cre_item3_sub">Card • 05 Dec</span>
+                  </div>
+                  <div class="bmoney-row__right">
+                    <strong class="bmoney-row__val bmoney-row__val--sky" data-mask-value="฿1,120">฿1,120</strong>
+                    <span class="bmoney-row__tag">23%</span>
+                  </div>
+                </div>
+              </div>
+
+              <div class="bmoney-note-strip" data-i18n="cre_no_double_note">
+                Zero double-counting: paying your credit bill never inflates monthly spend.
               </div>
             </div>
           </div>
@@ -318,12 +395,12 @@
               type="button"
               class="bento-add-btn"
               data-open-payment
-              data-app-name="Track & Invest"
+              data-app-name="B-Money"
               data-price="199.00"
               data-regular-price="299.00"
               data-i18n="preview_add_btn"
             >
-              + Add Transaction
+              + New Entry
             </button>
           </div>
         </aside>
@@ -346,20 +423,20 @@
           <div class="highlight-card">
             <span class="highlight-card__label">01 / YOUR OWN DRIVE</span>
             <p class="highlight-card__text" data-i18n-html="hl_drive">
-              <strong>Personal Google Drive / OneDrive</strong> — Connect your own Google Sheets &amp; Google Finance. You own 100% of your data.
+              <strong>Personal Google Drive / OneDrive</strong> — Sync with your own Google Sheets &amp; Local Backup. You own 100% of your data.
             </p>
           </div>
           <div class="highlight-card">
-            <span class="highlight-card__label">02 / LIFETIME LICENSE</span>
+            <span class="highlight-card__label">02 / LIFETIME ACCESS</span>
             <p class="highlight-card__text" data-i18n-html="hl_lifetime">
-              <strong>Pay Once, Use for Life</strong> — No recurring fees, PromptPay supported, free bug fixes, and E-Receipt sent to your email.
+              <strong>Pay Once, Use for Life</strong> — PromptPay one-time payment, no recurring fees, free bug fixes, and E-Receipt sent to your email.
             </p>
           </div>
         </div>
 
         <!-- 3 Standalone Pricing Cards -->
         <div class="pricing-grid">
-          <!-- Package 01: Track & Invest (Active) -->
+          <!-- Package 01: B-Money (Active) -->
           <article class="pkg-card pkg-card--active">
             <div class="pkg-card__top">
               <span class="mono-label mono-label--dark">01 / STANDALONE • ACTIVE</span>
@@ -367,7 +444,7 @@
             </div>
 
             <div class="pkg-card__header">
-              <h3 class="pkg-card__name">Track &amp; Invest</h3>
+              <h3 class="pkg-card__name">B-Money</h3>
               <div class="pkg-card__price">
                 <s class="pkg-card__regular" aria-label="Regular price 299 THB" data-i18n-aria="pkg1_regular_aria">299฿</s>
                 <span class="pkg-card__amount">199</span>
@@ -377,15 +454,15 @@
                 Regular 299฿ • Promo 199฿ valid until Dec 31, 2027 • Lifetime access
               </p>
               <p class="pkg-card__summary" data-i18n="pkg1_summary">
-                For anyone starting to track personal finances and monitor individual stock holdings in one clear screen.
+                For anyone who wants clear control over bank accounts, cash wallet, credit card bills, and monthly cashflow in one screen.
               </p>
             </div>
 
             <ul class="pkg-features">
-              <li data-i18n="pkg1_f1">Track cash/bank balances, income, expenses, and individual stock portfolios (P/L &amp; Asset Allocation)</li>
-              <li data-i18n="pkg1_f2">Lifetime access with a one-time payment — no recurring fees &amp; free bug fixes</li>
-              <li data-i18n="pkg1_f3">Store 100% of your data in your personal Google Drive / OneDrive</li>
-              <li data-i18n="pkg1_f4">Add to Home Screen on iOS &amp; Android (PWA) — feels like a native app</li>
+              <li data-i18n="pkg1_f1">Track multiple bank accounts, cash wallet, and inter-account transfers cleanly</li>
+              <li data-i18n="pkg1_f2">Manage pending credit card bills &amp; batch settlements with zero double-counting</li>
+              <li data-i18n="pkg1_f3">Lifetime access (one-time payment) with free bug fixes, Privacy Mode &amp; PIN Lock</li>
+              <li data-i18n="pkg1_f4">100% private Google Drive / Local backup + Add to Home Screen (PWA)</li>
             </ul>
 
             <div class="pkg-card__footer">
@@ -393,12 +470,12 @@
                 type="button"
                 class="btn btn--primary btn--full"
                 data-open-payment
-                data-app-name="Track & Invest"
+                data-app-name="B-Money"
                 data-price="199.00"
                 data-regular-price="299.00"
                 data-i18n="pkg1_cta"
               >
-                Get Lifetime Access — 199฿ (Reg. 299฿)
+                Get B-Money Lifetime — 199฿ (Reg. 299฿)
               </button>
             </div>
           </article>
@@ -423,7 +500,7 @@
             <div class="pkg-details-locked">
               <ul class="pkg-features" aria-hidden="true">
                 <li data-i18n="pkg2_f1">Fast POS checkout for cash &amp; bank transfers, in-store and online</li>
-                <li data-i18n="pkg2_f2">Keep shop finances separate from personal money with stock purchase logs</li>
+                <li data-i18n="pkg2_f2">Keep shop finances separate from personal money with inventory purchase logs</li>
                 <li data-i18n="pkg2_f3">Automatic Profit &amp; Loss (P&amp;L) summaries with Excel / CSV export</li>
               </ul>
               <div class="pkg-details-locked__overlay">
@@ -496,7 +573,7 @@
           <li class="step-card">
             <span class="step-card__num">01</span>
             <h3 class="step-card__title" data-i18n="step1_title">Pick your active app</h3>
-            <p class="step-card__desc" data-i18n="step1_desc">Start with Track &amp; Invest — one-time 199฿ promo (regularly 299฿), valid until Dec 31, 2027.</p>
+            <p class="step-card__desc" data-i18n="step1_desc">Start with B-Money — one-time 199฿ promo (regularly 299฿), valid until Dec 31, 2027.</p>
           </li>
 
           <li class="step-card">
@@ -508,7 +585,7 @@
           <li class="step-card">
             <span class="step-card__num">03</span>
             <h3 class="step-card__title" data-i18n="step3_title">Connect Drive &amp; Pin to Home Screen</h3>
-            <p class="step-card__desc" data-i18n="step3_desc">Link Google Sheets in your own Drive and tap Add to Home Screen — use across devices anytime.</p>
+            <p class="step-card__desc" data-i18n="step3_desc">Sync with Google Drive or Local Backup and tap Add to Home Screen — use across devices anytime.</p>
           </li>
         </ol>
       </div>
@@ -536,7 +613,7 @@
             </button>
             <div class="faq-panel" id="faq-panel-1" role="region" aria-labelledby="faq-btn-1" hidden>
               <ul class="faq-bullets">
-                <li data-i18n-html="faq1_a1"><strong>Track &amp; Invest (Active Now):</strong> One-time lifetime purchase at 199฿ promo (regularly 299฿), valid until Dec 31, 2027.</li>
+                <li data-i18n-html="faq1_a1"><strong>B-Money (Active Now):</strong> One-time lifetime purchase at 199฿ promo (regularly 299฿), valid until Dec 31, 2027.</li>
                 <li data-i18n-html="faq1_a2"><strong>Solo Shop &amp; Team &amp; Scale:</strong> Currently in development and rolling out soon.</li>
               </ul>
             </div>
@@ -586,14 +663,14 @@
               aria-controls="faq-panel-4"
               id="faq-btn-4"
             >
-              <span data-i18n="faq4_q">How does Track &amp; Invest track my stock portfolio?</span>
+              <span data-i18n="faq4_q">How does B-Money handle credit cards, cash wallet, and privacy?</span>
               <span class="faq-icon" aria-hidden="true"></span>
             </button>
             <div class="faq-panel" id="faq-panel-4" role="region" aria-labelledby="faq-btn-4" hidden>
               <ul class="faq-bullets">
-                <li data-i18n="faq4_a1">Syncs directly with Google Sheets and Google Finance inside your own Drive.</li>
-                <li data-i18n="faq4_a2">Displays daily change, P/L, total invested, FX rate, and Asset Allocation.</li>
-                <li data-i18n="faq4_a3">Works alongside your cash/bank balances and daily spending in one clean dashboard.</li>
+                <li data-i18n="faq4_a1">Separates Bank Accounts, Cash Wallet, and Pending Credit bills with zero double-counting when you pay your card.</li>
+                <li data-i18n="faq4_a2">Includes one-tap Privacy Mode (*****), 4-digit PIN Lock, and Dark/Light themes.</li>
+                <li data-i18n="faq4_a3">Gives you Category Breakdown (%) and Monthly/Yearly Cashflow Trends synced to your own Drive or Local Backup.</li>
               </ul>
             </div>
           </div>
@@ -630,12 +707,12 @@
             <span class="brand__text">bankprompt<span class="brand__accent">.</span></span>
           </a>
           <p class="footer__tagline" data-i18n="footer_tagline">
-            Standalone web apps for personal finance, investing, and shops — 100% stored on your own Drive.
+            Standalone web apps for personal finance and shops — 100% stored on your own Drive.
           </p>
         </div>
 
         <div class="footer__cta-col">
-          <p class="footer__cta-label" data-i18n="footer_cta_label">Start Track &amp; Invest or reach out directly</p>
+          <p class="footer__cta-label" data-i18n="footer_cta_label">Start B-Money or reach out directly</p>
           <div class="footer__actions">
             <a href="#packages" class="btn btn--primary" data-i18n="footer_btn_packages">
               View Packages
@@ -665,7 +742,7 @@
       <div class="modal__head">
         <div>
           <span class="mono-label" id="payment-step-kicker">STEP 01 / 02 • LOGIN EMAIL</span>
-          <h2 class="modal__title" id="payment-modal-title">Start Track &amp; Invest</h2>
+          <h2 class="modal__title" id="payment-modal-title">Start B-Money</h2>
         </div>
         <button type="button" class="modal__close" aria-label="Close dialog" data-i18n-aria="modal_close_aria" data-close-payment>&times;</button>
       </div>
@@ -711,7 +788,7 @@
           </div>
           <div class="payment-summary__row">
             <span class="payment-summary__label" data-i18n="pay_sum_app">Selected App</span>
-            <strong class="payment-summary__app" id="payment-app-name">Track &amp; Invest</strong>
+            <strong class="payment-summary__app" id="payment-app-name">B-Money</strong>
           </div>
           <div class="payment-summary__row">
             <span class="payment-summary__label" data-i18n="pay_sum_amount">Promo Amount</span>
@@ -809,7 +886,7 @@
         <button type="button" class="modal__close" aria-label="Close dialog" data-i18n-aria="modal_close_aria" data-close-contact>&times;</button>
       </div>
       <p class="modal__desc" data-i18n="contact_desc">
-        Questions about Track &amp; Invest, Solo Shop, Team &amp; Scale, or feature ideas? Reach out directly by email below.
+        Questions about B-Money, Solo Shop, Team &amp; Scale, or feature ideas? Reach out directly by email below.
       </p>
 
       <div class="contact-email-box">
@@ -835,6 +912,6 @@
   </div>
 
   <script src="https://cdn.jsdelivr.net/npm/qrcode-generator@1.4.4/qrcode.min.js" defer></script>
-  <script src="script.js?v=20261221" defer></script>
+  <script src="script.js?v=20261221b" defer></script>
 </body>
 </html>

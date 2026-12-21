@@ -6,9 +6,9 @@ const initBankpromptApp = () => {
 
   const I18N = {
     en: {
-      page_title: "bankprompt. — Standalone Finance & Portfolio Web Apps",
+      page_title: "bankprompt. — B-Money & Standalone Personal Finance Web Apps",
       page_desc:
-        "bankprompt. is a collection of standalone web apps designed to make daily life and money management effortless. Start with Track & Invest: one-time 199฿ lifetime promo (regularly 299฿), valid until Dec 31, 2027.",
+        "bankprompt. is a collection of standalone web apps designed to make daily life and money management effortless. Start with B-Money: one-time 199฿ lifetime promo (regularly 299฿), valid until Dec 31, 2027.",
       brand_home_aria: "bankprompt. Home",
       nav_aria: "Main navigation",
       nav_packages: "Packages",
@@ -19,50 +19,66 @@ const initBankpromptApp = () => {
       lang_toggle_aria: "Switch language to Thai",
 
       hero_eyebrow: "ONE-TIME 199฿ • LIFETIME ACCESS",
-      hero_headline: "Track your money & portfolio clearly in one screen",
+      hero_headline: "Track your bank, cash & credit clearly in one screen",
       hero_intro_1:
         '<strong>bankprompt<span class="hero__brand-dot">.</span></strong> is a collection of standalone web apps designed to make your daily life and money management effortless.',
       hero_intro_2:
-        "Launching with our first product to track income, expenses, and investment portfolios — simple, clear, all in one screen. Runs smoothly on both mobile and desktop, with your data stored in your own Drive.",
-      hero_cta: "Start Track & Invest (199฿ Lifetime)",
+        "Launching with B-Money — track bank accounts, cash wallet, credit card bills, and monthly cashflow in one clean screen. Runs smoothly on mobile & desktop, stored 100% in your own Drive.",
+      hero_cta: "Get B-Money (199฿ Lifetime)",
       hero_contact: "Contact Creator →",
 
-      preview_aria: "Track & Invest App Preview",
+      preview_aria: "B-Money App Preview",
+      preview_privacy_aria: "Toggle privacy mode",
       preview_sync: "Drive & Sheets Sync",
       preview_tabs_aria: "Switch preview views",
-      preview_tab_overview: "Financial Overview",
-      preview_tab_portfolio: "Investment Portfolio",
+      preview_tab_dashboard: "Dashboard",
+      preview_tab_accounts: "Accounts",
+      preview_tab_credit: "Pending Credit",
 
-      kpi_balance_label: "Total Balance",
-      kpi_balance_meta: "Bank 12,450 • Cash 1,850",
-      kpi_income_label: "Monthly Income",
-      kpi_income_meta: "Salary & Side Income",
-      kpi_spend_label: "Monthly Spend",
-      kpi_spend_meta: "4 Main Categories",
+      kpi_balance_label: "Bank Balance",
+      kpi_balance_meta: "2 Bank Accounts",
+      kpi_cash_label: "Cash Wallet",
+      kpi_cash_meta: "In +5,000 • Out 1,580",
+      kpi_credit_label: "Credit Debt",
+      kpi_credit_meta: "Pending Cycle 17–18",
       kpi_net_label: "Net Cashflow",
-      kpi_net_meta: "Saved 65.3%",
+      kpi_net_meta: "Income 38,500 • Spend 22,080",
 
       cat_title: "Category Breakdown (%)",
       cat_total_label: "Total Spend",
       cat_food: "Food & Drinks",
-      cat_transport: "Transport & Fuel",
       cat_bills: "Essentials & Bills",
+      cat_transport: "Transport & Fuel",
       cat_other: "Others",
 
-      port_daily_label: "Daily Change",
-      port_daily_meta: "+0.99% Today",
-      port_pl_label: "Total P/L",
-      port_pl_meta: "Cost ฿37,400",
-      port_total_label: "Total Value",
-      port_return_label: "All-Time Return",
-      port_fx_label: "FX Rate",
-      alloc_title: "Asset Allocation • Holdings",
-      alloc_center_sub: "Portfolio",
-      alloc_center_val: "3 Assets",
-      asset_nvda_sub: "43% • Cost ฿15,200",
-      asset_aapl_sub: "34% • Cost ฿12,800",
-      asset_ptt_sub: "23% • Cost ฿9,400",
-      preview_add_btn: "+ Add Transaction",
+      acc_total_bank: "Total Bank",
+      acc_total_credit: "Credit Pending",
+      acc_net_pos: "Net Position",
+      acc_list_title: "Accounts & Wallets",
+      acc_transfer_badge: "Transfer-Safe",
+      acc_main_name: "Main Bank Account",
+      acc_main_sub: "Daily Spending & Salary",
+      acc_save_name: "Savings Reserve",
+      acc_save_sub: "Emergency & Goals",
+      acc_cash_name: "Cash Wallet",
+      acc_cash_sub: "Tracked Separately from Bank",
+      acc_card_name: "Primary Credit Card",
+      acc_card_sub: "Unpaid Current Cycle",
+
+      cre_pending_label: "Pending Credit Total",
+      cre_cycle_pill: "Cycle 17–18 • 3 Items",
+      cre_pending_meta: "Ready for batch bill settlement",
+      cre_breakdown_title: "Pending Breakdown",
+      cre_status_pill: "Unpaid",
+      cre_item1_name: "Online Shopping",
+      cre_item1_sub: "Card • 14 Dec",
+      cre_item2_name: "Dining & Coffee",
+      cre_item2_sub: "Card • 11 Dec",
+      cre_item3_name: "Subscriptions & Bills",
+      cre_item3_sub: "Card • 05 Dec",
+      cre_no_double_note:
+        "Zero double-counting: paying your credit bill never inflates monthly spend.",
+      preview_add_btn: "+ New Entry",
 
       pkg_kicker: "STANDALONE APPS • INDEPENDENT MODULES",
       pkg_title: "Choose the app that fits your goals",
@@ -70,9 +86,9 @@ const initBankpromptApp = () => {
         "Every app works independently with no forced bundles. Start with our first live app today.",
       highlights_aria: "Core highlights",
       hl_drive:
-        "<strong>Personal Google Drive / OneDrive</strong> — Connect your own Google Sheets &amp; Google Finance. You own 100% of your data.",
+        "<strong>Personal Google Drive / OneDrive</strong> — Sync with your own Google Sheets &amp; Local Backup. You own 100% of your data.",
       hl_lifetime:
-        "<strong>Pay Once, Use for Life</strong> — No recurring fees, PromptPay supported, free bug fixes, and E-Receipt sent to your email.",
+        "<strong>Pay Once, Use for Life</strong> — PromptPay one-time payment, no recurring fees, free bug fixes, and E-Receipt sent to your email.",
 
       badge_active: "Active Now",
       pkg1_regular_aria: "Regular price 299 THB",
@@ -80,12 +96,12 @@ const initBankpromptApp = () => {
       pkg1_promo:
         "Regular 299฿ • Promo 199฿ valid until Dec 31, 2027 • Lifetime access",
       pkg1_summary:
-        "For anyone starting to track personal finances and monitor individual stock holdings in one clear screen.",
-      pkg1_f1: "Track cash/bank balances, income, expenses, and individual stock portfolios (P/L & Asset Allocation)",
-      pkg1_f2: "Lifetime access with a one-time payment — no recurring fees & free bug fixes",
-      pkg1_f3: "Store 100% of your data in your personal Google Drive / OneDrive",
-      pkg1_f4: "Add to Home Screen on iOS & Android (PWA) — feels like a native app",
-      pkg1_cta: "Get Lifetime Access — 199฿ (Reg. 299฿)",
+        "For anyone who wants clear control over bank accounts, cash wallet, credit card bills, and monthly cashflow in one screen.",
+      pkg1_f1: "Track multiple bank accounts, cash wallet, and inter-account transfers cleanly",
+      pkg1_f2: "Manage pending credit card bills & batch settlements with zero double-counting",
+      pkg1_f3: "Lifetime access (one-time payment) with free bug fixes, Privacy Mode & PIN Lock",
+      pkg1_f4: "100% private Google Drive / Local backup + Add to Home Screen (PWA)",
+      pkg1_cta: "Get B-Money Lifetime — 199฿ (Reg. 299฿)",
 
       soon_price_label: "Coming Soon",
       soon_details_locked: "Details revealed soon",
@@ -93,7 +109,7 @@ const initBankpromptApp = () => {
       pkg2_summary:
         "Built for solo business owners (food, apparel, small shops) — fast POS checkout, separate shop cashflow, and clear P&L.",
       pkg2_f1: "Fast POS checkout for cash & bank transfers, in-store and online",
-      pkg2_f2: "Keep shop finances separate from personal money with stock purchase logs",
+      pkg2_f2: "Keep shop finances separate from personal money with inventory purchase logs",
       pkg2_f3: "Automatic Profit & Loss (P&L) summaries with Excel / CSV export",
 
       pkg3_summary:
@@ -105,18 +121,18 @@ const initBankpromptApp = () => {
       steps_title: "Get started in 3 simple steps",
       step1_title: "Pick your active app",
       step1_desc:
-        "Start with Track & Invest — one-time 199฿ promo (regularly 299฿), valid until Dec 31, 2027.",
+        "Start with B-Money — one-time 199฿ promo (regularly 299฿), valid until Dec 31, 2027.",
       step2_title: "Log in & Scan PromptPay",
       step2_desc:
         "Pay once via PromptPay to unlock your lifetime license — no recurring charges, with E-Receipt by email.",
       step3_title: "Connect Drive & Pin to Home Screen",
       step3_desc:
-        "Link Google Sheets in your own Drive and tap Add to Home Screen — use across devices anytime.",
+        "Sync with Google Drive or Local Backup and tap Add to Home Screen — use across devices anytime.",
 
       faq_title: "Frequently Asked Questions",
       faq1_q: "Which app is available now? When are Solo Shop and Team & Scale launching?",
       faq1_a1:
-        "<strong>Track &amp; Invest (Active Now):</strong> One-time lifetime purchase at 199฿ promo (regularly 299฿), valid until Dec 31, 2027.",
+        "<strong>B-Money (Active Now):</strong> One-time lifetime purchase at 199฿ promo (regularly 299฿), valid until Dec 31, 2027.",
       faq1_a2:
         "<strong>Solo Shop &amp; Team &amp; Scale:</strong> Currently in development and rolling out soon.",
       faq2_q: "How do I pay and unlock my lifetime license? Are bug fixes included?",
@@ -126,17 +142,17 @@ const initBankpromptApp = () => {
       faq3_q: "What happens if I switch phones or use multiple devices?",
       faq3_a:
         "Not at all. Your lifetime license stays tied to your email, and 100% of your data lives in your personal Google Drive / OneDrive. Just sign in on any device and reconnect Drive.",
-      faq4_q: "How does Track & Invest track my stock portfolio?",
-      faq4_a1: "Syncs directly with Google Sheets and Google Finance inside your own Drive.",
-      faq4_a2: "Displays daily change, P/L, total invested, FX rate, and Asset Allocation.",
-      faq4_a3: "Works alongside your cash/bank balances and daily spending in one clean dashboard.",
+      faq4_q: "How does B-Money handle credit cards, cash wallet, and privacy?",
+      faq4_a1: "Separates Bank Accounts, Cash Wallet, and Pending Credit bills with zero double-counting when you pay your card.",
+      faq4_a2: "Includes one-tap Privacy Mode (*****), 4-digit PIN Lock, and Dark/Light themes.",
+      faq4_a3: "Gives you Category Breakdown (%) and Monthly/Yearly Cashflow Trends synced to your own Drive or Local Backup.",
       faq5_q: "Do I need to download an app from the App Store or Play Store?",
       faq5_a:
         "No download required. Open it in Safari or Chrome on iOS/Android and tap Add to Home Screen for a full-screen native app experience.",
 
       footer_tagline:
-        "Standalone web apps for personal finance, investing, and shops — 100% stored on your own Drive.",
-      footer_cta_label: "Start Track & Invest or reach out directly",
+        "Standalone web apps for personal finance and shops — 100% stored on your own Drive.",
+      footer_cta_label: "Start B-Money or reach out directly",
       footer_btn_packages: "View Packages",
       footer_btn_contact: "Contact Creator",
       footer_nav_aria: "Footer links",
@@ -178,7 +194,7 @@ const initBankpromptApp = () => {
       contact_kicker: "Direct Contact",
       contact_title: "Contact Creator",
       contact_desc:
-        "Questions about Track & Invest, Solo Shop, Team & Scale, or feature ideas? Reach out directly by email below.",
+        "Questions about B-Money, Solo Shop, Team & Scale, or feature ideas? Reach out directly by email below.",
       contact_email_label: "Contact Email",
       contact_open_mail: "Open Email App",
       contact_mailto_subject: "Inquiry about bankprompt",
@@ -187,9 +203,9 @@ const initBankpromptApp = () => {
       contact_copied_status: "Email copied"
     },
     th: {
-      page_title: "bankprompt. — เครื่องมือ Track เงิน พอร์ตหุ้น และร้านค้า จบในมือคุณ",
+      page_title: "bankprompt. — B-Money และเว็บแอปจัดการเงินส่วนบุคคล จบในมือคุณ",
       page_desc:
-        "bankprompt. พื้นที่รวมเว็บแอปแยกอิสระที่ออกแบบมาเพื่อให้ชีวิตและการจัดการเงินของคุณสะดวกขึ้นในทุกๆ วัน เปิดตัวด้วย Track & Invest จ่ายครั้งเดียว 199฿ ใช้ได้ตลอดชีพ (ปกติ 299฿) ถึง 31 ธันวาคม 2027",
+        "bankprompt. พื้นที่รวมเว็บแอปแยกอิสระที่ออกแบบมาเพื่อให้ชีวิตและการจัดการเงินของคุณสะดวกขึ้นในทุกๆ วัน เปิดตัวด้วย B-Money จ่ายครั้งเดียว 199฿ ใช้ได้ตลอดชีพ (ปกติ 299฿) ถึง 31 ธันวาคม 2027",
       brand_home_aria: "หน้าแรก bankprompt.",
       nav_aria: "เมนูหลัก",
       nav_packages: "แพ็กเกจ",
@@ -200,49 +216,65 @@ const initBankpromptApp = () => {
       lang_toggle_aria: "สลับภาษาเป็นภาษาอังกฤษ",
 
       hero_eyebrow: "จ่ายครั้งเดียว 199฿ • ใช้ได้ตลอดชีพ",
-      hero_headline: "เริ่ม Track เงินและดูพอร์ตลงทุน ให้ชัดจบในจอเดียว",
+      hero_headline: "จัดการเงินบัญชี เงินสด และบัตรเครดิต ให้ชัดจบในจอเดียว",
       hero_intro_1:
         '<strong>bankprompt<span class="hero__brand-dot">.</span></strong> พื้นที่รวมเว็บแอปแยกอิสระที่ออกแบบมาเพื่อให้ชีวิตและการจัดการเงินของคุณสะดวกขึ้นในทุกๆ วัน',
       hero_intro_2:
-        "เปิดตัวด้วยโปรดักต์แรกที่ช่วย Track รายรับ-รายจ่ายและติดตามพอร์ตลงทุน แบบเข้าใจง่าย ครบจบในจอเดียว ใช้งานลื่นได้ทั้งบนมือถือและคอมพิวเตอร์ พร้อมเก็บข้อมูลไว้บน Drive ส่วนตัวของคุณเอง",
-      hero_cta: "เริ่มใช้ Track & Invest (199฿ ตลอดชีพ)",
+        "เปิดตัวด้วย B-Money แอปจัดการเงินส่วนบุคคลที่แยกบัญชีธนาคาร เงินสด และยอดค้างบัตรเครดิตอย่างชัดเจน ครบจบในจอเดียว ใช้งานลื่นทั้งมือถือและคอม เก็บข้อมูลไว้บน Drive ส่วนตัว 100%",
+      hero_cta: "เริ่มใช้ B-Money (199฿ ตลอดชีพ)",
       hero_contact: "ทักคุยผู้สร้าง →",
 
-      preview_aria: "ตัวอย่างหน้าจอแอป Track & Invest",
+      preview_aria: "ตัวอย่างหน้าจอแอป B-Money",
+      preview_privacy_aria: "ซ่อนหรือแสดงตัวเลข (Privacy Mode)",
       preview_sync: "ซิงก์ Drive & Sheets",
       preview_tabs_aria: "สลับมุมมองตัวอย่างหน้าจอ",
-      preview_tab_overview: "ภาพรวมการเงิน",
-      preview_tab_portfolio: "พอร์ตการลงทุน",
+      preview_tab_dashboard: "ภาพรวม",
+      preview_tab_accounts: "บัญชีทั้งหมด",
+      preview_tab_credit: "บิลบัตรเครดิต",
 
-      kpi_balance_label: "ยอดเงินคงเหลือ",
-      kpi_balance_meta: "โอน 12,450 • สด 1,850",
-      kpi_income_label: "รายรับเดือนนี้",
-      kpi_income_meta: "เงินเดือน & งานเสริม",
-      kpi_spend_label: "รายจ่ายเดือนนี้",
-      kpi_spend_meta: "4 หมวดหมู่หลัก",
+      kpi_balance_label: "ยอดเงินในบัญชี",
+      kpi_balance_meta: "2 บัญชีธนาคาร",
+      kpi_cash_label: "กระเป๋าเงินสด",
+      kpi_cash_meta: "เข้า +5,000 • ออก 1,580",
+      kpi_credit_label: "ยอดค้างบัตรเครดิต",
+      kpi_credit_meta: "รอบบิล 17–18",
       kpi_net_label: "กระแสเงินสดสุทธิ",
-      kpi_net_meta: "ออมได้ 65.3%",
+      kpi_net_meta: "รับ 38,500 • จ่าย 22,080",
 
       cat_title: "สัดส่วนรายจ่าย • Category Breakdown (%)",
       cat_total_label: "รายจ่ายรวม",
       cat_food: "อาหารและเครื่องดื่ม",
-      cat_transport: "เดินทางและน้ำมัน",
       cat_bills: "ของใช้และบิล",
+      cat_transport: "เดินทางและน้ำมัน",
       cat_other: "อื่นๆ",
 
-      port_daily_label: "เปลี่ยนแปลงรายวัน",
-      port_daily_meta: "+0.99% วันนี้",
-      port_pl_label: "กำไร / ขาดทุน",
-      port_pl_meta: "ต้นทุน ฿37,400",
-      port_total_label: "เงินลงทุนรวม",
-      port_return_label: "ผลตอบแทนเริ่มต้น",
-      port_fx_label: "อัตราแลกเปลี่ยน",
-      alloc_title: "Asset Allocation • พอร์ตสินทรัพย์รายตัว",
-      alloc_center_sub: "พอร์ตรวม",
-      alloc_center_val: "3 ตัว",
-      asset_nvda_sub: "43% • ทุน ฿15,200",
-      asset_aapl_sub: "34% • ทุน ฿12,800",
-      asset_ptt_sub: "23% • ทุน ฿9,400",
+      acc_total_bank: "เงินบัญชีรวม",
+      acc_total_credit: "ค้างบัตรเครดิต",
+      acc_net_pos: "ยอดสุทธิ",
+      acc_list_title: "บัญชีและกระเป๋าเงิน",
+      acc_transfer_badge: "โอนไม่นับซ้ำ",
+      acc_main_name: "บัญชีธนาคารหลัก",
+      acc_main_sub: "เงินเดือนและใช้จ่ายประจำวัน",
+      acc_save_name: "บัญชีเงินออม",
+      acc_save_sub: "เงินสำรองและเป้าหมาย",
+      acc_cash_name: "กระเป๋าเงินสด",
+      acc_cash_sub: "แยกยอดจากบัญชีธนาคารชัดเจน",
+      acc_card_name: "บัตรเครดิตหลัก",
+      acc_card_sub: "ยอดรอชำระรอบปัจจุบัน",
+
+      cre_pending_label: "ยอดค้างบัตรเครดิตรวม",
+      cre_cycle_pill: "รอบบิล 17–18 • 3 รายการ",
+      cre_pending_meta: "พร้อมตัดจ่ายบิลแบบรวมรอบ",
+      cre_breakdown_title: "รายการรอชำระ",
+      cre_status_pill: "รอชำระ",
+      cre_item1_name: "ช้อปปิ้งออนไลน์",
+      cre_item1_sub: "รูดบัตร • 14 ธ.ค.",
+      cre_item2_name: "อาหารและกาแฟ",
+      cre_item2_sub: "รูดบัตร • 11 ธ.ค.",
+      cre_item3_name: "ค่าบริการและบิลรายเดือน",
+      cre_item3_sub: "รูดบัตร • 05 ธ.ค.",
+      cre_no_double_note:
+        "ไม่นับรายจ่ายซ้ำ: เมื่อตัดจ่ายบิลบัตรเครดิต ยอดค่าใช้จ่ายรายเดือนจะไม่บวมซ้ำ",
       preview_add_btn: "+ บันทึกรายการใหม่",
 
       pkg_kicker: "STANDALONE APPS • แยกอิสระตามการใช้งาน",
@@ -251,9 +283,9 @@ const initBankpromptApp = () => {
         "ทุกแพ็กเกจแยกใช้งานอิสระ ไม่บังคับผูกซ้อนกัน เริ่มจากตัวที่พร้อมใช้ได้ทันที",
       highlights_aria: "จุดเด่นหลัก",
       hl_drive:
-        "<strong>Google Drive / OneDrive ส่วนตัว</strong> — เชื่อม Google Sheets &amp; Google Finance เอง ข้อมูลอยู่กับคุณ 100%",
+        "<strong>Google Drive / OneDrive ส่วนตัว</strong> — เชื่อม Google Sheets และสำรองข้อมูลในเครื่องเอง ข้อมูลอยู่กับคุณ 100%",
       hl_lifetime:
-        "<strong>จ่ายครั้งเดียว ใช้ได้ตลอดชีพ</strong> — ไม่มีค่ารายเดือน รองรับ PromptPay พร้อมอัปเดตแก้บัคฟรีและใบเสร็จ (E-Receipt) เข้าอีเมล",
+        "<strong>จ่ายครั้งเดียว ใช้ได้ตลอดชีพ</strong> — ชำระผ่าน PromptPay ไม่มีค่ารายเดือน พร้อมอัปเดตแก้บัคฟรีและ E-Receipt เข้าอีเมล",
 
       badge_active: "เปิดใช้งานแล้ว",
       pkg1_regular_aria: "ราคาปกติ 299 บาท",
@@ -261,12 +293,12 @@ const initBankpromptApp = () => {
       pkg1_promo:
         "ราคาปกติ 299฿ • โปรโมชัน 199฿ ถึง 31 ธันวาคม 2027 • ใช้ได้ตลอดชีพ",
       pkg1_summary:
-        "สำหรับคนที่อยากเริ่ม Tracking เงินและดูพอร์ตหุ้นรายตัวในจอเดียว",
-      pkg1_f1: "จดยอดเงินสด/เงินโอน รายรับ-รายจ่าย สัดส่วนหมวดหมู่ (%) และพอร์ตหุ้นรายตัว",
-      pkg1_f2: "สิทธิ์ใช้งานตลอดชีพ จ่ายครั้งเดียวจบ ไม่มีค่ารายเดือน พร้อมอัปเดตแก้บัคฟรี",
-      pkg1_f3: "เก็บข้อมูลบน Google Drive / OneDrive ส่วนตัว 100%",
-      pkg1_f4: "ปักหมุดลงหน้าจอมือถือ (PWA) เปิดใช้งานได้เหมือนแอปจริง",
-      pkg1_cta: "ซื้อสิทธิ์ตลอดชีพ 199฿ (ปกติ 299฿)",
+        "สำหรับคนที่อยากคุมเงินส่วนบุคคล แยกบัญชีธนาคาร เงินสด ยอดค้างบัตรเครดิต และกระแสเงินสดให้ชัดในจอเดียว",
+      pkg1_f1: "แยกยอดหลายบัญชีธนาคาร กระเป๋าเงินสด และการโอนระหว่างบัญชีไม่นับซ้ำ",
+      pkg1_f2: "จัดการยอดค้างบัตรเครดิตและตัดจ่ายรอบบิลอัตโนมัติ ไม่นับรายจ่ายซ้ำ",
+      pkg1_f3: "จ่ายครั้งเดียวใช้ได้ตลอดชีพ พร้อมอัปเดตแก้บัคฟรี โหมดซ่อนตัวเลข และล็อก PIN",
+      pkg1_f4: "เก็บข้อมูลบน Google Drive / สำรองในเครื่อง 100% พร้อมปักหมุดลงมือถือ (PWA)",
+      pkg1_cta: "ซื้อ B-Money ตลอดชีพ 199฿ (ปกติ 299฿)",
 
       soon_price_label: "เร็วๆ นี้",
       soon_details_locked: "รายละเอียดเปิดเผยเร็วๆ นี้",
@@ -286,18 +318,18 @@ const initBankpromptApp = () => {
       steps_title: "เริ่มใช้งานใน 3 ขั้นตอน",
       step1_title: "เลือกแพ็กเกจที่พร้อมใช้",
       step1_desc:
-        "เริ่มที่ Track & Invest จ่ายครั้งเดียว 199฿ ตลอดชีพ (ปกติ 299฿) ถึง 31 ธันวาคม 2027",
+        "เริ่มที่ B-Money จ่ายครั้งเดียว 199฿ ตลอดชีพ (ปกติ 299฿) ถึง 31 ธันวาคม 2027",
       step2_title: "ล็อกอิน & สแกน PromptPay",
       step2_desc:
         "จ่ายครั้งเดียวผ่าน PromptPay เพื่อปลดล็อกสิทธิ์ตลอดชีพ ไม่มีค่ารายเดือน พร้อมรับ E-Receipt ทางอีเมล",
       step3_title: "เชื่อม Drive & ปักหมุดลงมือถือ",
       step3_desc:
-        "เชื่อม Google Sheets ใน Drive คุณ แล้วกด Add to Home Screen ใช้งานข้ามเครื่องได้ทันที",
+        "ซิงก์ผ่าน Google Drive หรือสำรองในเครื่อง แล้วกด Add to Home Screen ใช้งานข้ามเครื่องได้ทันที",
 
       faq_title: "คำถามที่พบบ่อย",
       faq1_q: "ตอนนี้เปิดให้ใช้งานแพ็กเกจไหนบ้าง? Solo Shop และ Team & Scale เปิดเมื่อไหร่?",
       faq1_a1:
-        "<strong>Track &amp; Invest (เปิดใช้งานแล้ว):</strong> จ่ายครั้งเดียวใช้ได้ตลอดชีพ โปรโมชัน 199฿ (ปกติ 299฿) ถึง 31 ธันวาคม 2027",
+        "<strong>B-Money (เปิดใช้งานแล้ว):</strong> จ่ายครั้งเดียวใช้ได้ตลอดชีพ โปรโมชัน 199฿ (ปกติ 299฿) ถึง 31 ธันวาคม 2027",
       faq1_a2:
         "<strong>Solo Shop &amp; Team &amp; Scale:</strong> กำลังพัฒนาและจะทยอยเปิดให้ใช้งานเร็วๆ นี้",
       faq2_q: "ชำระเงินและปลดล็อกสิทธิ์ตลอดชีพยังไง? มีอัปเดตแก้บัคฟรีไหม?",
@@ -307,17 +339,17 @@ const initBankpromptApp = () => {
       faq3_q: "ถ้าเปลี่ยนมือถือหรือใช้งานหลายเครื่อง สิทธิ์และข้อมูลใน Drive จะหายไหม?",
       faq3_a:
         "ไม่หายครับ สิทธิ์ตลอดชีพผูกกับอีเมลของคุณ และข้อมูลทั้งหมดอยู่บน Google Drive หรือ OneDrive ส่วนตัว 100% เปลี่ยนเครื่องใหม่แค่ล็อกอินด้วยอีเมลเดิมและเชื่อม Drive ก็ใช้ต่อได้ทันที",
-      faq4_q: "Track & Invest ดูพอร์ตลงทุนยังไง?",
-      faq4_a1: "เชื่อมข้อมูลผ่าน Google Sheets และ Google Finance ใน Drive ของคุณเอง",
-      faq4_a2: "เห็นการเปลี่ยนแปลงรายวัน กำไร/ขาดทุน เงินลงทุนรวม อัตราแลกเปลี่ยน และ Asset Allocation",
-      faq4_a3: "ดูควบคู่กับภาพรวมเงินสด เงินโอน และรายจ่ายประจำวันได้ในหน้าเดียว",
+      faq4_q: "B-Money จัดการบัตรเครดิต เงินสด และความเป็นส่วนตัวอย่างไร?",
+      faq4_a1: "แยกบัญชีธนาคาร กระเป๋าเงินสด และบิลบัตรเครดิตชัดเจน พร้อมตัดจ่ายรอบบิลโดยไม่นับรายจ่ายซ้ำ",
+      faq4_a2: "มีปุ่ม Privacy Mode (*****) ซ่อนตัวเลขทันที, ล็อก PIN 4 หลัก และสลับโหมด Dark/Light",
+      faq4_a3: "ดูสัดส่วนหมวดหมู่ (%) และกราฟกระแสเงินสดรายเดือน/รายปี ซิงก์ลง Drive ส่วนตัวหรือสำรองในเครื่องได้",
       faq5_q: "ต้องโหลดแอปจาก App Store / Play Store ไหม?",
       faq5_a:
         "ไม่ต้องโหลดครับ เปิดผ่านเบราว์เซอร์บน iPhone หรือ Android แล้วกด Add to Home Screen เพื่อปักหมุดใช้งานเต็มจอเหมือนแอปจริงได้ทันที",
 
       footer_tagline:
-        "เครื่องมือจัดการเงิน พอร์ตลงทุน และร้านค้าแบบแยกอิสระ — จบในมือ ข้อมูลอยู่บน Drive คุณ 100%",
-      footer_cta_label: "เริ่มใช้งาน Track & Invest หรือสอบถามเพิ่มเติมโดยตรง",
+        "เครื่องมือจัดการเงินส่วนบุคคลและร้านค้าแบบแยกอิสระ — จบในมือ ข้อมูลอยู่บน Drive คุณ 100%",
+      footer_cta_label: "เริ่มใช้งาน B-Money หรือสอบถามเพิ่มเติมโดยตรง",
       footer_btn_packages: "ดูแพ็กเกจทั้งหมด",
       footer_btn_contact: "ติดต่อผู้สร้าง",
       footer_nav_aria: "ลิงก์ส่วนท้าย",
@@ -359,7 +391,7 @@ const initBankpromptApp = () => {
       contact_kicker: "ช่องทางติดต่อโดยตรง",
       contact_title: "ติดต่อผู้สร้าง",
       contact_desc:
-        "สอบถามการใช้งาน Track & Invest, Solo Shop, Team & Scale หรือแนะนำฟีเจอร์เพิ่มเติม ส่งอีเมลมาคุยกันได้โดยตรงครับ",
+        "สอบถามการใช้งาน B-Money, Solo Shop, Team & Scale หรือแนะนำฟีเจอร์เพิ่มเติม ส่งอีเมลมาคุยกันได้โดยตรงครับ",
       contact_email_label: "อีเมลสำหรับติดต่อ",
       contact_open_mail: "เปิดแอปอีเมล",
       contact_mailto_subject: "สอบถามเกี่ยวกับ bankprompt",
@@ -446,10 +478,24 @@ const initBankpromptApp = () => {
   }
 
   // =========================================================================
-  // Hero Bento Preview Tabs (Financial Overview / Investment Portfolio)
+  // Hero B-Money Preview Tabs (Dashboard / Accounts / Pending Credit) + Privacy Mode
   // =========================================================================
   const previewTabs = document.querySelectorAll("[data-preview-tab]");
   const previewPanels = document.querySelectorAll("[data-preview-panel]");
+  const previewPrivacyBtn = document.getElementById("preview-privacy-toggle");
+  const maskedNodes = document.querySelectorAll("[data-mask-value]");
+  let isPreviewPrivate = false;
+
+  if (previewPrivacyBtn) {
+    previewPrivacyBtn.addEventListener("click", () => {
+      isPreviewPrivate = !isPreviewPrivate;
+      previewPrivacyBtn.setAttribute("aria-pressed", String(isPreviewPrivate));
+      maskedNodes.forEach((node) => {
+        const original = node.getAttribute("data-mask-value") || "";
+        node.textContent = isPreviewPrivate ? "฿•••••" : original;
+      });
+    });
+  }
 
   previewTabs.forEach((tab) => {
     tab.addEventListener("click", () => {
@@ -613,7 +659,7 @@ const initBankpromptApp = () => {
 
   let activePrice = "199.00";
   let activeRegularPrice = "299.00";
-  let activeApp = "Track & Invest";
+  let activeApp = "B-Money";
 
   const goToStep = (stepNumber) => {
     const isStep1 = stepNumber === 1;
@@ -630,7 +676,7 @@ const initBankpromptApp = () => {
 
   paymentOpenButtons.forEach((btn) => {
     btn.addEventListener("click", () => {
-      activeApp = btn.getAttribute("data-app-name") || "Track & Invest";
+      activeApp = btn.getAttribute("data-app-name") || "B-Money";
       activePrice = btn.getAttribute("data-price") || "199.00";
       activeRegularPrice = btn.getAttribute("data-regular-price") || "299.00";
 
