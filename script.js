@@ -194,13 +194,12 @@ const initBankpromptApp = () => {
       contact_kicker: "Direct Contact",
       contact_title: "Contact Creator",
       contact_desc:
-        "Questions about B-Money, Solo Shop, Team & Scale, or feature ideas? Reach out directly by email below.",
-      contact_email_label: "Contact Email",
-      contact_open_mail: "Open Email App",
-      contact_mailto_subject: "Inquiry about bankprompt",
-      contact_copy_btn: "Copy Email",
-      contact_copied_btn: "Email Copied ✓",
-      contact_copied_status: "Email copied"
+        "Questions about B-Money, Solo Shop, Team & Scale, or feature ideas? Reach out directly via LINE below.",
+      contact_email_label: "LINE Official",
+      contact_open_mail: "Open LINE Chat",
+      contact_copy_btn: "Copy LINE Link",
+      contact_copied_btn: "Link Copied ✓",
+      contact_copied_status: "LINE link copied"
     },
     th: {
       page_title: "bankprompt. — B-Money และเว็บแอปจัดการเงินส่วนบุคคล จบในมือคุณ",
@@ -391,13 +390,12 @@ const initBankpromptApp = () => {
       contact_kicker: "ช่องทางติดต่อโดยตรง",
       contact_title: "ติดต่อผู้สร้าง",
       contact_desc:
-        "สอบถามการใช้งาน B-Money, Solo Shop, Team & Scale หรือแนะนำฟีเจอร์เพิ่มเติม ส่งอีเมลมาคุยกันได้โดยตรงครับ",
-      contact_email_label: "อีเมลสำหรับติดต่อ",
-      contact_open_mail: "เปิดแอปอีเมล",
-      contact_mailto_subject: "สอบถามเกี่ยวกับ bankprompt",
-      contact_copy_btn: "คัดลอกอีเมล",
-      contact_copied_btn: "คัดลอกอีเมลแล้ว ✓",
-      contact_copied_status: "คัดลอกอีเมลเรียบร้อยแล้ว"
+        "สอบถามการใช้งาน B-Money, Solo Shop, Team & Scale หรือแนะนำฟีเจอร์เพิ่มเติม ทักแชท LINE มาคุยกันได้โดยตรงครับ",
+      contact_email_label: "LINE สำหรับติดต่อ",
+      contact_open_mail: "เปิดแชท LINE",
+      contact_copy_btn: "คัดลอกลิงก์ LINE",
+      contact_copied_btn: "คัดลอกลิงก์แล้ว ✓",
+      contact_copied_status: "คัดลอกลิงก์ LINE เรียบร้อยแล้ว"
     }
   };
 
@@ -456,7 +454,7 @@ const initBankpromptApp = () => {
     });
 
     if (contactMailtoBtn) {
-      contactMailtoBtn.href = `mailto:Thaweesak.prom@gmail.com?subject=${encodeURIComponent(t("contact_mailto_subject"))}`;
+      contactMailtoBtn.href = CONTACT_LINE_URL;
     }
 
     // Sync dynamic modal text when switching languages
@@ -790,9 +788,9 @@ const initBankpromptApp = () => {
   }
 
   // =========================================================================
-  // Contact Modal (Thaweesak.prom@gmail.com)
+  // Contact Modal (LINE: https://lin.ee/nshY7gv)
   // =========================================================================
-  const CONTACT_EMAIL = "Thaweesak.prom@gmail.com";
+  const CONTACT_LINE_URL = "https://lin.ee/nshY7gv";
   const contactModal = document.getElementById("contact-modal");
   const contactOpenButtons = document.querySelectorAll("[data-open-contact], a[href='#contact']");
   const contactCloseButtons = document.querySelectorAll("[data-close-contact]");
@@ -815,13 +813,13 @@ const initBankpromptApp = () => {
   if (copyEmailBtn) {
     copyEmailBtn.addEventListener("click", async () => {
       try {
-        await navigator.clipboard.writeText(CONTACT_EMAIL);
+        await navigator.clipboard.writeText(CONTACT_LINE_URL);
       } catch (_) {
         // Fallback when clipboard API is unavailable
       }
       copyEmailBtn.textContent = t("contact_copied_btn");
       if (contactStatus) {
-        contactStatus.textContent = `${t("contact_copied_status")} (${CONTACT_EMAIL})`;
+        contactStatus.textContent = `${t("contact_copied_status")} (${CONTACT_LINE_URL})`;
       }
       setTimeout(() => {
         copyEmailBtn.textContent = t("contact_copy_btn");
