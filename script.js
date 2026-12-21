@@ -14,7 +14,7 @@ const initBankpromptApp = () => {
       nav_packages: "Packages",
       nav_how: "How it works",
       nav_faq: "FAQ",
-      nav_cta: "Lifetime 199฿",
+      nav_cta: "Get Started",
       lang_code: "EN",
       lang_toggle_aria: "Switch language to Thai",
 
@@ -195,7 +195,7 @@ const initBankpromptApp = () => {
       nav_packages: "แพ็กเกจ",
       nav_how: "วิธีเริ่มใช้",
       nav_faq: "คำถามที่พบบ่อย",
-      nav_cta: "ตลอดชีพ 199฿",
+      nav_cta: "เริ่มต้นใช้งาน",
       lang_code: "TH",
       lang_toggle_aria: "สลับภาษาเป็นภาษาอังกฤษ",
 
