@@ -14,7 +14,7 @@
     href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@500;600&family=IBM+Plex+Sans+Thai:wght@400;500;600;700&family=Mali:wght@600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap"
     rel="stylesheet"
   />
-  <link rel="stylesheet" href="styles.css?v=20261221b" />
+  <link rel="stylesheet" href="styles.css?v=20261221c" />
 </head>
 <body>
   <!-- Top Bar -->
@@ -60,26 +60,28 @@
         <div class="hero__inner">
           <p class="eyebrow">
             <span class="eyebrow__dot" aria-hidden="true"></span>
-            <span data-i18n="hero_eyebrow">ONE-TIME 199฿ • LIFETIME ACCESS</span>
+            <span data-i18n="hero_eyebrow">STANDALONE WEBAPP COLLECTION • STORED ON YOUR DRIVE</span>
           </p>
 
           <h1 class="hero__title" id="hero-title">
             <span class="hero__brand-line">bank<span class="hero__brand-dot">prompt</span>.</span>
-            <span data-i18n="hero_headline">Track your bank, cash &amp; credit clearly in one screen</span>
+            <span data-i18n-html="hero_headline">Standalone web apps<br>built to simplify daily life<br>and tracking in one screen</span>
           </h1>
 
           <div class="hero__intro">
             <p class="hero__subtitle" data-i18n-html="hero_intro_1">
-              <strong>bank<span class="hero__brand-dot">prompt</span>.</strong> is a collection of standalone web apps designed to make your daily life and money management effortless.
-            </p>
-            <p class="hero__lead" data-i18n="hero_intro_2">
-              Launching with B-Money — track bank accounts, cash wallet, credit card bills, and monthly cashflow in one clean screen. Runs smoothly on mobile &amp; desktop, stored 100% in your own Drive.
+              <strong>bank<span class="hero__brand-dot">prompt</span>.</strong> is a collection of standalone products so you only pick what you need — no app store download, no card lock-in. Starting with <strong>Product 01: B-Money</strong>.
             </p>
           </div>
 
+          <p class="hero__bridge">
+            <span class="hero__bridge-dot" aria-hidden="true"></span>
+            <span data-i18n="hero_product_bridge">Product 01: B-Money — One-time 199฿ for lifetime access</span>
+          </p>
+
           <div class="hero__actions">
             <a href="#packages" class="btn btn--primary btn--lg" data-i18n="hero_cta">
-              Get B-Money (199฿ Lifetime)
+              Start B-Money (199฿ Lifetime)
             </a>
             <button type="button" class="btn-link" data-open-contact data-i18n="hero_contact">
               Contact Creator →
@@ -87,8 +89,14 @@
           </div>
         </div>
 
-        <!-- Hero Right: Dark B-Money App Preview (3 Switchable Views + Privacy Toggle) -->
-        <aside class="bento-preview" aria-label="B-Money App Preview" data-i18n-aria="preview_aria">
+        <!-- Hero Right: Product 01 Tag + Dark B-Money App Preview (3 Switchable Views + Privacy Toggle) -->
+        <div class="hero__preview-col">
+          <div class="preview-product-tag">
+            <span class="preview-product-tag__dot" aria-hidden="true"></span>
+            <span data-i18n="preview_product_tag">Product 01 • B-Money (Active Now)</span>
+          </div>
+
+          <aside class="bento-preview" aria-label="B-Money App Preview" data-i18n-aria="preview_aria">
           <div class="bento-preview__header">
             <div class="bento-preview__title-group">
               <span class="bento-preview__app">B-Money</span>
@@ -401,6 +409,7 @@
             </button>
           </div>
         </aside>
+        </div>
       </div>
     </section>
 

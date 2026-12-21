@@ -402,7 +402,7 @@ html[lang="th"] .section__title {
   display: grid;
   grid-template-columns: 1fr;
   gap: 32px;
-  align-items: center;
+  align-items: start;
 }
 
 .hero__inner {
@@ -472,8 +472,69 @@ html[lang="th"] .hero__title {
   display: flex;
   flex-direction: column;
   gap: 10px;
-  margin: 0 0 26px;
+  margin: 0 0 18px;
   max-width: 54ch;
+}
+
+.hero__bridge {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin: 0 0 18px;
+  padding: 8px 13px;
+  border-radius: var(--radius-sm);
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  border-left: 3px solid var(--yellow-primary);
+  font-size: 0.84rem;
+  font-weight: 600;
+  line-height: 1.45;
+  color: var(--ink-primary);
+  max-width: 100%;
+}
+
+.hero__bridge-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background-color: var(--yellow-primary);
+  flex-shrink: 0;
+}
+
+.hero__preview-col {
+  width: 100%;
+  max-width: 490px;
+  min-width: 0;
+  margin-inline: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.preview-product-tag {
+  align-self: flex-start;
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 6px 12px;
+  border-radius: var(--radius-pill);
+  background-color: var(--bg-dark);
+  border: 1px solid rgba(224, 161, 0, 0.45);
+  color: var(--ink-inverse);
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  line-height: 1.2;
+  max-width: 100%;
+}
+
+.preview-product-tag__dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background-color: var(--yellow-primary);
+  flex-shrink: 0;
 }
 
 .hero__subtitle {
@@ -701,6 +762,7 @@ html[lang="th"] .hero__title {
   flex-direction: column;
   gap: 10px;
   min-width: 0;
+  min-height: 372px;
 }
 
 .bento-panel[hidden] {
@@ -2178,11 +2240,20 @@ html[lang="th"] .modal__title {
   .hero__grid {
     grid-template-columns: 1.05fr 0.95fr;
     gap: 44px;
+    align-items: start;
+  }
+
+  .hero__inner {
+    padding-top: 24px;
+  }
+
+  .hero__preview-col {
+    margin-inline: 0;
+    justify-self: end;
   }
 
   .bento-preview {
     margin-inline: 0;
-    justify-self: end;
     padding: 18px;
   }
 

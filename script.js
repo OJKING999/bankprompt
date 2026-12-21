@@ -18,15 +18,15 @@ const initBankpromptApp = () => {
       lang_code: "EN",
       lang_toggle_aria: "Switch language to Thai",
 
-      hero_eyebrow: "ONE-TIME 199฿ • LIFETIME ACCESS",
-      hero_headline: "Track your bank, cash & credit clearly in one screen",
+      hero_eyebrow: "STANDALONE WEBAPP COLLECTION • STORED ON YOUR DRIVE",
+      hero_headline: "Standalone web apps<br>built to simplify daily life<br>and tracking in one screen",
       hero_intro_1:
-        '<strong>bank<span class="hero__brand-dot">prompt</span>.</strong> is a collection of standalone web apps designed to make your daily life and money management effortless.',
-      hero_intro_2:
-        "Launching with B-Money — track bank accounts, cash wallet, credit card bills, and monthly cashflow in one clean screen. Runs smoothly on mobile & desktop, stored 100% in your own Drive.",
-      hero_cta: "Get B-Money (199฿ Lifetime)",
+        '<strong>bank<span class="hero__brand-dot">prompt</span>.</strong> is a collection of standalone products so you only pick what you need — no app store download, no card lock-in. Starting with <strong>Product 01: B-Money</strong>.',
+      hero_product_bridge: "Product 01: B-Money — One-time 199฿ for lifetime access",
+      hero_cta: "Start B-Money (199฿ Lifetime)",
       hero_contact: "Contact Creator →",
 
+      preview_product_tag: "Product 01 • B-Money (Active Now)",
       preview_aria: "B-Money App Preview",
       preview_privacy_aria: "Toggle privacy mode",
       preview_sync: "Drive & Sheets Sync",
@@ -215,15 +215,15 @@ const initBankpromptApp = () => {
       lang_code: "TH",
       lang_toggle_aria: "สลับภาษาเป็นภาษาอังกฤษ",
 
-      hero_eyebrow: "จ่ายครั้งเดียว 199฿ • ใช้ได้ตลอดชีพ",
-      hero_headline: "จัดการเงินบัญชี เงินสด และบัตรเครดิต ให้ชัดจบในจอเดียว",
+      hero_eyebrow: "คลังเว็บแอปแยกอิสระ • เก็บข้อมูลบน Drive ส่วนตัว",
+      hero_headline: "รวมเว็บแอปแยกชิ้น<br>ช่วยให้ชีวิตและการจัดการ<br>ง่ายขึ้นในจอเดียว",
       hero_intro_1:
-        '<strong>bank<span class="hero__brand-dot">prompt</span>.</strong> พื้นที่รวมเว็บแอปแยกอิสระที่ออกแบบมาเพื่อให้ชีวิตและการจัดการเงินของคุณสะดวกขึ้นในทุกๆ วัน',
-      hero_intro_2:
-        "เปิดตัวด้วย B-Money แอปจัดการเงินส่วนบุคคลที่แยกบัญชีธนาคาร เงินสด และยอดค้างบัตรเครดิตอย่างชัดเจน ครบจบในจอเดียว ใช้งานลื่นทั้งมือถือและคอม เก็บข้อมูลไว้บน Drive ส่วนตัว 100%",
+        '<strong>bank<span class="hero__brand-dot">prompt</span>.</strong> คือเว็บที่รวมหลาย Products ไว้ให้คุณเลือกใช้เฉพาะตัวที่ใช่ ไม่ต้องโหลดแอป ไม่ผูกบัตร เริ่มต้นจาก <strong>Product แรก: B-Money</strong>',
+      hero_product_bridge: "Product 01: B-Money — จ่ายครั้งเดียว 199฿ ใช้ได้ตลอดชีพ",
       hero_cta: "เริ่มใช้ B-Money (199฿ ตลอดชีพ)",
       hero_contact: "ทักคุยผู้สร้าง →",
 
+      preview_product_tag: "Product 01 • B-Money (พร้อมใช้งาน)",
       preview_aria: "ตัวอย่างหน้าจอแอป B-Money",
       preview_privacy_aria: "ซ่อนหรือแสดงตัวเลข (Privacy Mode)",
       preview_sync: "ซิงก์ Drive & Sheets",
