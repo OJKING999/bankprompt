@@ -14,7 +14,7 @@
     href="https://fonts.googleapis.com/css2?family=Anuphan:wght@400;500;600;700&family=IBM+Plex+Mono:wght@500;600&family=Space+Grotesk:wght@500;600;700&display=swap"
     rel="stylesheet"
   />
-  <link rel="stylesheet" href="styles.css?v=20261223b" />
+  <link rel="stylesheet" href="styles.css?v=20261223c" />
 </head>
 <body>
   <!-- Top Bar -->
@@ -46,7 +46,7 @@
         </button>
 
         <a href="#packages" class="btn btn--primary btn--sm" data-i18n="nav_cta">
-          Get Started
+          Start B-Money
         </a>
       </div>
     </div>
@@ -58,16 +58,15 @@
       <div class="container hero__grid">
         <!-- Hero Left -->
         <div class="hero__inner">
-          <p class="hero__kicker" data-i18n="hero_eyebrow">STANDALONE WEBAPP COLLECTION • STORED ON YOUR DRIVE</p>
+          <p class="hero__kicker">GOOGLE DRIVE • LOCAL-FIRST</p>
 
           <h1 class="hero__title" id="hero-title">
-            <span class="hero__brand-line">bank<span class="hero__brand-dot">prompt</span>.</span>
-            <span data-i18n-html="hero_headline">Standalone web apps<br>built to simplify daily life<br>and tracking in one screen</span>
+            <span data-i18n-html="hero_headline">Standalone web apps<br>to simplify daily life<br>in one screen</span>
           </h1>
 
           <div class="hero__intro">
             <p class="hero__subtitle" data-i18n-html="hero_intro_1">
-              <strong>bank<span class="hero__brand-dot">prompt</span>.</strong> is a collection of standalone products so you only pick what you need — no app store download, no card lock-in. Starting with <strong>Product 01: B-Money</strong>.
+              Pick only the web app you need — no app download, no card lock-in. Starting with <strong>B-Money</strong>.
             </p>
           </div>
 
@@ -75,7 +74,7 @@
             <svg class="hero__bridge-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
               <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
             </svg>
-            <span data-i18n="hero_product_bridge">Product 01: B-Money — One-time 199฿ for lifetime access</span>
+            <span data-i18n="hero_product_bridge">Launch promo: B-Money 199฿ lifetime (regularly 299฿)</span>
           </p>
 
           <div class="hero__actions">
@@ -112,7 +111,7 @@
           <div class="bento-preview__header">
             <div class="bento-preview__title-group">
               <span class="bento-preview__app">B-Money</span>
-              <span class="bento-preview__sub" data-i18n="preview_sub">Personal Finance • Drive Sync</span>
+              <span class="bento-preview__sub" data-i18n="preview_sub">Personal Finance</span>
             </div>
             <div class="bento-preview__header-right">
               <button
@@ -230,10 +229,10 @@
               </div>
             </div>
 
-            <!-- Category Breakdown (%) Donut + Bars -->
+            <!-- Category Breakdown Donut + Bars -->
             <div class="bento-tile bento-tile--chart">
               <div class="bento-tile__head">
-                <span class="bento-label" data-i18n="cat_title">Category Breakdown (%)</span>
+                <span class="bento-label" data-i18n="cat_title">Category Breakdown</span>
                 <span class="bento-pill bento-pill--gold" data-mask-value="฿22,080">฿22,080</span>
               </div>
 
@@ -320,7 +319,7 @@
                   </div>
                   <div class="bmoney-row__right">
                     <strong class="bmoney-row__val bmoney-row__val--green" data-mask-value="฿28,450">฿28,450</strong>
-                    <span class="bmoney-row__tag">BANK</span>
+                    <span class="bmoney-row__tag" data-i18n="acc_tag_bank">BANK</span>
                   </div>
                 </div>
 
@@ -331,7 +330,7 @@
                   </div>
                   <div class="bmoney-row__right">
                     <strong class="bmoney-row__val" data-mask-value="฿14,400">฿14,400</strong>
-                    <span class="bmoney-row__tag">BANK</span>
+                    <span class="bmoney-row__tag" data-i18n="acc_tag_bank">BANK</span>
                   </div>
                 </div>
 
@@ -342,7 +341,7 @@
                   </div>
                   <div class="bmoney-row__right">
                     <strong class="bmoney-row__val" data-mask-value="฿3,420">฿3,420</strong>
-                    <span class="bmoney-row__tag">CASH</span>
+                    <span class="bmoney-row__tag" data-i18n="acc_tag_cash">CASH</span>
                   </div>
                 </div>
 
@@ -353,7 +352,7 @@
                   </div>
                   <div class="bmoney-row__right">
                     <strong class="bmoney-row__val bmoney-row__val--sky" data-mask-value="-฿4,890">-฿4,890</strong>
-                    <span class="bmoney-row__tag">CREDIT</span>
+                    <span class="bmoney-row__tag" data-i18n="acc_tag_credit">CREDIT</span>
                   </div>
                 </div>
               </div>
@@ -381,7 +380,6 @@
             <div class="bento-tile bento-tile--chart">
               <div class="bento-tile__head">
                 <span class="bento-label" data-i18n="cre_breakdown_title">Pending Breakdown</span>
-                <span class="bento-pill bento-pill--gold" data-i18n="cre_status_pill">Unpaid</span>
               </div>
 
               <div class="bmoney-list">
@@ -450,10 +448,10 @@
     <section class="section section--packages" id="packages" aria-labelledby="packages-title">
       <div class="container">
         <div class="section__head">
-          <span class="section__kicker" data-i18n="pkg_kicker">STANDALONE APPS • INDEPENDENT MODULES</span>
+          <span class="section__kicker" data-i18n="pkg_kicker">INDEPENDENT MODULES</span>
           <h2 class="section__title" id="packages-title" data-i18n="pkg_title">Choose the app that fits your goals</h2>
           <p class="section__desc" data-i18n="pkg_desc">
-            Every app works independently with no forced bundles. Start with our first live app today.
+            Pick only what you need — no forced bundles.
           </p>
         </div>
 
@@ -466,7 +464,7 @@
               </svg>
             </span>
             <p class="trust-strip__text" data-i18n-html="hl_drive">
-              <strong>Personal Google Drive Sync</strong> — Back up your data to your own Google Drive (<code>drive.file</code>) &amp; Local Backup. You own 100% of your data.
+              <strong>100% Your Data</strong> — Sync to your personal Google Drive or keep a local backup.
             </p>
           </div>
           <div class="trust-strip__item">
@@ -477,17 +475,16 @@
               </svg>
             </span>
             <p class="trust-strip__text" data-i18n-html="hl_lifetime">
-              <strong>Pay Once, Use for Life</strong> — PromptPay one-time payment, no recurring fees, free bug fixes, and E-Receipt sent to your email.
+              <strong>Pay Once, Use for Life</strong> — PromptPay one-time payment, no monthly fees, free bug fixes.
             </p>
           </div>
         </div>
 
-        <!-- 3 Standalone Pricing / Roadmap Cards -->
+        <!-- 3 Pricing / Roadmap Cards -->
         <div class="pricing-grid">
-          <!-- Package 01: B-Money (Active) -->
+          <!-- Package 1: B-Money (Active) -->
           <article class="pkg-card pkg-card--active">
             <div class="pkg-card__top">
-              <span class="mono-label">01 / STANDALONE • ACTIVE</span>
               <span class="badge badge--yellow" data-i18n="badge_active">Active Now</span>
             </div>
 
@@ -495,11 +492,11 @@
               <h3 class="pkg-card__name">B-Money</h3>
               <div class="pkg-card__price">
                 <s class="pkg-card__regular" aria-label="Regular price 299 THB" data-i18n-aria="pkg1_regular_aria">299฿</s>
-                <span class="pkg-card__amount">199</span>
-                <span class="pkg-card__unit" data-i18n="pkg1_unit">THB • One-time payment</span>
+                <span class="pkg-card__amount">199฿</span>
+                <span class="pkg-card__unit" data-i18n="pkg1_unit">Lifetime • One-time</span>
               </div>
               <p class="price-compare" data-i18n="pkg1_promo">
-                Regular 299฿ • Promo 199฿ valid until Dec 31, 2027 • Lifetime access
+                Promo until Dec 31, 2027
               </p>
               <p class="pkg-card__summary" data-i18n="pkg1_summary">
                 For anyone who wants clear control over bank accounts, cash wallet, credit card bills, and monthly cashflow in one screen.
@@ -517,11 +514,11 @@
               </li>
               <li>
                 <svg class="pkg-feature-icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"></polyline></svg>
-                <span data-i18n="pkg1_f3">Lifetime access (one-time payment) with free bug fixes, Privacy Mode &amp; PIN Lock</span>
+                <span data-i18n="pkg1_f3">Privacy Mode, PIN lock, and free bug fixes</span>
               </li>
               <li>
                 <svg class="pkg-feature-icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"></polyline></svg>
-                <span data-i18n="pkg1_f4">100% private Google Drive / Local backup + Add to Home Screen (PWA)</span>
+                <span data-i18n="pkg1_f4">100% private Google Drive / local backup + Add to Home Screen</span>
               </li>
             </ul>
 
@@ -535,7 +532,7 @@
                 data-regular-price="299.00"
                 data-i18n="pkg1_cta"
               >
-                Get B-Money Lifetime — 199฿ (Reg. 299฿)
+                Buy B-Money — 199฿
               </button>
               <a
                 href="https://b-money.bankprompt.workers.dev"
@@ -549,39 +546,27 @@
             </div>
           </article>
 
-          <!-- Package 02: Solo Shop (Compact Honest Roadmap Card) -->
+          <!-- Package 2: Solo Shop -->
           <article class="pkg-card pkg-card--soon" aria-disabled="true">
             <div>
               <div class="pkg-card__top">
-                <span class="mono-label">02 / STANDALONE</span>
-                <span class="badge badge--soon-pill" data-i18n="soon_price_label">In Development</span>
+                <span class="badge badge--soon-pill" data-i18n="soon_price_label">Coming Soon</span>
               </div>
 
               <div class="pkg-card__header">
                 <h3 class="pkg-card__name">Solo Shop</h3>
                 <p class="pkg-card__summary" data-i18n="pkg2_summary">
-                  Built for solo business owners (food, apparel, small shops) — fast POS checkout, separate shop cashflow, and clear P&amp;L.
+                  Built for solo business owners (food, apparel, small shops) — fast POS checkout, separate shop cashflow, and clear profit &amp; loss.
                 </p>
-              </div>
-            </div>
-
-            <div class="pkg-card__footer">
-              <div class="pkg-roadmap-status">
-                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                  <circle cx="12" cy="12" r="10"></circle>
-                  <polyline points="12 6 12 12 16 14"></polyline>
-                </svg>
-                <span data-i18n="soon_btn">In Development — Coming Soon</span>
               </div>
             </div>
           </article>
 
-          <!-- Package 03: Team & Scale (Compact Honest Roadmap Card) -->
+          <!-- Package 3: Team & Scale -->
           <article class="pkg-card pkg-card--soon" aria-disabled="true">
             <div>
               <div class="pkg-card__top">
-                <span class="mono-label">03 / STANDALONE</span>
-                <span class="badge badge--soon-pill" data-i18n="soon_price_label">In Development</span>
+                <span class="badge badge--soon-pill" data-i18n="soon_price_label">Coming Soon</span>
               </div>
 
               <div class="pkg-card__header">
@@ -589,16 +574,6 @@
                 <p class="pkg-card__summary" data-i18n="pkg3_summary">
                   For growing shops with staff — dedicated staff order app, full accounting &amp; tax workflows, and future delivery integrations.
                 </p>
-              </div>
-            </div>
-
-            <div class="pkg-card__footer">
-              <div class="pkg-roadmap-status">
-                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                  <circle cx="12" cy="12" r="10"></circle>
-                  <polyline points="12 6 12 12 16 14"></polyline>
-                </svg>
-                <span data-i18n="soon_btn">In Development — Coming Soon</span>
               </div>
             </div>
           </article>
@@ -610,27 +585,23 @@
     <section class="section section--steps" id="how-it-works" aria-labelledby="steps-title">
       <div class="container">
         <div class="section__head">
-          <span class="section__kicker">WORKFLOW • 01—03</span>
           <h2 class="section__title" id="steps-title" data-i18n="steps_title">Get started in 3 simple steps</h2>
         </div>
 
         <ol class="steps-grid">
           <li class="step-card">
-            <span class="step-card__num">01</span>
-            <h3 class="step-card__title" data-i18n="step1_title">Pick your active app</h3>
-            <p class="step-card__desc" data-i18n="step1_desc">Start with B-Money — one-time 199฿ promo (regularly 299฿), valid until Dec 31, 2027.</p>
+            <h3 class="step-card__title" data-i18n="step1_title">Pick B-Money</h3>
+            <p class="step-card__desc" data-i18n="step1_desc">One-time 199฿ lifetime promo (regularly 299฿) until Dec 31, 2027.</p>
           </li>
 
           <li class="step-card">
-            <span class="step-card__num">02</span>
-            <h3 class="step-card__title" data-i18n="step2_title">Log in &amp; Scan PromptPay</h3>
-            <p class="step-card__desc" data-i18n="step2_desc">Pay once via PromptPay to unlock your lifetime license — no recurring charges, with E-Receipt by email.</p>
+            <h3 class="step-card__title" data-i18n="step2_title">Scan PromptPay &amp; Send Slip</h3>
+            <p class="step-card__desc" data-i18n="step2_desc">Transfer via PromptPay and send your slip on Line OA to get your License Key.</p>
           </li>
 
           <li class="step-card">
-            <span class="step-card__num">03</span>
             <h3 class="step-card__title" data-i18n="step3_title">Connect Drive &amp; Pin to Home Screen</h3>
-            <p class="step-card__desc" data-i18n="step3_desc">Sync with Google Drive or Local Backup and tap Add to Home Screen — use across devices anytime.</p>
+            <p class="step-card__desc" data-i18n="step3_desc">Sync with Google Drive or local backup and tap Add to Home Screen to use across devices.</p>
           </li>
         </ol>
       </div>
@@ -640,7 +611,6 @@
     <section class="section section--faq" id="faq" aria-labelledby="faq-title">
       <div class="container container--narrow">
         <div class="section__head">
-          <span class="section__kicker">FAQ</span>
           <h2 class="section__title" id="faq-title" data-i18n="faq_title">Frequently Asked Questions</h2>
         </div>
 
@@ -696,7 +666,7 @@
               <svg class="faq-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14"></path><path d="M5 12h14"></path></svg>
             </button>
             <div class="faq-panel" id="faq-panel-3" role="region" aria-labelledby="faq-btn-3" hidden>
-              <p data-i18n="faq3_a">Not at all. Your lifetime license stays tied to your email, and 100% of your data lives in your personal Google Drive / OneDrive. Just sign in on any device and reconnect Drive.</p>
+              <p data-i18n="faq3_a">Not at all. Your lifetime access stays tied to your License Key, and 100% of your data lives in your personal Google Drive. Just open the app on your new device, enter your key, and reconnect Drive.</p>
             </div>
           </div>
 
@@ -756,9 +726,6 @@
         <div class="footer__cta-col">
           <p class="footer__cta-label" data-i18n="footer_cta_label">Start B-Money or reach out directly</p>
           <div class="footer__actions">
-            <a href="#packages" class="btn btn--primary" data-i18n="footer_btn_packages">
-              View Packages
-            </a>
             <a
               href="https://lin.ee/nshY7gv"
               target="_blank"
@@ -801,10 +768,6 @@
       <div class="payment-form">
         <div class="payment-summary">
           <div class="payment-summary__row">
-            <span class="payment-summary__label" data-i18n="pay_sum_app">Selected App</span>
-            <strong class="payment-summary__app" id="payment-app-name" data-i18n="pay_sum_app_val">B-Money Lifetime</strong>
-          </div>
-          <div class="payment-summary__row">
             <span class="payment-summary__label" data-i18n="pay_sum_amount">Promo Price</span>
             <div class="payment-summary__price-group">
               <s class="payment-summary__regular" id="payment-regular-price">299฿</s>
@@ -819,7 +782,6 @@
         <!-- PromptPay Account Info -->
         <div class="account-box">
           <div class="account-box__info">
-            <span class="mono-label" data-i18n="pay_bank_kicker">PROMPTPAY • KASIKORNBANK</span>
             <p class="account-box__text" data-i18n-html="pay_bank_text">
               PromptPay: <strong>064-723-8802</strong> • Kasikornbank
             </p>
@@ -830,7 +792,6 @@
         <!-- PromptPay QR Code -->
         <div class="qr-box">
           <div class="qr-box__head">
-            <span class="mono-label">THAI QR PAYMENT • 199.00 THB</span>
             <a
               href="https://promptpay.io/0647238802/199.png"
               target="_blank"
@@ -850,9 +811,9 @@
 
         <!-- Clear 3-Step Instructions -->
         <ol class="payment-steps-guide">
-          <li data-i18n="pay_guide_1">1. Transfer 199 THB via the PromptPay QR above.</li>
-          <li data-i18n="pay_guide_2">2. Send your transfer slip via Line OA below.</li>
-          <li data-i18n="pay_guide_3">3. Receive your License Key to unlock B-Money (try 15 entries free before buying).</li>
+          <li data-i18n="pay_guide_1">1. Transfer 199฿ via PromptPay QR</li>
+          <li data-i18n="pay_guide_2">2. Send your transfer slip via Line OA</li>
+          <li data-i18n="pay_guide_3">3. Receive your License Key to unlock B-Money</li>
         </ol>
 
         <a
@@ -919,6 +880,6 @@
     </div>
   </div>
 
-  <script src="script.js?v=20261223b" defer></script>
+  <script src="script.js?v=20261223c" defer></script>
 </body>
 </html>

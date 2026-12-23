@@ -14,22 +14,20 @@ const initBankpromptApp = () => {
       nav_packages: "Packages",
       nav_how: "How it works",
       nav_faq: "FAQ",
-      nav_cta: "Get Started",
+      nav_cta: "Start B-Money",
       lang_code: "EN",
       lang_toggle_aria: "Switch language to Thai",
 
-      hero_eyebrow: "STANDALONE WEBAPP COLLECTION • STORED ON YOUR DRIVE",
-      hero_headline: "Standalone web apps<br>built to simplify daily life<br>and tracking in one screen",
+      hero_headline: "Standalone web apps<br>to simplify daily life<br>in one screen",
       hero_intro_1:
-        '<strong>bank<span class="hero__brand-dot">prompt</span>.</strong> is a collection of standalone products so you only pick what you need — no app store download, no card lock-in. Starting with <strong>Product 01: B-Money</strong>.',
-      hero_product_bridge: "Product 01: B-Money — One-time 199฿ for lifetime access",
+        'Pick only the web app you need — no app download, no card lock-in. Starting with <strong>B-Money</strong>.',
+      hero_product_bridge: "Launch promo: B-Money 199฿ lifetime (regularly 299฿)",
       hero_cta: "Start B-Money (199฿ Lifetime)",
       hero_try_cta: "Try Free (15 entries)",
       hero_contact: "Contact Creator",
 
-      preview_product_tag: "Product 01 • B-Money (Active Now)",
       preview_aria: "B-Money App Preview",
-      preview_sub: "Personal Finance • Drive Sync",
+      preview_sub: "Personal Finance",
       preview_privacy_aria: "Toggle privacy mode",
       preview_sync: "Google Drive Sync",
       preview_tabs_aria: "Switch preview views",
@@ -46,7 +44,7 @@ const initBankpromptApp = () => {
       kpi_expense_label: "Expense",
       kpi_net_label: "Net Cashflow",
 
-      cat_title: "Category Breakdown (%)",
+      cat_title: "Category Breakdown",
       cat_total_label: "Total Spend",
       cat_food: "Food & Drinks",
       cat_bills: "Essentials & Bills",
@@ -66,6 +64,9 @@ const initBankpromptApp = () => {
       acc_cash_sub: "Tracked Separately from Bank",
       acc_card_name: "Primary Credit Card",
       acc_card_sub: "Unpaid Current Cycle",
+      acc_tag_bank: "BANK",
+      acc_tag_cash: "CASH",
+      acc_tag_credit: "CREDIT",
 
       cre_pending_label: "Pending Credit Total",
       cre_cycle_pill: "Cycle 17–18 • 3 Items",
@@ -82,55 +83,45 @@ const initBankpromptApp = () => {
         "Zero double-counting: paying your credit bill never inflates monthly spend.",
       preview_add_btn: "New Entry",
 
-      pkg_kicker: "STANDALONE APPS • INDEPENDENT MODULES",
+      pkg_kicker: "INDEPENDENT MODULES",
       pkg_title: "Choose the app that fits your goals",
-      pkg_desc:
-        "Every app works independently with no forced bundles. Start with our first live app today.",
+      pkg_desc: "Pick only what you need — no forced bundles.",
       highlights_aria: "Core highlights",
       hl_drive:
-        "<strong>Personal Google Drive Sync</strong> — Back up your data to your own Google Drive (<code>drive.file</code>) &amp; Local Backup. You own 100% of your data.",
+        "<strong>100% Your Data</strong> — Sync to your personal Google Drive or keep a local backup.",
       hl_lifetime:
-        "<strong>Pay Once, Use for Life</strong> — PromptPay one-time payment, no recurring fees, free bug fixes, and E-Receipt sent to your email.",
+        "<strong>Pay Once, Use for Life</strong> — PromptPay one-time payment, no monthly fees, free bug fixes.",
 
       badge_active: "Active Now",
       pkg1_regular_aria: "Regular price 299 THB",
-      pkg1_unit: "THB • One-time payment",
-      pkg1_promo:
-        "Regular 299฿ • Promo 199฿ valid until Dec 31, 2027 • Lifetime access",
+      pkg1_unit: "Lifetime • One-time",
+      pkg1_promo: "Promo until Dec 31, 2027",
       pkg1_summary:
         "For anyone who wants clear control over bank accounts, cash wallet, credit card bills, and monthly cashflow in one screen.",
       pkg1_f1: "Track multiple bank accounts, cash wallet, and inter-account transfers cleanly",
       pkg1_f2: "Manage pending credit card bills & batch settlements with zero double-counting",
-      pkg1_f3: "Lifetime access (one-time payment) with free bug fixes, Privacy Mode & PIN Lock",
-      pkg1_f4: "100% private Google Drive / Local backup + Add to Home Screen (PWA)",
-      pkg1_cta: "Get B-Money Lifetime — 199฿ (Reg. 299฿)",
+      pkg1_f3: "Privacy Mode, PIN lock, and free bug fixes",
+      pkg1_f4: "100% private Google Drive / local backup + Add to Home Screen",
+      pkg1_cta: "Buy B-Money — 199฿",
       pkg1_try_cta: "Try Free (15 entries)",
 
-      soon_price_label: "In Development",
-      soon_details_locked: "Details revealed soon",
-      soon_btn: "In Development — Coming Soon",
+      soon_price_label: "Coming Soon",
       pkg2_summary:
-        "Built for solo business owners (food, apparel, small shops) — fast POS checkout, separate shop cashflow, and clear P&L.",
-      pkg2_f1: "Fast POS checkout for cash & bank transfers, in-store and online",
-      pkg2_f2: "Keep shop finances separate from personal money with inventory purchase logs",
-      pkg2_f3: "Automatic Profit & Loss (P&L) summaries with Excel / CSV export",
+        "Built for solo business owners (food, apparel, small shops) — fast POS checkout, separate shop cashflow, and clear profit & loss.",
 
       pkg3_summary:
         "For growing shops with staff — dedicated staff order app, full accounting & tax workflows, and future delivery integrations.",
-      pkg3_f1: "Separate staff order-taking app with role-based access",
-      pkg3_f2: "Full accounting and tax documentation for growing teams",
-      pkg3_f3: "Ready for future food & parcel delivery integrations",
 
       steps_title: "Get started in 3 simple steps",
-      step1_title: "Pick your active app",
+      step1_title: "Pick B-Money",
       step1_desc:
-        "Start with B-Money — one-time 199฿ promo (regularly 299฿), valid until Dec 31, 2027.",
-      step2_title: "Log in & Scan PromptPay",
+        "One-time 199฿ lifetime promo (regularly 299฿) until Dec 31, 2027.",
+      step2_title: "Scan PromptPay & Send Slip",
       step2_desc:
-        "Pay once via PromptPay to unlock your lifetime license — no recurring charges, with E-Receipt by email.",
+        "Transfer via PromptPay and send your slip on Line OA to get your License Key.",
       step3_title: "Connect Drive & Pin to Home Screen",
       step3_desc:
-        "Sync with Google Drive or Local Backup and tap Add to Home Screen — use across devices anytime.",
+        "Sync with Google Drive or local backup and tap Add to Home Screen to use across devices.",
 
       faq_title: "Frequently Asked Questions",
       faq1_q: "Which app is available now? When are Solo Shop and Team & Scale launching?",
@@ -146,7 +137,7 @@ const initBankpromptApp = () => {
       faq2_a3: "Try up to 15 entries free in B-Money before purchasing.",
       faq3_q: "What happens if I switch phones or use multiple devices?",
       faq3_a:
-        "Not at all. Your lifetime license stays tied to your email, and 100% of your data lives in your personal Google Drive / OneDrive. Just sign in on any device and reconnect Drive.",
+        "Not at all. Your lifetime access stays tied to your License Key, and 100% of your data lives in your personal Google Drive. Just open the app on your new device, enter your key, and reconnect Drive.",
       faq4_q: "How does B-Money handle credit cards, cash wallet, and privacy?",
       faq4_a1: "Separates Bank Accounts, Cash Wallet, and Pending Credit bills with zero double-counting when you pay your card.",
       faq4_a2: "Includes one-tap Privacy Mode (*****), 4-digit PIN Lock, and Dark/Light themes.",
@@ -220,10 +211,9 @@ const initBankpromptApp = () => {
       pay_copied: "Copied ✓",
       pay_save_qr: "Save QR",
       pay_qr_hint: "Scan with any banking app (199.00 THB)",
-      pay_guide_1: "1. Transfer 199 THB via the PromptPay QR above.",
-      pay_guide_2: "2. Send your transfer slip via Line OA below.",
-      pay_guide_3:
-        "3. Receive your License Key to unlock B-Money (try 15 entries free before buying).",
+      pay_guide_1: "1. Transfer 199฿ via PromptPay QR",
+      pay_guide_2: "2. Send your transfer slip via Line OA",
+      pay_guide_3: "3. Receive your License Key to unlock B-Money",
       pay_line_cta: "Send Slip on Line OA for License Key",
       pay_try_cta: "Try Free (15 entries) in B-Money",
 
@@ -246,22 +236,20 @@ const initBankpromptApp = () => {
       nav_packages: "แพ็กเกจ",
       nav_how: "วิธีเริ่มใช้",
       nav_faq: "คำถามที่พบบ่อย",
-      nav_cta: "เริ่มต้นใช้งาน",
+      nav_cta: "เริ่มใช้ B-Money",
       lang_code: "TH",
       lang_toggle_aria: "สลับภาษาเป็นภาษาอังกฤษ",
 
-      hero_eyebrow: "คลังเว็บแอปแยกอิสระ • เก็บข้อมูลบน Drive ส่วนตัว",
-      hero_headline: "รวมเว็บแอปแยกชิ้น<br>ช่วยให้ชีวิตและการจัดการ<br>ง่ายขึ้นในจอเดียว",
+      hero_headline: "รวมเว็บแอปแยกชิ้น<br>ช่วยให้จัดการชีวิต<br>ง่ายขึ้นในจอเดียว",
       hero_intro_1:
-        '<strong>bank<span class="hero__brand-dot">prompt</span>.</strong> คือเว็บที่รวมหลาย Products ไว้ให้คุณเลือกใช้เฉพาะตัวที่ใช่ ไม่ต้องโหลดแอป ไม่ผูกบัตร เริ่มต้นจาก <strong>Product แรก: B-Money</strong>',
-      hero_product_bridge: "Product 01: B-Money — จ่ายครั้งเดียว 199฿ ใช้ได้ตลอดชีพ",
+        'เลือกใช้เฉพาะเว็บแอปที่ใช่ ไม่ต้องโหลดแอป ไม่ผูกบัตร เริ่มต้นที่ <strong>B-Money</strong>',
+      hero_product_bridge: "โปรเปิดตัว B-Money 199฿ ตลอดชีพ (ปกติ 299฿)",
       hero_cta: "เริ่มใช้ B-Money (199฿ ตลอดชีพ)",
       hero_try_cta: "ทดลองใช้ฟรี 15 รายการ",
       hero_contact: "ทักคุยผู้สร้าง",
 
-      preview_product_tag: "Product 01 • B-Money (พร้อมใช้งาน)",
       preview_aria: "ตัวอย่างหน้าจอแอป B-Money",
-      preview_sub: "การเงินส่วนบุคคล • ซิงก์ Drive",
+      preview_sub: "การเงินส่วนบุคคล",
       preview_privacy_aria: "ซ่อนหรือแสดงตัวเลข (Privacy Mode)",
       preview_sync: "ซิงก์ Google Drive",
       preview_tabs_aria: "สลับมุมมองตัวอย่างหน้าจอ",
@@ -278,7 +266,7 @@ const initBankpromptApp = () => {
       kpi_expense_label: "รายจ่าย",
       kpi_net_label: "คงเหลือสุทธิ",
 
-      cat_title: "สัดส่วนรายจ่าย (%)",
+      cat_title: "สัดส่วนรายจ่าย",
       cat_total_label: "รายจ่ายรวม",
       cat_food: "อาหารและเครื่องดื่ม",
       cat_bills: "ของใช้และบิล",
@@ -298,6 +286,9 @@ const initBankpromptApp = () => {
       acc_cash_sub: "แยกยอดจากบัญชีธนาคารชัดเจน",
       acc_card_name: "บัตรเครดิตหลัก",
       acc_card_sub: "ยอดรอชำระรอบปัจจุบัน",
+      acc_tag_bank: "ธนาคาร",
+      acc_tag_cash: "เงินสด",
+      acc_tag_credit: "บัตรเครดิต",
 
       cre_pending_label: "ยอดค้างบัตรเครดิตรวม",
       cre_cycle_pill: "รอบบิล 17–18 • 3 รายการ",
@@ -314,52 +305,42 @@ const initBankpromptApp = () => {
         "ไม่นับรายจ่ายซ้ำ: เมื่อตัดจ่ายบิลบัตรเครดิต ยอดค่าใช้จ่ายรายเดือนจะไม่บวมซ้ำ",
       preview_add_btn: "บันทึกรายการใหม่",
 
-      pkg_kicker: "STANDALONE APPS • แยกอิสระตามการใช้งาน",
+      pkg_kicker: "แยกอิสระตามการใช้งาน",
       pkg_title: "เลือกแพ็กเกจที่ตรงกับเป้าหมายของคุณ",
-      pkg_desc:
-        "ทุกแพ็กเกจแยกใช้งานอิสระ ไม่บังคับผูกซ้อนกัน เริ่มจากตัวที่พร้อมใช้ได้ทันที",
+      pkg_desc: "เลือกใช้เฉพาะตัวที่ต้องการ ไม่บังคับผูกแพ็กเกจ",
       highlights_aria: "จุดเด่นหลัก",
       hl_drive:
-        "<strong>ซิงก์ Google Drive ส่วนตัว</strong> — สำรองข้อมูลบน Google Drive ของคุณเอง (<code>drive.file</code>) และสำรองในเครื่อง ข้อมูลอยู่กับคุณ 100%",
+        "<strong>ข้อมูลอยู่กับคุณ 100%</strong> — ซิงก์ลง Google Drive ส่วนตัว หรือสำรองในเครื่องได้เอง",
       hl_lifetime:
-        "<strong>จ่ายครั้งเดียว ใช้ได้ตลอดชีพ</strong> — ชำระผ่าน PromptPay ไม่มีค่ารายเดือน พร้อมอัปเดตแก้บัคฟรีและ E-Receipt เข้าอีเมล",
+        "<strong>จ่ายครั้งเดียว ใช้ได้ตลอดชีพ</strong> — สแกน PromptPay ไม่มีค่ารายเดือน พร้อมอัปเดตแก้บัคฟรี",
 
       badge_active: "เปิดใช้งานแล้ว",
       pkg1_regular_aria: "ราคาปกติ 299 บาท",
-      pkg1_unit: "บาท • จ่ายครั้งเดียว",
-      pkg1_promo:
-        "ราคาปกติ 299฿ • โปรโมชัน 199฿ ถึง 31 ธันวาคม 2027 • ใช้ได้ตลอดชีพ",
+      pkg1_unit: "ตลอดชีพ • จ่ายครั้งเดียว",
+      pkg1_promo: "โปรโมชันถึง 31 ธันวาคม 2027",
       pkg1_summary:
         "สำหรับคนที่อยากคุมเงินส่วนบุคคล แยกบัญชีธนาคาร เงินสด ยอดค้างบัตรเครดิต และกระแสเงินสดให้ชัดในจอเดียว",
       pkg1_f1: "แยกยอดหลายบัญชีธนาคาร กระเป๋าเงินสด และการโอนระหว่างบัญชีไม่นับซ้ำ",
       pkg1_f2: "จัดการยอดค้างบัตรเครดิตและตัดจ่ายรอบบิลอัตโนมัติ ไม่นับรายจ่ายซ้ำ",
-      pkg1_f3: "จ่ายครั้งเดียวใช้ได้ตลอดชีพ พร้อมอัปเดตแก้บัคฟรี โหมดซ่อนตัวเลข และล็อก PIN",
-      pkg1_f4: "เก็บข้อมูลบน Google Drive / สำรองในเครื่อง 100% พร้อมปักหมุดลงมือถือ (PWA)",
-      pkg1_cta: "ซื้อ B-Money ตลอดชีพ 199฿ (ปกติ 299฿)",
+      pkg1_f3: "โหมดซ่อนตัวเลข, ล็อก PIN และอัปเดตแก้บัคฟรี",
+      pkg1_f4: "เก็บข้อมูลบน Google Drive / สำรองในเครื่อง 100% ปักหมุดลงมือถือได้",
+      pkg1_cta: "ซื้อ B-Money — 199฿",
       pkg1_try_cta: "ทดลองใช้ฟรี 15 รายการ",
 
       soon_price_label: "เร็วๆ นี้",
-      soon_details_locked: "รายละเอียดเปิดเผยเร็วๆ นี้",
-      soon_btn: "กำลังพัฒนา — ยังไม่เปิดใช้งาน",
       pkg2_summary:
-        "สำหรับร้านเจ้าของคนเดียว (อาหาร / เสื้อผ้า / ร้านเล็ก) เน้น POS กดขายไว แยกเงินร้าน และงบกำไรขาดทุน (P&L)",
-      pkg2_f1: "POS กดขายไว รับเงินสด-เงินโอน แยกหน้าร้านและออนไลน์",
-      pkg2_f2: "แยกเงินร้านไม่ปนเงินส่วนตัว พร้อมจดต้นทุนซื้อของเข้าร้าน",
-      pkg2_f3: "สรุปงบกำไรขาดทุน (P&L) และส่งออก Excel / CSV",
+        "สำหรับร้านเจ้าของคนเดียว (อาหาร / เสื้อผ้า / ร้านเล็ก) เน้น POS กดขายไว แยกเงินร้าน และสรุปกำไรขาดทุน",
 
       pkg3_summary:
         "สำหรับร้านที่มีลูกน้องหรือกำลังขยายระบบ ครบทั้งฝั่งพนักงานและบัญชี",
-      pkg3_f1: "แยกแอปฝั่งพนักงานรับออเดอร์หน้าร้าน",
-      pkg3_f2: "ระบบบัญชีและเอกสารภาษีเต็มรูปแบบ",
-      pkg3_f3: "รองรับการเชื่อมแพลตฟอร์มเดลิเวอรีในอนาคต",
 
       steps_title: "เริ่มใช้งานใน 3 ขั้นตอน",
-      step1_title: "เลือกแพ็กเกจที่พร้อมใช้",
+      step1_title: "เลือก B-Money",
       step1_desc:
-        "เริ่มที่ B-Money จ่ายครั้งเดียว 199฿ ตลอดชีพ (ปกติ 299฿) ถึง 31 ธันวาคม 2027",
-      step2_title: "ล็อกอิน & สแกน PromptPay",
+        "จ่ายครั้งเดียว 199฿ ตลอดชีพ (ปกติ 299฿) ถึง 31 ธันวาคม 2027",
+      step2_title: "สแกน PromptPay & ส่งสลิป",
       step2_desc:
-        "จ่ายครั้งเดียวผ่าน PromptPay เพื่อปลดล็อกสิทธิ์ตลอดชีพ ไม่มีค่ารายเดือน พร้อมรับ E-Receipt ทางอีเมล",
+        "โอนผ่าน PromptPay แล้วส่งสลิปทาง Line OA เพื่อรับ License Key ปลดล็อกในแอป",
       step3_title: "เชื่อม Drive & ปักหมุดลงมือถือ",
       step3_desc:
         "ซิงก์ผ่าน Google Drive หรือสำรองในเครื่อง แล้วกด Add to Home Screen ใช้งานข้ามเครื่องได้ทันที",
@@ -378,7 +359,7 @@ const initBankpromptApp = () => {
       faq2_a3: "สามารถทดลองใช้ฟรีได้ 15 รายการในแอป B-Money ก่อนตัดสินใจซื้อ",
       faq3_q: "ถ้าเปลี่ยนมือถือหรือใช้งานหลายเครื่อง สิทธิ์และข้อมูลใน Drive จะหายไหม?",
       faq3_a:
-        "ไม่หายครับ สิทธิ์ตลอดชีพผูกกับอีเมลของคุณ และข้อมูลทั้งหมดอยู่บน Google Drive หรือ OneDrive ส่วนตัว 100% เปลี่ยนเครื่องใหม่แค่ล็อกอินด้วยอีเมลเดิมและเชื่อม Drive ก็ใช้ต่อได้ทันที",
+        "ไม่หายครับ สิทธิ์ตลอดชีพผูกกับ License Key ของคุณ และข้อมูลทั้งหมดอยู่บน Google Drive ส่วนตัว 100% เปลี่ยนเครื่องใหม่แค่เปิดแอป กรอกรหัสเดิม และเชื่อม Drive ก็ใช้ต่อได้ทันที",
       faq4_q: "B-Money จัดการบัตรเครดิต เงินสด และความเป็นส่วนตัวอย่างไร?",
       faq4_a1: "แยกบัญชีธนาคาร กระเป๋าเงินสด และบิลบัตรเครดิตชัดเจน พร้อมตัดจ่ายรอบบิลโดยไม่นับรายจ่ายซ้ำ",
       faq4_a2: "มีปุ่ม Privacy Mode (*****) ซ่อนตัวเลขทันที, ล็อก PIN 4 หลัก และสลับโหมด Dark/Light",
@@ -394,7 +375,7 @@ const initBankpromptApp = () => {
       footer_btn_contact: "ติดต่อผู้สร้าง",
       footer_nav_aria: "ลิงก์ส่วนท้าย",
       footer_nav_packages: "แพ็กเกจทั้งหมด",
-      footer_nav_how: "ขั้นตอนการทำงาน",
+      footer_nav_how: "วิธีเริ่มใช้",
       footer_nav_faq: "คำถามที่พบบ่อย",
       footer_nav_privacy: "นโยบายความเป็นส่วนตัว",
 
@@ -452,10 +433,9 @@ const initBankpromptApp = () => {
       pay_copied: "คัดลอกแล้ว ✓",
       pay_save_qr: "บันทึก QR",
       pay_qr_hint: "สแกนด้วยแอปธนาคาร (ยอดชำระ 199.00 บาท)",
-      pay_guide_1: "1. โอน 199.- ผ่าน PromptPay QR ด้านบน",
-      pay_guide_2: "2. ส่งสลิปทาง Line OA ด้านล่าง",
-      pay_guide_3:
-        "3. รับรหัส License Key กรอกปลดล็อคในแอป B-Money (มีให้ทดลองใช้ฟรี 15 รายการก่อนซื้อ)",
+      pay_guide_1: "1. โอน 199฿ ผ่าน PromptPay QR",
+      pay_guide_2: "2. ส่งสลิปทาง Line OA",
+      pay_guide_3: "3. รับรหัส License Key กรอกปลดล็อกในแอป B-Money",
       pay_line_cta: "ทัก Line OA ส่งสลิปเพื่อรับ License Key",
       pay_try_cta: "ทดลองใช้ฟรี 15 รายการใน B-Money",
 
