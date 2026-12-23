@@ -29,21 +29,22 @@ const initBankpromptApp = () => {
 
       preview_product_tag: "Product 01 • B-Money (Active Now)",
       preview_aria: "B-Money App Preview",
+      preview_sub: "Personal Finance • Drive Sync",
       preview_privacy_aria: "Toggle privacy mode",
-      preview_sync: "Drive & Sheets Sync",
+      preview_sync: "Google Drive Sync",
       preview_tabs_aria: "Switch preview views",
       preview_tab_dashboard: "Dashboard",
       preview_tab_accounts: "Accounts",
       preview_tab_credit: "Pending Credit",
 
+      kpi_net_balance_label: "Net Balance",
+      kpi_net_balance_meta: "Bank + Cash − Credit Debt",
       kpi_balance_label: "Bank Balance",
-      kpi_balance_meta: "2 Bank Accounts",
       kpi_cash_label: "Cash Wallet",
-      kpi_cash_meta: "In +5,000 • Out 1,580",
       kpi_credit_label: "Credit Debt",
-      kpi_credit_meta: "Pending Cycle 17–18",
+      kpi_income_label: "Income",
+      kpi_expense_label: "Expense",
       kpi_net_label: "Net Cashflow",
-      kpi_net_meta: "Income 38,500 • Spend 22,080",
 
       cat_title: "Category Breakdown (%)",
       cat_total_label: "Total Spend",
@@ -87,7 +88,7 @@ const initBankpromptApp = () => {
         "Every app works independently with no forced bundles. Start with our first live app today.",
       highlights_aria: "Core highlights",
       hl_drive:
-        "<strong>Personal Google Drive / OneDrive</strong> — Sync with your own Google Sheets &amp; Local Backup. You own 100% of your data.",
+        "<strong>Personal Google Drive Sync</strong> — Back up your data to your own Google Drive (<code>drive.file</code>) &amp; Local Backup. You own 100% of your data.",
       hl_lifetime:
         "<strong>Pay Once, Use for Life</strong> — PromptPay one-time payment, no recurring fees, free bug fixes, and E-Receipt sent to your email.",
 
@@ -138,9 +139,11 @@ const initBankpromptApp = () => {
       faq1_a2:
         "<strong>Solo Shop &amp; Team &amp; Scale:</strong> Currently in development and rolling out soon.",
       faq2_q: "How do I pay and unlock my lifetime license? Are bug fixes included?",
-      faq2_a1: "Log in with your email, scan the PromptPay QR, and upload your transfer slip.",
-      faq2_a2: "One-time payment unlocks lifetime access tied to your email — zero recurring charges and free bug-fix updates.",
-      faq2_a3: "An E-Receipt is sent directly to your email after verification.",
+      faq2_a1:
+        "Scan the PromptPay QR (199฿) and send your transfer slip via Line OA (https://lin.ee/nshY7gv) or email (Thaweesak.prom@gmail.com).",
+      faq2_a2:
+        "Once verified, you will receive a License Key to unlock lifetime access inside the B-Money app — zero recurring charges and free bug fixes.",
+      faq2_a3: "Try up to 15 entries free in B-Money before purchasing.",
       faq3_q: "What happens if I switch phones or use multiple devices?",
       faq3_a:
         "Not at all. Your lifetime license stays tied to your email, and 100% of your data lives in your personal Google Drive / OneDrive. Just sign in on any device and reconnect Drive.",
@@ -204,35 +207,26 @@ const initBankpromptApp = () => {
         'If you have any questions about this Privacy Policy or how B-Money handles data, please contact us via Line OA (<a href="https://lin.ee/nshY7gv" target="_blank" rel="noopener noreferrer">https://lin.ee/nshY7gv</a>) or email at <a href="mailto:Thaweesak.prom@gmail.com">Thaweesak.prom@gmail.com</a>.',
 
       modal_close_aria: "Close dialog",
-      pay_modal_title_prefix: "Start",
-      pay_pill_1: "01 Email Login",
-      pay_pill_2: "02 PromptPay & Slip",
-      pay_step1_desc:
-        "Sign in with your email to link your lifetime license and receive your E-Receipt.",
-      pay_google_btn: "Continue with Google",
-      pay_or_email: "or enter your email (Google / Outlook)",
-      pay_email_label: "Account Email",
-      pay_next_btn: "Continue to Payment",
-      pay_sum_email: "Account Email",
+      pay_kicker: "PROMPTPAY • LICENSE KEY",
+      pay_modal_title: "B-Money Lifetime",
       pay_sum_app: "Selected App",
-      pay_sum_amount: "Promo Amount",
-      pay_currency: "THB",
+      pay_sum_app_val: "B-Money Lifetime",
+      pay_sum_amount: "Promo Price",
       pay_sum_note:
-        "Regular 299฿ • Promo 199฿ until Dec 31, 2027 • Lifetime license & free bug fixes",
+        "One-time payment • Promo until Dec 31, 2027 • Lifetime license & free bug fixes",
       pay_bank_kicker: "PROMPTPAY • KASIKORNBANK",
       pay_bank_text: "PromptPay: <strong>064-723-8802</strong> • Kasikornbank",
       pay_copy_num: "Copy Number",
       pay_copied: "Copied ✓",
       pay_save_qr: "Save QR",
-      pay_qr_hint: "Scan with any Thai banking app, then upload your slip below",
+      pay_qr_hint: "Scan with any Thai banking app (199.00 THB)",
       pay_qr_saved: "QR image saved successfully",
-      pay_slip_label: "Upload Transfer Slip",
-      pay_slip_none: "No slip file selected",
-      pay_slip_selected: "Selected file:",
-      pay_back_btn: "Change Email",
-      pay_confirm_btn: "Confirm Transfer",
-      pay_submitted:
-        "Slip received — ready to connect verification API and activate your lifetime license.",
+      pay_guide_1: "1) Transfer 199 THB via the PromptPay QR above.",
+      pay_guide_2: "2) Send your transfer slip via Line OA below.",
+      pay_guide_3:
+        "3) Receive your License Key to unlock B-Money (try 15 entries free before buying).",
+      pay_line_cta: "Send Slip on Line OA for License Key",
+      pay_try_cta: "Try Free (15 entries) in B-Money",
 
       contact_kicker: "Direct Contact",
       contact_title: "Contact Creator",
@@ -268,23 +262,24 @@ const initBankpromptApp = () => {
 
       preview_product_tag: "Product 01 • B-Money (พร้อมใช้งาน)",
       preview_aria: "ตัวอย่างหน้าจอแอป B-Money",
+      preview_sub: "การเงินส่วนบุคคล • ซิงก์ Drive",
       preview_privacy_aria: "ซ่อนหรือแสดงตัวเลข (Privacy Mode)",
-      preview_sync: "ซิงก์ Drive & Sheets",
+      preview_sync: "ซิงก์ Google Drive",
       preview_tabs_aria: "สลับมุมมองตัวอย่างหน้าจอ",
       preview_tab_dashboard: "ภาพรวม",
       preview_tab_accounts: "บัญชีทั้งหมด",
       preview_tab_credit: "บิลบัตรเครดิต",
 
-      kpi_balance_label: "ยอดเงินในบัญชี",
-      kpi_balance_meta: "2 บัญชีธนาคาร",
-      kpi_cash_label: "กระเป๋าเงินสด",
-      kpi_cash_meta: "เข้า +5,000 • ออก 1,580",
+      kpi_net_balance_label: "ยอดเงินสุทธิ",
+      kpi_net_balance_meta: "บัญชี + เงินสด − ค้างบัตรเครดิต",
+      kpi_balance_label: "เงินในบัญชี",
+      kpi_cash_label: "เงินสด",
       kpi_credit_label: "ยอดค้างบัตรเครดิต",
-      kpi_credit_meta: "รอบบิล 17–18",
-      kpi_net_label: "กระแสเงินสดสุทธิ",
-      kpi_net_meta: "รับ 38,500 • จ่าย 22,080",
+      kpi_income_label: "รายรับ",
+      kpi_expense_label: "รายจ่าย",
+      kpi_net_label: "คงเหลือสุทธิ",
 
-      cat_title: "สัดส่วนรายจ่าย • Category Breakdown (%)",
+      cat_title: "สัดส่วนรายจ่าย (%)",
       cat_total_label: "รายจ่ายรวม",
       cat_food: "อาหารและเครื่องดื่ม",
       cat_bills: "ของใช้และบิล",
@@ -326,7 +321,7 @@ const initBankpromptApp = () => {
         "ทุกแพ็กเกจแยกใช้งานอิสระ ไม่บังคับผูกซ้อนกัน เริ่มจากตัวที่พร้อมใช้ได้ทันที",
       highlights_aria: "จุดเด่นหลัก",
       hl_drive:
-        "<strong>Google Drive / OneDrive ส่วนตัว</strong> — เชื่อม Google Sheets และสำรองข้อมูลในเครื่องเอง ข้อมูลอยู่กับคุณ 100%",
+        "<strong>ซิงก์ Google Drive ส่วนตัว</strong> — สำรองข้อมูลบน Google Drive ของคุณเอง (<code>drive.file</code>) และสำรองในเครื่อง ข้อมูลอยู่กับคุณ 100%",
       hl_lifetime:
         "<strong>จ่ายครั้งเดียว ใช้ได้ตลอดชีพ</strong> — ชำระผ่าน PromptPay ไม่มีค่ารายเดือน พร้อมอัปเดตแก้บัคฟรีและ E-Receipt เข้าอีเมล",
 
@@ -377,9 +372,11 @@ const initBankpromptApp = () => {
       faq1_a2:
         "<strong>Solo Shop &amp; Team &amp; Scale:</strong> กำลังพัฒนาและจะทยอยเปิดให้ใช้งานเร็วๆ นี้",
       faq2_q: "ชำระเงินและปลดล็อกสิทธิ์ตลอดชีพยังไง? มีอัปเดตแก้บัคฟรีไหม?",
-      faq2_a1: "ล็อกอินด้วยอีเมล แล้วสแกน PromptPay QR พร้อมแนบสลิป",
-      faq2_a2: "จ่ายครั้งเดียวปลดล็อกสิทธิ์ตลอดชีพผูกกับอีเมล ไม่มีค่ารายเดือน และรวมอัปเดตแก้บัคฟรี",
-      faq2_a3: "ส่งใบเสร็จ (E-Receipt) เข้าอีเมลให้ทันทีหลังตรวจสอบเรียบร้อย",
+      faq2_a1:
+        "สแกน PromptPay QR (199฿) แล้วส่งสลิปการโอนทาง Line OA (https://lin.ee/nshY7gv) หรืออีเมล (Thaweesak.prom@gmail.com)",
+      faq2_a2:
+        "หลังตรวจสอบเรียบร้อย จะได้รับรหัส License Key เพื่อนำไปกรอกปลดล็อกใช้งานตลอดชีพในแอป B-Money ไม่มีค่ารายเดือน และอัปเดตแก้บัคฟรี",
+      faq2_a3: "สามารถทดลองใช้ฟรีได้ 15 รายการในแอป B-Money ก่อนตัดสินใจซื้อ",
       faq3_q: "ถ้าเปลี่ยนมือถือหรือใช้งานหลายเครื่อง สิทธิ์และข้อมูลใน Drive จะหายไหม?",
       faq3_a:
         "ไม่หายครับ สิทธิ์ตลอดชีพผูกกับอีเมลของคุณ และข้อมูลทั้งหมดอยู่บน Google Drive หรือ OneDrive ส่วนตัว 100% เปลี่ยนเครื่องใหม่แค่ล็อกอินด้วยอีเมลเดิมและเชื่อม Drive ก็ใช้ต่อได้ทันที",
@@ -443,35 +440,26 @@ const initBankpromptApp = () => {
         'หากมีคำถามเกี่ยวกับนโยบายความเป็นส่วนตัวนี้ หรือการจัดการข้อมูลของ B-Money สามารถติดต่อได้ทาง Line OA (<a href="https://lin.ee/nshY7gv" target="_blank" rel="noopener noreferrer">https://lin.ee/nshY7gv</a>) หรืออีเมล <a href="mailto:Thaweesak.prom@gmail.com">Thaweesak.prom@gmail.com</a>',
 
       modal_close_aria: "ปิดหน้าต่าง",
-      pay_modal_title_prefix: "สมัครใช้งาน",
-      pay_pill_1: "01 ล็อกอินอีเมล",
-      pay_pill_2: "02 ชำระเงิน & แนบสลิป",
-      pay_step1_desc:
-        "เข้าสู่ระบบด้วยอีเมลเพื่อผูกสิทธิ์ใช้งานตลอดชีพ และรับใบเสร็จ (E-Receipt)",
-      pay_google_btn: "ดำเนินการต่อด้วย Google",
-      pay_or_email: "หรือกรอกอีเมลของคุณ (Google / Outlook)",
-      pay_email_label: "อีเมลผู้ใช้งาน",
-      pay_next_btn: "ไปหน้าชำระเงิน",
-      pay_sum_email: "อีเมลผู้ใช้งาน",
-      pay_sum_app: "แอปที่เลือก",
-      pay_sum_amount: "ยอดชำระช่วงโปรโมชัน",
-      pay_currency: "บาท",
+      pay_kicker: "PROMPTPAY • LICENSE KEY",
+      pay_modal_title: "B-Money ตลอดชีพ",
+      pay_sum_app: "แพ็กเกจที่เลือก",
+      pay_sum_app_val: "B-Money ตลอดชีพ",
+      pay_sum_amount: "ราคาโปรโมชัน",
       pay_sum_note:
-        "ราคาปกติ 299฿ • โปรโมชัน 199฿ ถึง 31 ธันวาคม 2027 • ใช้ได้ตลอดชีพ พร้อมแก้บัคฟรี",
+        "จ่ายครั้งเดียว • โปรถึง 31 ธ.ค. 2027 • ใช้ได้ตลอดชีพ พร้อมแก้บัคฟรี",
       pay_bank_kicker: "PROMPTPAY • ธนาคารกสิกรไทย",
       pay_bank_text: "พร้อมเพย์ (PromptPay): <strong>064-723-8802</strong> • ธนาคารกสิกรไทย",
       pay_copy_num: "คัดลอกเบอร์",
       pay_copied: "คัดลอกแล้ว ✓",
       pay_save_qr: "บันทึก QR",
-      pay_qr_hint: "สแกนผ่านแอปธนาคารใดก็ได้ แล้วแนบสลิปด้านล่าง",
+      pay_qr_hint: "สแกนผ่านแอปธนาคารใดก็ได้ (ยอดชำระ 199.00 บาท)",
       pay_qr_saved: "บันทึกไฟล์ QR เรียบร้อยแล้ว",
-      pay_slip_label: "อัปโหลดรูปสลิปการโอนเงิน",
-      pay_slip_none: "ยังไม่ได้เลือกไฟล์สลิป",
-      pay_slip_selected: "ไฟล์ที่เลือก:",
-      pay_back_btn: "เปลี่ยนอีเมล",
-      pay_confirm_btn: "ยืนยันการโอนเงิน",
-      pay_submitted:
-        "ได้รับสลิปเรียบร้อย — ระบบพร้อมเชื่อมต่อ API ตรวจสลิปและเปิดสิทธิ์ตลอดชีพในขั้นถัดไป",
+      pay_guide_1: "1) โอน 199.- ผ่าน PromptPay QR ด้านบน",
+      pay_guide_2: "2) ส่งสลิปทาง Line OA ด้านล่าง",
+      pay_guide_3:
+        "3) รับรหัส License Key กรอกปลดล็อคในแอป B-Money (มีให้ทดลองใช้ฟรี 15 รายการก่อนซื้อ)",
+      pay_line_cta: "ทัก Line OA ส่งสลิปเพื่อรับ License Key",
+      pay_try_cta: "ทดลองใช้ฟรี 15 รายการใน B-Money",
 
       contact_kicker: "ช่องทางติดต่อโดยตรง",
       contact_title: "ติดต่อผู้สร้าง",
@@ -547,16 +535,6 @@ const initBankpromptApp = () => {
 
     if (contactMailtoBtn) {
       contactMailtoBtn.href = CONTACT_LINE_URL;
-    }
-
-    // Sync dynamic modal text when switching languages
-    if (modalTitle) modalTitle.textContent = `${t("pay_modal_title_prefix")} ${activeApp}`;
-    if (paymentAmount) paymentAmount.textContent = `${activePrice} ${t("pay_currency")}`;
-    if (paymentRegularPrice) {
-      paymentRegularPrice.textContent = `${activeRegularPrice} ${t("pay_currency")}`;
-    }
-    if (paymentSlipName && (!paymentSlip || !paymentSlip.files || !paymentSlip.files[0])) {
-      paymentSlipName.textContent = t("pay_slip_none");
     }
   };
 
@@ -721,109 +699,30 @@ const initBankpromptApp = () => {
   };
 
   // =========================================================================
-  // 2-Step Payment Modal (PromptPay 064-723-8802 Kasikornbank)
+  // 1-Screen PromptPay -> Line OA License Delivery Modal
   // =========================================================================
   const paymentModal = document.getElementById("payment-modal");
   const paymentOpenButtons = document.querySelectorAll("[data-open-payment]");
   const paymentCloseButtons = document.querySelectorAll("[data-close-payment]");
-  const stepKicker = document.getElementById("payment-step-kicker");
-  const modalTitle = document.getElementById("payment-modal-title");
-  const pillStep1 = document.getElementById("pill-step-1");
-  const pillStep2 = document.getElementById("pill-step-2");
-  const step1Form = document.getElementById("payment-step-1");
-  const step2Form = document.getElementById("payment-step-2");
-  const googleLoginBtn = document.getElementById("google-login-btn");
-  const emailInput = document.getElementById("payment-email");
-  const summaryEmail = document.getElementById("summary-email");
-  const paymentAppName = document.getElementById("payment-app-name");
-  const paymentAmount = document.getElementById("payment-amount");
-  const paymentRegularPrice = document.getElementById("payment-regular-price");
-  const backToStep1Btn = document.getElementById("back-to-step-1-btn");
   const copyPromptPayBtn = document.getElementById("copy-promptpay-btn");
   const saveQrBtn = document.getElementById("save-qr-btn");
   const qrWrap = document.getElementById("qr-svg-wrap");
   const qrSaveStatus = document.getElementById("qr-save-status");
-  const paymentSlip = document.getElementById("payment-slip");
-  const paymentSlipName = document.getElementById("payment-slip-name");
-  const paymentStatus = document.getElementById("payment-status");
 
   let activePrice = "199.00";
-  let activeRegularPrice = "299.00";
-  let activeApp = "B-Money";
-
-  const goToStep = (stepNumber) => {
-    const isStep1 = stepNumber === 1;
-    if (step1Form) step1Form.hidden = !isStep1;
-    if (step2Form) step2Form.hidden = isStep1;
-    if (pillStep1) pillStep1.classList.toggle("is-active", isStep1);
-    if (pillStep2) pillStep2.classList.toggle("is-active", !isStep1);
-    if (stepKicker) {
-      stepKicker.textContent = isStep1
-        ? "STEP 01 / 02 • LOGIN EMAIL"
-        : "STEP 02 / 02 • PROMPTPAY & SLIP";
-    }
-  };
 
   paymentOpenButtons.forEach((btn) => {
     btn.addEventListener("click", () => {
-      activeApp = btn.getAttribute("data-app-name") || "B-Money";
       activePrice = btn.getAttribute("data-price") || "199.00";
-      activeRegularPrice = btn.getAttribute("data-regular-price") || "299.00";
-
-      if (modalTitle) modalTitle.textContent = `${t("pay_modal_title_prefix")} ${activeApp}`;
-      if (paymentAppName) paymentAppName.textContent = activeApp;
-      if (paymentAmount) paymentAmount.textContent = `${activePrice} ${t("pay_currency")}`;
-      if (paymentRegularPrice) {
-        paymentRegularPrice.textContent = `${activeRegularPrice} ${t("pay_currency")}`;
-        paymentRegularPrice.hidden = activeRegularPrice === activePrice;
-      }
-      if (step1Form) step1Form.reset();
-      if (step2Form) step2Form.reset();
-      if (paymentSlipName) paymentSlipName.textContent = t("pay_slip_none");
-      if (paymentStatus) paymentStatus.textContent = "";
+      renderPromptPayQR(qrWrap, activePrice);
       if (qrSaveStatus) qrSaveStatus.textContent = t("pay_qr_hint");
-
-      goToStep(1);
-      showModal(paymentModal, "#payment-email");
+      showModal(paymentModal, "#copy-promptpay-btn");
     });
   });
 
   paymentCloseButtons.forEach((btn) => {
     btn.addEventListener("click", () => hideModal(paymentModal));
   });
-
-  const proceedToPaymentStep = (emailValue) => {
-    if (summaryEmail) summaryEmail.textContent = emailValue;
-    renderPromptPayQR(qrWrap, activePrice);
-    goToStep(2);
-  };
-
-  if (googleLoginBtn && emailInput) {
-    googleLoginBtn.addEventListener("click", () => {
-      const email = emailInput.value.trim() || "user.google@gmail.com";
-      emailInput.value = email;
-      proceedToPaymentStep(email);
-    });
-  }
-
-  if (step1Form && emailInput) {
-    step1Form.addEventListener("submit", (event) => {
-      event.preventDefault();
-      const email = emailInput.value.trim();
-      if (!email) {
-        emailInput.focus();
-        return;
-      }
-      proceedToPaymentStep(email);
-    });
-  }
-
-  if (backToStep1Btn) {
-    backToStep1Btn.addEventListener("click", () => {
-      goToStep(1);
-      if (emailInput) emailInput.focus();
-    });
-  }
 
   if (copyPromptPayBtn) {
     copyPromptPayBtn.addEventListener("click", async () => {
@@ -836,15 +735,6 @@ const initBankpromptApp = () => {
       setTimeout(() => {
         copyPromptPayBtn.textContent = t("pay_copy_num");
       }, 2000);
-    });
-  }
-
-  if (paymentSlip && paymentSlipName) {
-    paymentSlip.addEventListener("change", () => {
-      const file = paymentSlip.files && paymentSlip.files[0];
-      paymentSlipName.textContent = file
-        ? `${t("pay_slip_selected")} ${file.name}`
-        : t("pay_slip_none");
     });
   }
 
@@ -867,15 +757,6 @@ const initBankpromptApp = () => {
       URL.revokeObjectURL(url);
 
       if (qrSaveStatus) qrSaveStatus.textContent = t("pay_qr_saved");
-    });
-  }
-
-  if (step2Form && paymentStatus) {
-    step2Form.addEventListener("submit", (event) => {
-      event.preventDefault();
-      paymentStatus.textContent = t("pay_submitted");
-      step2Form.reset();
-      if (paymentSlipName) paymentSlipName.textContent = t("pay_slip_none");
     });
   }
 

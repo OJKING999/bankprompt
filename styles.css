@@ -665,16 +665,37 @@ html[lang="th"] .hero__title {
   color: var(--ink-on-accent);
 }
 
+.bento-panels-stack {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  align-items: stretch;
+}
+
 .bento-panel {
+  grid-area: 1 / 1;
   display: flex;
   flex-direction: column;
   gap: 10px;
   min-width: 0;
-  min-height: 368px;
 }
 
 .bento-panel[hidden] {
-  display: none;
+  display: flex;
+  visibility: hidden;
+  opacity: 0;
+  pointer-events: none;
+}
+
+.bento-hero-balance {
+  gap: 4px;
+}
+
+.bento-kpi--hero {
+  font-size: 1.45rem;
+}
+
+.bento-kpi--red {
+  color: #f87171;
 }
 
 /* KPI Grids */
@@ -1954,6 +1975,21 @@ html[lang="th"] .privacy-title {
   gap: 10px;
 }
 
+.payment-steps-guide {
+  margin: 0;
+  padding: 12px 14px;
+  list-style: none;
+  border-radius: var(--radius-sm);
+  background-color: var(--bg-inset);
+  border: 1px solid var(--border-hairline);
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  font-size: 0.84rem;
+  line-height: 1.5;
+  color: var(--ink-secondary);
+}
+
 .form-status {
   margin: 4px 0 0;
   min-height: 1.2em;
@@ -1965,6 +2001,72 @@ html[lang="th"] .privacy-title {
 /* ==========================================================================
    Responsive Breakpoints
    ========================================================================== */
+@media (max-width: 639px) {
+  .bento-preview {
+    padding: 12px;
+    gap: 10px;
+  }
+
+  .bento-tile {
+    padding: 9px 8px;
+  }
+
+  .bento-tile--compact {
+    padding: 8px 7px;
+  }
+
+  .bento-label {
+    font-size: 0.68rem;
+    white-space: normal;
+    line-height: 1.25;
+  }
+
+  .bento-meta {
+    font-size: 0.62rem;
+    white-space: normal;
+    line-height: 1.25;
+  }
+
+  .bento-kpi--sm {
+    font-size: 0.8rem;
+  }
+
+  .bento-hero-balance .bento-tile__head {
+    flex-wrap: wrap;
+    gap: 4px;
+  }
+
+  .donut-layout {
+    grid-template-columns: 76px minmax(0, 1fr);
+    gap: 10px;
+  }
+
+  .donut-chart {
+    width: 76px;
+    height: 76px;
+  }
+
+  .donut-chart__hole {
+    width: 52px;
+    height: 52px;
+  }
+
+  .cat-item__top {
+    gap: 8px;
+    font-size: 0.68rem;
+  }
+
+  .cat-item__name {
+    white-space: normal;
+    line-height: 1.25;
+  }
+
+  .cat-item__pct {
+    font-size: 0.64rem;
+    flex-shrink: 0;
+  }
+}
+
 @media (min-width: 640px) {
   .container {
     padding-inline: 28px;
