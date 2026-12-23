@@ -11,10 +11,10 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link
-    href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@500;600&family=IBM+Plex+Sans+Thai:wght@400;500;600;700&family=Mali:wght@600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap"
+    href="https://fonts.googleapis.com/css2?family=Anuphan:wght@400;500;600;700&family=IBM+Plex+Mono:wght@500;600&family=Space+Grotesk:wght@500;600;700&display=swap"
     rel="stylesheet"
   />
-  <link rel="stylesheet" href="styles.css?v=20261221c" />
+  <link rel="stylesheet" href="styles.css?v=20261223a" />
 </head>
 <body>
   <!-- Top Bar -->
@@ -58,10 +58,7 @@
       <div class="container hero__grid">
         <!-- Hero Left -->
         <div class="hero__inner">
-          <p class="eyebrow">
-            <span class="eyebrow__dot" aria-hidden="true"></span>
-            <span data-i18n="hero_eyebrow">STANDALONE WEBAPP COLLECTION • STORED ON YOUR DRIVE</span>
-          </p>
+          <p class="hero__kicker" data-i18n="hero_eyebrow">STANDALONE WEBAPP COLLECTION • STORED ON YOUR DRIVE</p>
 
           <h1 class="hero__title" id="hero-title">
             <span class="hero__brand-line">bank<span class="hero__brand-dot">prompt</span>.</span>
@@ -75,7 +72,9 @@
           </div>
 
           <p class="hero__bridge">
-            <span class="hero__bridge-dot" aria-hidden="true"></span>
+            <svg class="hero__bridge-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+            </svg>
             <span data-i18n="hero_product_bridge">Product 01: B-Money — One-time 199฿ for lifetime access</span>
           </p>
 
@@ -84,24 +83,31 @@
               Start B-Money (199฿ Lifetime)
             </a>
             <a
+              href="https://b-money.bankprompt.workers.dev"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn--outline btn--lg"
+              data-i18n="hero_try_cta"
+            >
+              Try Free (15 entries)
+            </a>
+            <a
               href="https://lin.ee/nshY7gv"
               target="_blank"
               rel="noopener noreferrer"
               class="btn-link"
-              data-i18n="hero_contact"
             >
-              Contact Creator →
+              <span data-i18n="hero_contact">Contact Creator</span>
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M5 12h14"></path>
+                <path d="m12 5 7 7-7 7"></path>
+              </svg>
             </a>
           </div>
         </div>
 
-        <!-- Hero Right: Product 01 Tag + Dark B-Money App Preview (3 Switchable Views + Privacy Toggle) -->
+        <!-- Hero Right: Dark B-Money App Preview (3 Switchable Views + Privacy Toggle) -->
         <div class="hero__preview-col">
-          <div class="preview-product-tag">
-            <span class="preview-product-tag__dot" aria-hidden="true"></span>
-            <span data-i18n="preview_product_tag">Product 01 • B-Money (Active Now)</span>
-          </div>
-
           <aside class="bento-preview" aria-label="B-Money App Preview" data-i18n-aria="preview_aria">
           <div class="bento-preview__header">
             <div class="bento-preview__title-group">
@@ -402,17 +408,18 @@
 
           <!-- Realistic App Bottom Action Button -->
           <div class="bento-preview__bottom">
-            <button
-              type="button"
+            <a
+              href="https://b-money.bankprompt.workers.dev"
+              target="_blank"
+              rel="noopener noreferrer"
               class="bento-add-btn"
-              data-open-payment
-              data-app-name="B-Money"
-              data-price="199.00"
-              data-regular-price="299.00"
-              data-i18n="preview_add_btn"
             >
-              + New Entry
-            </button>
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M12 5v14"></path>
+                <path d="M5 12h14"></path>
+              </svg>
+              <span data-i18n="preview_add_btn">New Entry</span>
+            </a>
           </div>
         </aside>
         </div>
@@ -430,28 +437,37 @@
           </p>
         </div>
 
-        <!-- Bento Highlights Strip -->
-        <div class="highlights-bar" aria-label="Core highlights" data-i18n-aria="highlights_aria">
-          <div class="highlight-card">
-            <span class="highlight-card__label">01 / YOUR OWN DRIVE</span>
-            <p class="highlight-card__text" data-i18n-html="hl_drive">
+        <!-- Horizontal Trust Strip -->
+        <div class="trust-strip" aria-label="Core highlights" data-i18n-aria="highlights_aria">
+          <div class="trust-strip__item">
+            <span class="trust-strip__icon" aria-hidden="true">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5l2 3h9a2 2 0 0 1 2 2z"></path>
+              </svg>
+            </span>
+            <p class="trust-strip__text" data-i18n-html="hl_drive">
               <strong>Personal Google Drive / OneDrive</strong> — Sync with your own Google Sheets &amp; Local Backup. You own 100% of your data.
             </p>
           </div>
-          <div class="highlight-card">
-            <span class="highlight-card__label">02 / LIFETIME ACCESS</span>
-            <p class="highlight-card__text" data-i18n-html="hl_lifetime">
+          <div class="trust-strip__item">
+            <span class="trust-strip__icon" aria-hidden="true">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path>
+                <polyline points="22 4 12 14.01 9 11.01"></polyline>
+              </svg>
+            </span>
+            <p class="trust-strip__text" data-i18n-html="hl_lifetime">
               <strong>Pay Once, Use for Life</strong> — PromptPay one-time payment, no recurring fees, free bug fixes, and E-Receipt sent to your email.
             </p>
           </div>
         </div>
 
-        <!-- 3 Standalone Pricing Cards -->
+        <!-- 3 Standalone Pricing / Roadmap Cards -->
         <div class="pricing-grid">
           <!-- Package 01: B-Money (Active) -->
           <article class="pkg-card pkg-card--active">
             <div class="pkg-card__top">
-              <span class="mono-label mono-label--dark">01 / STANDALONE • ACTIVE</span>
+              <span class="mono-label">01 / STANDALONE • ACTIVE</span>
               <span class="badge badge--yellow" data-i18n="badge_active">Active Now</span>
             </div>
 
@@ -471,10 +487,22 @@
             </div>
 
             <ul class="pkg-features">
-              <li data-i18n="pkg1_f1">Track multiple bank accounts, cash wallet, and inter-account transfers cleanly</li>
-              <li data-i18n="pkg1_f2">Manage pending credit card bills &amp; batch settlements with zero double-counting</li>
-              <li data-i18n="pkg1_f3">Lifetime access (one-time payment) with free bug fixes, Privacy Mode &amp; PIN Lock</li>
-              <li data-i18n="pkg1_f4">100% private Google Drive / Local backup + Add to Home Screen (PWA)</li>
+              <li>
+                <svg class="pkg-feature-icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                <span data-i18n="pkg1_f1">Track multiple bank accounts, cash wallet, and inter-account transfers cleanly</span>
+              </li>
+              <li>
+                <svg class="pkg-feature-icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                <span data-i18n="pkg1_f2">Manage pending credit card bills &amp; batch settlements with zero double-counting</span>
+              </li>
+              <li>
+                <svg class="pkg-feature-icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                <span data-i18n="pkg1_f3">Lifetime access (one-time payment) with free bug fixes, Privacy Mode &amp; PIN Lock</span>
+              </li>
+              <li>
+                <svg class="pkg-feature-icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                <span data-i18n="pkg1_f4">100% private Google Drive / Local backup + Add to Home Screen (PWA)</span>
+              </li>
             </ul>
 
             <div class="pkg-card__footer">
@@ -489,84 +517,69 @@
               >
                 Get B-Money Lifetime — 199฿ (Reg. 299฿)
               </button>
+              <a
+                href="https://b-money.bankprompt.workers.dev"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn--outline btn--full"
+                data-i18n="pkg1_try_cta"
+              >
+                Try Free (15 entries)
+              </a>
             </div>
           </article>
 
-          <!-- Package 02: Solo Shop (Coming Soon — No Price Shown) -->
+          <!-- Package 02: Solo Shop (Compact Honest Roadmap Card) -->
           <article class="pkg-card pkg-card--soon" aria-disabled="true">
-            <div class="pkg-card__top">
-              <span class="mono-label">02 / STANDALONE</span>
-              <span class="badge badge--soon-pill">Coming Soon</span>
-            </div>
-
-            <div class="pkg-card__header">
-              <h3 class="pkg-card__name">Solo Shop</h3>
-              <div class="pkg-card__price">
-                <span class="pkg-card__amount pkg-card__amount--soon" data-i18n="soon_price_label">Coming Soon</span>
+            <div>
+              <div class="pkg-card__top">
+                <span class="mono-label">02 / STANDALONE</span>
+                <span class="badge badge--soon-pill" data-i18n="soon_price_label">In Development</span>
               </div>
-              <p class="pkg-card__summary" data-i18n="pkg2_summary">
-                Built for solo business owners (food, apparel, small shops) — fast POS checkout, separate shop cashflow, and clear P&amp;L.
-              </p>
-            </div>
 
-            <div class="pkg-details-locked">
-              <ul class="pkg-features" aria-hidden="true">
-                <li data-i18n="pkg2_f1">Fast POS checkout for cash &amp; bank transfers, in-store and online</li>
-                <li data-i18n="pkg2_f2">Keep shop finances separate from personal money with inventory purchase logs</li>
-                <li data-i18n="pkg2_f3">Automatic Profit &amp; Loss (P&amp;L) summaries with Excel / CSV export</li>
-              </ul>
-              <div class="pkg-details-locked__overlay">
-                <span class="pkg-details-locked__badge">
-                  <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                    <rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect>
-                    <path d="M7 11V7a5 5 0 0 1 10 0v4"></path>
-                  </svg>
-                  <span data-i18n="soon_details_locked">Details revealed soon</span>
-                </span>
+              <div class="pkg-card__header">
+                <h3 class="pkg-card__name">Solo Shop</h3>
+                <p class="pkg-card__summary" data-i18n="pkg2_summary">
+                  Built for solo business owners (food, apparel, small shops) — fast POS checkout, separate shop cashflow, and clear P&amp;L.
+                </p>
               </div>
             </div>
 
             <div class="pkg-card__footer">
-              <span class="btn btn--disabled btn--full" data-i18n="soon_btn">In Development — Coming Soon</span>
+              <div class="pkg-roadmap-status">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <circle cx="12" cy="12" r="10"></circle>
+                  <polyline points="12 6 12 12 16 14"></polyline>
+                </svg>
+                <span data-i18n="soon_btn">In Development — Coming Soon</span>
+              </div>
             </div>
           </article>
 
-          <!-- Package 03: Team & Scale (Coming Soon — No Price Shown) -->
+          <!-- Package 03: Team & Scale (Compact Honest Roadmap Card) -->
           <article class="pkg-card pkg-card--soon" aria-disabled="true">
-            <div class="pkg-card__top">
-              <span class="mono-label">03 / STANDALONE</span>
-              <span class="badge badge--soon-pill">Coming Soon</span>
-            </div>
-
-            <div class="pkg-card__header">
-              <h3 class="pkg-card__name">Team &amp; Scale</h3>
-              <div class="pkg-card__price">
-                <span class="pkg-card__amount pkg-card__amount--soon" data-i18n="soon_price_label">Coming Soon</span>
+            <div>
+              <div class="pkg-card__top">
+                <span class="mono-label">03 / STANDALONE</span>
+                <span class="badge badge--soon-pill" data-i18n="soon_price_label">In Development</span>
               </div>
-              <p class="pkg-card__summary" data-i18n="pkg3_summary">
-                For growing shops with staff — dedicated staff order app, full accounting &amp; tax workflows, and future delivery integrations.
-              </p>
-            </div>
 
-            <div class="pkg-details-locked">
-              <ul class="pkg-features" aria-hidden="true">
-                <li data-i18n="pkg3_f1">Separate staff order-taking app with role-based access</li>
-                <li data-i18n="pkg3_f2">Full accounting and tax documentation for growing teams</li>
-                <li data-i18n="pkg3_f3">Ready for future food &amp; parcel delivery integrations</li>
-              </ul>
-              <div class="pkg-details-locked__overlay">
-                <span class="pkg-details-locked__badge">
-                  <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                    <rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect>
-                    <path d="M7 11V7a5 5 0 0 1 10 0v4"></path>
-                  </svg>
-                  <span data-i18n="soon_details_locked">Details revealed soon</span>
-                </span>
+              <div class="pkg-card__header">
+                <h3 class="pkg-card__name">Team &amp; Scale</h3>
+                <p class="pkg-card__summary" data-i18n="pkg3_summary">
+                  For growing shops with staff — dedicated staff order app, full accounting &amp; tax workflows, and future delivery integrations.
+                </p>
               </div>
             </div>
 
             <div class="pkg-card__footer">
-              <span class="btn btn--disabled btn--full" data-i18n="soon_btn">In Development — Coming Soon</span>
+              <div class="pkg-roadmap-status">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <circle cx="12" cy="12" r="10"></circle>
+                  <polyline points="12 6 12 12 16 14"></polyline>
+                </svg>
+                <span data-i18n="soon_btn">In Development — Coming Soon</span>
+              </div>
             </div>
           </article>
         </div>
@@ -621,7 +634,7 @@
               id="faq-btn-1"
             >
               <span data-i18n="faq1_q">Which app is available now? When are Solo Shop and Team &amp; Scale launching?</span>
-              <span class="faq-icon" aria-hidden="true"></span>
+              <svg class="faq-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14"></path><path d="M5 12h14"></path></svg>
             </button>
             <div class="faq-panel" id="faq-panel-1" role="region" aria-labelledby="faq-btn-1" hidden>
               <ul class="faq-bullets">
@@ -640,7 +653,7 @@
               id="faq-btn-2"
             >
               <span data-i18n="faq2_q">How do I pay and unlock my lifetime license? Are bug fixes included?</span>
-              <span class="faq-icon" aria-hidden="true"></span>
+              <svg class="faq-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14"></path><path d="M5 12h14"></path></svg>
             </button>
             <div class="faq-panel" id="faq-panel-2" role="region" aria-labelledby="faq-btn-2" hidden>
               <ul class="faq-bullets">
@@ -660,7 +673,7 @@
               id="faq-btn-3"
             >
               <span data-i18n="faq3_q">What happens if I switch phones or use multiple devices?</span>
-              <span class="faq-icon" aria-hidden="true"></span>
+              <svg class="faq-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14"></path><path d="M5 12h14"></path></svg>
             </button>
             <div class="faq-panel" id="faq-panel-3" role="region" aria-labelledby="faq-btn-3" hidden>
               <p data-i18n="faq3_a">Not at all. Your lifetime license stays tied to your email, and 100% of your data lives in your personal Google Drive / OneDrive. Just sign in on any device and reconnect Drive.</p>
@@ -676,7 +689,7 @@
               id="faq-btn-4"
             >
               <span data-i18n="faq4_q">How does B-Money handle credit cards, cash wallet, and privacy?</span>
-              <span class="faq-icon" aria-hidden="true"></span>
+              <svg class="faq-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14"></path><path d="M5 12h14"></path></svg>
             </button>
             <div class="faq-panel" id="faq-panel-4" role="region" aria-labelledby="faq-btn-4" hidden>
               <ul class="faq-bullets">
@@ -696,7 +709,7 @@
               id="faq-btn-5"
             >
               <span data-i18n="faq5_q">Do I need to download an app from the App Store or Play Store?</span>
-              <span class="faq-icon" aria-hidden="true"></span>
+              <svg class="faq-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14"></path><path d="M5 12h14"></path></svg>
             </button>
             <div class="faq-panel" id="faq-panel-5" role="region" aria-labelledby="faq-btn-5" hidden>
               <p data-i18n="faq5_a">No download required. Open it in Safari or Chrome on iOS/Android and tap Add to Home Screen for a full-screen native app experience.</p>
@@ -744,6 +757,7 @@
           <a href="#packages" data-i18n="footer_nav_packages">Packages</a>
           <a href="#how-it-works" data-i18n="footer_nav_how">How it works</a>
           <a href="#faq" data-i18n="footer_nav_faq">FAQ</a>
+          <a href="privacy.html" data-i18n="footer_nav_privacy">Privacy Policy</a>
         </nav>
         <p class="footer__copy">&copy; 2026–2027 bankprompt.</p>
       </div>
@@ -759,7 +773,9 @@
           <span class="mono-label" id="payment-step-kicker">STEP 01 / 02 • LOGIN EMAIL</span>
           <h2 class="modal__title" id="payment-modal-title">Start B-Money</h2>
         </div>
-        <button type="button" class="modal__close" aria-label="Close dialog" data-i18n-aria="modal_close_aria" data-close-payment>&times;</button>
+        <button type="button" class="modal__close" aria-label="Close dialog" data-i18n-aria="modal_close_aria" data-close-payment>
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18"></path><path d="m6 6 12 12"></path></svg>
+        </button>
       </div>
 
       <!-- Step Indicator -->
@@ -791,7 +807,10 @@
           <input type="email" name="email" id="payment-email" required placeholder="name@example.com" />
         </label>
 
-        <button type="submit" class="btn btn--primary btn--full" data-i18n="pay_next_btn">Continue to Payment →</button>
+        <button type="submit" class="btn btn--primary btn--full">
+          <span data-i18n="pay_next_btn">Continue to Payment</span>
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg>
+        </button>
       </form>
 
       <!-- STEP 2: PromptPay QR + Slip Upload -->
@@ -881,7 +900,10 @@
         </label>
 
         <div class="payment-actions">
-          <button type="button" class="btn btn--outline btn--sm" id="back-to-step-1-btn" data-i18n="pay_back_btn">← Change Email</button>
+          <button type="button" class="btn btn--outline btn--sm" id="back-to-step-1-btn">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5"></path><path d="m12 19-7-7 7-7"></path></svg>
+            <span data-i18n="pay_back_btn">Change Email</span>
+          </button>
           <button type="submit" class="btn btn--primary btn--full" data-i18n="pay_confirm_btn">Confirm Transfer</button>
         </div>
         <p class="form-status" id="payment-status" role="status" aria-live="polite"></p>
@@ -898,7 +920,9 @@
           <span class="contact-kicker" data-i18n="contact_kicker">Direct Contact</span>
           <h2 class="modal__title" id="contact-modal-title" data-i18n="contact_title">Contact Creator</h2>
         </div>
-        <button type="button" class="modal__close" aria-label="Close dialog" data-i18n-aria="modal_close_aria" data-close-contact>&times;</button>
+        <button type="button" class="modal__close" aria-label="Close dialog" data-i18n-aria="modal_close_aria" data-close-contact>
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18"></path><path d="m6 6 12 12"></path></svg>
+        </button>
       </div>
       <p class="modal__desc" data-i18n="contact_desc">
         Questions about B-Money, Solo Shop, Team &amp; Scale, or feature ideas? Reach out directly via LINE below.
@@ -929,6 +953,6 @@
   </div>
 
   <script src="https://cdn.jsdelivr.net/npm/qrcode-generator@1.4.4/qrcode.min.js" defer></script>
-  <script src="script.js?v=20261221c" defer></script>
+  <script src="script.js?v=20261223a" defer></script>
 </body>
 </html>

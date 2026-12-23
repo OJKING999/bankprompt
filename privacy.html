@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — bankprompt. (B-Money)</title>
+  <meta
+    name="description"
+    content="Privacy Policy for B-Money and bankprompt. — Local-First financial tracking with optional least-privilege Google Drive backup (drive.file)."
+  />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Anuphan:wght@400;500;600;700&family=IBM+Plex+Mono:wght@500;600&family=Space+Grotesk:wght@500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css?v=20261223a" />
+</head>
+<body data-page="privacy">
+  <!-- Top Bar -->
+  <header class="topbar" id="top">
+    <div class="container topbar__inner">
+      <a href="index.html" class="brand" aria-label="bankprompt. Home" data-i18n-aria="brand_home_aria">
+        <span class="brand__text">bank<span class="brand__accent">prompt</span>.</span>
+      </a>
+
+      <nav class="topbar__nav" aria-label="Main navigation" data-i18n-aria="nav_aria">
+        <a href="index.html#packages" data-i18n="nav_packages">Packages</a>
+        <a href="index.html#how-it-works" data-i18n="nav_how">How it works</a>
+        <a href="index.html#faq" data-i18n="nav_faq">FAQ</a>
+      </nav>
+
+      <div class="topbar__actions">
+        <button
+          type="button"
+          class="lang-toggle"
+          id="lang-toggle"
+          aria-label="Switch language to Thai"
+        >
+          <svg class="lang-toggle__icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="10"></circle>
+            <path d="M2 12h20"></path>
+            <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path>
+          </svg>
+          <span class="lang-toggle__code" id="lang-toggle-code">EN</span>
+        </button>
+
+        <a href="index.html#packages" class="btn btn--primary btn--sm" data-i18n="nav_cta">
+          Get Started
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main class="privacy-main">
+    <div class="container container--narrow">
+      <a href="index.html" class="privacy-back">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M19 12H5"></path>
+          <path d="m12 19-7-7 7-7"></path>
+        </svg>
+        <span data-i18n="privacy_back">Back to bankprompt.</span>
+      </a>
+
+      <header class="privacy-header">
+        <p class="section__kicker" data-i18n="privacy_eyebrow">PRIVACY POLICY • B-MONEY &amp; BANKPROMPT.</p>
+        <h1 class="privacy-title" data-i18n="privacy_title">Privacy Policy</h1>
+        <p class="privacy-subtitle" data-i18n="privacy_subtitle">
+          Your financial records belong 100% to you. B-Money is built Local-First with optional, least-privilege Google Drive backup.
+        </p>
+        <p class="privacy-updated" data-i18n="privacy_updated">Last updated: December 23, 2026</p>
+      </header>
+
+      <div class="privacy-sections">
+        <section class="privacy-card" aria-labelledby="privacy-s1">
+          <h2 id="privacy-s1" data-i18n-html="privacy_s1_title">1. Data Storage (Local-First)</h2>
+          <p data-i18n-html="privacy_s1_p1">
+            All financial records, accounts, categories, and settings you enter in <strong>B-Money</strong> are stored locally in your browser (<strong>Local-First</strong> via localStorage / IndexedDB).
+          </p>
+          <p data-i18n-html="privacy_s1_p2">
+            <strong>bankprompt.</strong> does <strong>NOT</strong> operate a central database storing your personal financial records, balances, or transaction history.
+          </p>
+        </section>
+
+        <section class="privacy-card" aria-labelledby="privacy-s2">
+          <h2 id="privacy-s2" data-i18n-html="privacy_s2_title">2. Google Drive Sync (<code>drive.file</code> Scope)</h2>
+          <p data-i18n-html="privacy_s2_p1">
+            If you choose to connect your Google Drive account for backup and cross-device sync, B-Money requests <strong>ONLY</strong> the least-privilege scope:
+          </p>
+          <div class="privacy-scope-box">https://www.googleapis.com/auth/drive.file</div>
+          <p data-i18n-html="privacy_s2_p2">
+            This permission is used solely to create, read, and update B-Money's own backup file (<code>B-Money/b-money-backup.json</code>) inside your Google Drive. We <strong>never</strong> access, read, modify, or share any other files or folders in your Google Drive.
+          </p>
+        </section>
+
+        <section class="privacy-card" aria-labelledby="privacy-s3">
+          <h2 id="privacy-s3" data-i18n-html="privacy_s3_title">3. Google API Services User Data Policy</h2>
+          <p data-i18n-html="privacy_s3_p1">
+            B-Money's use and transfer to any other app of information received from Google APIs will adhere to the <a href="https://developers.google.com/terms/api-services-user-data-policy" target="_blank" rel="noopener noreferrer">Google API Services User Data Policy</a>, including the Limited Use requirements:
+          </p>
+          <ul class="privacy-list">
+            <li data-i18n="privacy_s3_li1">Data accessed via Google APIs is never sold to anyone.</li>
+            <li data-i18n="privacy_s3_li2">Data is never used for advertising, profiling, or marketing.</li>
+            <li data-i18n="privacy_s3_li3">Data is never transferred or shared with third parties.</li>
+          </ul>
+        </section>
+
+        <section class="privacy-card" aria-labelledby="privacy-s4">
+          <h2 id="privacy-s4" data-i18n-html="privacy_s4_title">4. Payments &amp; Licensing</h2>
+          <p data-i18n-html="privacy_s4_p1">
+            B-Money offers a free trial (up to 15 entries) and an optional one-time PromptPay lifetime license. PromptPay payments and transfer slips are verified manually via our official Line OA (<a href="https://lin.ee/nshY7gv" target="_blank" rel="noopener noreferrer">https://lin.ee/nshY7gv</a>) or email (<a href="mailto:Thaweesak.prom@gmail.com">Thaweesak.prom@gmail.com</a>).
+          </p>
+        </section>
+
+        <section class="privacy-card" aria-labelledby="privacy-s5">
+          <h2 id="privacy-s5" data-i18n-html="privacy_s5_title">5. Data Deletion &amp; User Control</h2>
+          <p data-i18n="privacy_s5_p1">You remain in complete control of your data at all times:</p>
+          <ul class="privacy-list">
+            <li data-i18n-html="privacy_s5_li1">
+              <strong>Disconnect Google Drive:</strong> You can disconnect Google Drive sync from B-Money Settings or revoke access anytime in your Google Account security settings.
+            </li>
+            <li data-i18n-html="privacy_s5_li2">
+              <strong>Delete Drive Backup:</strong> You can delete the <code>B-Money/b-money-backup.json</code> file directly from your Google Drive at any time.
+            </li>
+            <li data-i18n-html="privacy_s5_li3">
+              <strong>Reset Local Data:</strong> You can clear or reset all local financial records from B-Money Settings at any time.
+            </li>
+          </ul>
+        </section>
+
+        <section class="privacy-card" aria-labelledby="privacy-s6">
+          <h2 id="privacy-s6" data-i18n-html="privacy_s6_title">6. Contact Us</h2>
+          <p data-i18n-html="privacy_s6_p1">
+            If you have any questions about this Privacy Policy or how B-Money handles data, please contact us via Line OA (<a href="https://lin.ee/nshY7gv" target="_blank" rel="noopener noreferrer">https://lin.ee/nshY7gv</a>) or email at <a href="mailto:Thaweesak.prom@gmail.com">Thaweesak.prom@gmail.com</a>.
+          </p>
+        </section>
+      </div>
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer" id="contact">
+    <div class="container">
+      <div class="footer__top">
+        <div class="footer__brand-col">
+          <a href="index.html" class="brand brand--inverse">
+            <span class="brand__text">bank<span class="brand__accent">prompt</span>.</span>
+          </a>
+          <p class="footer__tagline" data-i18n="footer_tagline">
+            Standalone web apps for personal finance and shops — 100% stored on your own Drive.
+          </p>
+        </div>
+
+        <div class="footer__cta-col">
+          <p class="footer__cta-label" data-i18n="footer_cta_label">Start B-Money or reach out directly</p>
+          <div class="footer__actions">
+            <a href="index.html#packages" class="btn btn--primary" data-i18n="footer_btn_packages">
+              View Packages
+            </a>
+            <a
+              href="https://lin.ee/nshY7gv"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn--inverse-outline"
+              data-i18n="footer_btn_contact"
+            >
+              Contact Creator
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer__bottom">
+        <nav class="footer__nav" aria-label="Footer links" data-i18n-aria="footer_nav_aria">
+          <a href="index.html#packages" data-i18n="footer_nav_packages">Packages</a>
+          <a href="index.html#how-it-works" data-i18n="footer_nav_how">How it works</a>
+          <a href="index.html#faq" data-i18n="footer_nav_faq">FAQ</a>
+          <a href="privacy.html" data-i18n="footer_nav_privacy">Privacy Policy</a>
+        </nav>
+        <p class="footer__copy">&copy; 2026–2027 bankprompt.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js?v=20261223a" defer></script>
+</body>
+</html>

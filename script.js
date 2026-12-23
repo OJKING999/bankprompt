@@ -24,7 +24,8 @@ const initBankpromptApp = () => {
         '<strong>bank<span class="hero__brand-dot">prompt</span>.</strong> is a collection of standalone products so you only pick what you need — no app store download, no card lock-in. Starting with <strong>Product 01: B-Money</strong>.',
       hero_product_bridge: "Product 01: B-Money — One-time 199฿ for lifetime access",
       hero_cta: "Start B-Money (199฿ Lifetime)",
-      hero_contact: "Contact Creator →",
+      hero_try_cta: "Try Free (15 entries)",
+      hero_contact: "Contact Creator",
 
       preview_product_tag: "Product 01 • B-Money (Active Now)",
       preview_aria: "B-Money App Preview",
@@ -78,7 +79,7 @@ const initBankpromptApp = () => {
       cre_item3_sub: "Card • 05 Dec",
       cre_no_double_note:
         "Zero double-counting: paying your credit bill never inflates monthly spend.",
-      preview_add_btn: "+ New Entry",
+      preview_add_btn: "New Entry",
 
       pkg_kicker: "STANDALONE APPS • INDEPENDENT MODULES",
       pkg_title: "Choose the app that fits your goals",
@@ -102,8 +103,9 @@ const initBankpromptApp = () => {
       pkg1_f3: "Lifetime access (one-time payment) with free bug fixes, Privacy Mode & PIN Lock",
       pkg1_f4: "100% private Google Drive / Local backup + Add to Home Screen (PWA)",
       pkg1_cta: "Get B-Money Lifetime — 199฿ (Reg. 299฿)",
+      pkg1_try_cta: "Try Free (15 entries)",
 
-      soon_price_label: "Coming Soon",
+      soon_price_label: "In Development",
       soon_details_locked: "Details revealed soon",
       soon_btn: "In Development — Coming Soon",
       pkg2_summary:
@@ -159,6 +161,47 @@ const initBankpromptApp = () => {
       footer_nav_packages: "Packages",
       footer_nav_how: "How it works",
       footer_nav_faq: "FAQ",
+      footer_nav_privacy: "Privacy Policy",
+
+      privacy_page_title: "Privacy Policy — bankprompt. (B-Money)",
+      privacy_page_desc:
+        "Privacy Policy for B-Money and bankprompt. — Local-First financial tracking with optional least-privilege Google Drive backup (drive.file).",
+      privacy_back: "Back to bankprompt.",
+      privacy_eyebrow: "PRIVACY POLICY • B-MONEY & BANKPROMPT.",
+      privacy_title: "Privacy Policy",
+      privacy_subtitle:
+        "Your financial records belong 100% to you. B-Money is built Local-First with optional, least-privilege Google Drive backup.",
+      privacy_updated: "Last updated: December 23, 2026",
+      privacy_s1_title: "1. Data Storage (Local-First)",
+      privacy_s1_p1:
+        "All financial records, accounts, categories, and settings you enter in <strong>B-Money</strong> are stored locally in your browser (<strong>Local-First</strong> via localStorage / IndexedDB).",
+      privacy_s1_p2:
+        "<strong>bankprompt.</strong> does <strong>NOT</strong> operate a central database storing your personal financial records, balances, or transaction history.",
+      privacy_s2_title: "2. Google Drive Sync (<code>drive.file</code> Scope)",
+      privacy_s2_p1:
+        "If you choose to connect your Google Drive account for backup and cross-device sync, B-Money requests <strong>ONLY</strong> the least-privilege scope:",
+      privacy_s2_p2:
+        "This permission is used solely to create, read, and update B-Money's own backup file (<code>B-Money/b-money-backup.json</code>) inside your Google Drive. We <strong>never</strong> access, read, modify, or share any other files or folders in your Google Drive.",
+      privacy_s3_title: "3. Google API Services User Data Policy",
+      privacy_s3_p1:
+        'B-Money\'s use and transfer to any other app of information received from Google APIs will adhere to the <a href="https://developers.google.com/terms/api-services-user-data-policy" target="_blank" rel="noopener noreferrer">Google API Services User Data Policy</a>, including the Limited Use requirements:',
+      privacy_s3_li1: "Data accessed via Google APIs is never sold to anyone.",
+      privacy_s3_li2: "Data is never used for advertising, profiling, or marketing.",
+      privacy_s3_li3: "Data is never transferred or shared with third parties.",
+      privacy_s4_title: "4. Payments & Licensing",
+      privacy_s4_p1:
+        'B-Money offers a free trial (up to 15 entries) and an optional one-time PromptPay lifetime license. PromptPay payments and transfer slips are verified manually via our official Line OA (<a href="https://lin.ee/nshY7gv" target="_blank" rel="noopener noreferrer">https://lin.ee/nshY7gv</a>) or email (<a href="mailto:Thaweesak.prom@gmail.com">Thaweesak.prom@gmail.com</a>).',
+      privacy_s5_title: "5. Data Deletion & User Control",
+      privacy_s5_p1: "You remain in complete control of your data at all times:",
+      privacy_s5_li1:
+        "<strong>Disconnect Google Drive:</strong> You can disconnect Google Drive sync from B-Money Settings or revoke access anytime in your Google Account security settings.",
+      privacy_s5_li2:
+        "<strong>Delete Drive Backup:</strong> You can delete the <code>B-Money/b-money-backup.json</code> file directly from your Google Drive at any time.",
+      privacy_s5_li3:
+        "<strong>Reset Local Data:</strong> You can clear or reset all local financial records from B-Money Settings at any time.",
+      privacy_s6_title: "6. Contact Us",
+      privacy_s6_p1:
+        'If you have any questions about this Privacy Policy or how B-Money handles data, please contact us via Line OA (<a href="https://lin.ee/nshY7gv" target="_blank" rel="noopener noreferrer">https://lin.ee/nshY7gv</a>) or email at <a href="mailto:Thaweesak.prom@gmail.com">Thaweesak.prom@gmail.com</a>.',
 
       modal_close_aria: "Close dialog",
       pay_modal_title_prefix: "Start",
@@ -169,7 +212,7 @@ const initBankpromptApp = () => {
       pay_google_btn: "Continue with Google",
       pay_or_email: "or enter your email (Google / Outlook)",
       pay_email_label: "Account Email",
-      pay_next_btn: "Continue to Payment →",
+      pay_next_btn: "Continue to Payment",
       pay_sum_email: "Account Email",
       pay_sum_app: "Selected App",
       pay_sum_amount: "Promo Amount",
@@ -186,7 +229,7 @@ const initBankpromptApp = () => {
       pay_slip_label: "Upload Transfer Slip",
       pay_slip_none: "No slip file selected",
       pay_slip_selected: "Selected file:",
-      pay_back_btn: "← Change Email",
+      pay_back_btn: "Change Email",
       pay_confirm_btn: "Confirm Transfer",
       pay_submitted:
         "Slip received — ready to connect verification API and activate your lifetime license.",
@@ -220,7 +263,8 @@ const initBankpromptApp = () => {
         '<strong>bank<span class="hero__brand-dot">prompt</span>.</strong> คือเว็บที่รวมหลาย Products ไว้ให้คุณเลือกใช้เฉพาะตัวที่ใช่ ไม่ต้องโหลดแอป ไม่ผูกบัตร เริ่มต้นจาก <strong>Product แรก: B-Money</strong>',
       hero_product_bridge: "Product 01: B-Money — จ่ายครั้งเดียว 199฿ ใช้ได้ตลอดชีพ",
       hero_cta: "เริ่มใช้ B-Money (199฿ ตลอดชีพ)",
-      hero_contact: "ทักคุยผู้สร้าง →",
+      hero_try_cta: "ทดลองใช้ฟรี 15 รายการ",
+      hero_contact: "ทักคุยผู้สร้าง",
 
       preview_product_tag: "Product 01 • B-Money (พร้อมใช้งาน)",
       preview_aria: "ตัวอย่างหน้าจอแอป B-Money",
@@ -274,7 +318,7 @@ const initBankpromptApp = () => {
       cre_item3_sub: "รูดบัตร • 05 ธ.ค.",
       cre_no_double_note:
         "ไม่นับรายจ่ายซ้ำ: เมื่อตัดจ่ายบิลบัตรเครดิต ยอดค่าใช้จ่ายรายเดือนจะไม่บวมซ้ำ",
-      preview_add_btn: "+ บันทึกรายการใหม่",
+      preview_add_btn: "บันทึกรายการใหม่",
 
       pkg_kicker: "STANDALONE APPS • แยกอิสระตามการใช้งาน",
       pkg_title: "เลือกแพ็กเกจที่ตรงกับเป้าหมายของคุณ",
@@ -298,6 +342,7 @@ const initBankpromptApp = () => {
       pkg1_f3: "จ่ายครั้งเดียวใช้ได้ตลอดชีพ พร้อมอัปเดตแก้บัคฟรี โหมดซ่อนตัวเลข และล็อก PIN",
       pkg1_f4: "เก็บข้อมูลบน Google Drive / สำรองในเครื่อง 100% พร้อมปักหมุดลงมือถือ (PWA)",
       pkg1_cta: "ซื้อ B-Money ตลอดชีพ 199฿ (ปกติ 299฿)",
+      pkg1_try_cta: "ทดลองใช้ฟรี 15 รายการ",
 
       soon_price_label: "เร็วๆ นี้",
       soon_details_locked: "รายละเอียดเปิดเผยเร็วๆ นี้",
@@ -355,6 +400,47 @@ const initBankpromptApp = () => {
       footer_nav_packages: "แพ็กเกจทั้งหมด",
       footer_nav_how: "ขั้นตอนการทำงาน",
       footer_nav_faq: "คำถามที่พบบ่อย",
+      footer_nav_privacy: "นโยบายความเป็นส่วนตัว",
+
+      privacy_page_title: "นโยบายความเป็นส่วนตัว — bankprompt. (B-Money)",
+      privacy_page_desc:
+        "นโยบายความเป็นส่วนตัวสำหรับ B-Money และ bankprompt. — เก็บข้อมูลการเงินในเครื่องผู้ใช้ (Local-First) พร้อมตัวเลือกสำรองข้อมูลบน Google Drive ด้วยสิทธิ์จำกัด drive.file",
+      privacy_back: "กลับหน้าหลัก bankprompt.",
+      privacy_eyebrow: "นโยบายความเป็นส่วนตัว • B-MONEY & BANKPROMPT.",
+      privacy_title: "นโยบายความเป็นส่วนตัว",
+      privacy_subtitle:
+        "ข้อมูลการเงินของคุณเป็นของคุณ 100% แอป B-Money ทำงานแบบ Local-First พร้อมตัวเลือกสำรองข้อมูลบน Google Drive ด้วยสิทธิ์จำกัดเท่าที่จำเป็น",
+      privacy_updated: "อัปเดตล่าสุด: 23 ธันวาคม 2026",
+      privacy_s1_title: "1. การจัดเก็บข้อมูล (Local-First)",
+      privacy_s1_p1:
+        "ข้อมูลรายรับ-รายจ่าย บัญชี หมวดหมู่ และการตั้งค่าทั้งหมดที่คุณบันทึกใน <strong>B-Money</strong> จะถูกจัดเก็บไว้ในเบราว์เซอร์บนอุปกรณ์ของคุณเอง (<strong>Local-First</strong>)",
+      privacy_s1_p2:
+        "<strong>bankprompt.</strong> <strong>ไม่มี</strong>ฐานข้อมูลส่วนกลางสำหรับเก็บข้อมูลการเงินส่วนบุคคล ยอดเงิน หรือประวัติธุรกรรมของผู้ใช้งาน",
+      privacy_s2_title: "2. การซิงก์ Google Drive (สิทธิ์ <code>drive.file</code>)",
+      privacy_s2_p1:
+        "หากคุณเลือกเชื่อมต่อบัญชี Google Drive เพื่อสำรองข้อมูลหรือซิงก์ข้ามอุปกรณ์ B-Money จะขอสิทธิ์เพียงระดับที่จำเป็นน้อยที่สุด (Least-Privilege) เท่านั้น คือ:",
+      privacy_s2_p2:
+        "สิทธิ์นี้ใช้เพื่อสร้าง อ่าน และอัปเดตไฟล์สำรองข้อมูลของ B-Money เท่านั้น (<code>B-Money/b-money-backup.json</code>) ภายใน Google Drive ของคุณเอง เรา<strong>ไม่เคย</strong>เข้าถึง อ่าน แก้ไข หรือแชร์ไฟล์อื่นๆ ใน Google Drive ของคุณ",
+      privacy_s3_title: "3. นโยบายข้อมูลผู้ใช้บริการ Google API",
+      privacy_s3_p1:
+        'การใช้งานและการส่งต่อข้อมูลที่ได้รับจาก Google API ของ B-Money ปฏิบัติตาม <a href="https://developers.google.com/terms/api-services-user-data-policy" target="_blank" rel="noopener noreferrer">Google API Services User Data Policy</a> รวมถึงข้อกำหนดการใช้งานแบบจำกัด (Limited Use) อย่างเคร่งครัด:',
+      privacy_s3_li1: "ไม่มีการขายข้อมูลที่เข้าถึงผ่าน Google APIs ให้แก่บุคคลใดๆ",
+      privacy_s3_li2: "ไม่มีการนำข้อมูลไปใช้เพื่อการโฆษณา การวิเคราะห์พฤติกรรม หรือการตลาด",
+      privacy_s3_li3: "ไม่มีการส่งต่อหรือเปิดเผยข้อมูลแก่บุคคลที่สาม",
+      privacy_s4_title: "4. การชำระเงินและสิทธิ์การใช้งาน",
+      privacy_s4_p1:
+        'B-Money เปิดให้ทดลองใช้ฟรี (สูงสุด 15 รายการ) และมีสิทธิ์ใช้งานตลอดชีพแบบชำระครั้งเดียวผ่าน PromptPay โดยตรวจสอบสลิปและการชำระเงินด้วยตนเองผ่าน Line OA (<a href="https://lin.ee/nshY7gv" target="_blank" rel="noopener noreferrer">https://lin.ee/nshY7gv</a>) หรืออีเมล (<a href="mailto:Thaweesak.prom@gmail.com">Thaweesak.prom@gmail.com</a>)',
+      privacy_s5_title: "5. การลบข้อมูลและการควบคุมโดยผู้ใช้",
+      privacy_s5_p1: "คุณสามารถควบคุมข้อมูลของคุณเองได้ตลอดเวลา:",
+      privacy_s5_li1:
+        "<strong>ยกเลิกการเชื่อมต่อ Google Drive:</strong> สามารถกดยกเลิกการเชื่อมต่อได้จากหน้า Settings ใน B-Money หรือเพิกถอนสิทธิ์ได้ตลอดเวลาในการตั้งค่าความปลอดภัยของบัญชี Google",
+      privacy_s5_li2:
+        "<strong>ลบไฟล์สำรองข้อมูลบน Drive:</strong> สามารถลบไฟล์ <code>B-Money/b-money-backup.json</code> ออกจาก Google Drive ของคุณได้โดยตรงทุกเมื่อ",
+      privacy_s5_li3:
+        "<strong>ล้างข้อมูลในเครื่อง:</strong> สามารถรีเซ็ตหรือลบข้อมูลทั้งหมดในเครื่องได้จากหน้า Settings ของ B-Money ได้ตลอดเวลา",
+      privacy_s6_title: "6. ช่องทางติดต่อ",
+      privacy_s6_p1:
+        'หากมีคำถามเกี่ยวกับนโยบายความเป็นส่วนตัวนี้ หรือการจัดการข้อมูลของ B-Money สามารถติดต่อได้ทาง Line OA (<a href="https://lin.ee/nshY7gv" target="_blank" rel="noopener noreferrer">https://lin.ee/nshY7gv</a>) หรืออีเมล <a href="mailto:Thaweesak.prom@gmail.com">Thaweesak.prom@gmail.com</a>',
 
       modal_close_aria: "ปิดหน้าต่าง",
       pay_modal_title_prefix: "สมัครใช้งาน",
@@ -365,7 +451,7 @@ const initBankpromptApp = () => {
       pay_google_btn: "ดำเนินการต่อด้วย Google",
       pay_or_email: "หรือกรอกอีเมลของคุณ (Google / Outlook)",
       pay_email_label: "อีเมลผู้ใช้งาน",
-      pay_next_btn: "ไปหน้าชำระเงิน →",
+      pay_next_btn: "ไปหน้าชำระเงิน",
       pay_sum_email: "อีเมลผู้ใช้งาน",
       pay_sum_app: "แอปที่เลือก",
       pay_sum_amount: "ยอดชำระช่วงโปรโมชัน",
@@ -382,7 +468,7 @@ const initBankpromptApp = () => {
       pay_slip_label: "อัปโหลดรูปสลิปการโอนเงิน",
       pay_slip_none: "ยังไม่ได้เลือกไฟล์สลิป",
       pay_slip_selected: "ไฟล์ที่เลือก:",
-      pay_back_btn: "← เปลี่ยนอีเมล",
+      pay_back_btn: "เปลี่ยนอีเมล",
       pay_confirm_btn: "ยืนยันการโอนเงิน",
       pay_submitted:
         "ได้รับสลิปเรียบร้อย — ระบบพร้อมเชื่อมต่อ API ตรวจสลิปและเปิดสิทธิ์ตลอดชีพในขั้นถัดไป",
@@ -426,8 +512,14 @@ const initBankpromptApp = () => {
       // Ignore storage errors in private mode
     }
 
-    document.title = t("page_title");
-    if (metaDesc) metaDesc.setAttribute("content", t("page_desc"));
+    const pageKey = document.body ? document.body.getAttribute("data-page") : null;
+    if (pageKey === "privacy") {
+      document.title = t("privacy_page_title");
+      if (metaDesc) metaDesc.setAttribute("content", t("privacy_page_desc"));
+    } else {
+      document.title = t("page_title");
+      if (metaDesc) metaDesc.setAttribute("content", t("page_desc"));
+    }
 
     if (langToggleCode) langToggleCode.textContent = t("lang_code");
     if (langToggleBtn) langToggleBtn.setAttribute("aria-label", t("lang_toggle_aria"));
