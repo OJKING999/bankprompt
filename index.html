@@ -14,7 +14,7 @@
     href="https://fonts.googleapis.com/css2?family=Anuphan:wght@400;500;600;700&family=IBM+Plex+Mono:wght@500;600&family=Space+Grotesk:wght@500;600;700&display=swap"
     rel="stylesheet"
   />
-  <link rel="stylesheet" href="styles.css?v=20261223a" />
+  <link rel="stylesheet" href="styles.css?v=20261223b" />
 </head>
 <body>
   <!-- Top Bar -->
@@ -831,21 +831,28 @@
         <div class="qr-box">
           <div class="qr-box__head">
             <span class="mono-label">THAI QR PAYMENT • 199.00 THB</span>
-            <button type="button" class="btn btn--outline btn--xs" id="save-qr-btn" data-i18n="pay_save_qr">Save QR</button>
+            <a
+              href="https://promptpay.io/0647238802/199.png"
+              target="_blank"
+              rel="noopener noreferrer"
+              download="promptpay-199.png"
+              class="btn btn--outline btn--xs"
+              data-i18n="pay_save_qr"
+            >
+              Save QR
+            </a>
           </div>
           <div class="qr-box__frame" id="qr-svg-wrap" aria-label="PromptPay QR Code 064-723-8802 Amount 199.00 THB">
-            <svg id="promptpay-qr-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 180" width="168" height="168" role="img" aria-label="PromptPay QR Code">
-              <rect width="180" height="180" fill="#ffffff" />
-            </svg>
+            <img src="https://promptpay.io/0647238802/199.png" alt="PromptPay QR 199 THB" width="180" height="180" loading="lazy" style="display:block;border-radius:4px;" />
           </div>
-          <p class="qr-box__hint" id="qr-save-status" data-i18n="pay_qr_hint">Scan with any Thai banking app (199.00 THB)</p>
+          <p class="qr-box__hint" id="qr-save-status" data-i18n="pay_qr_hint">Scan with any banking app (199.00 THB)</p>
         </div>
 
         <!-- Clear 3-Step Instructions -->
         <ol class="payment-steps-guide">
-          <li data-i18n="pay_guide_1">1) Transfer 199 THB via the PromptPay QR above.</li>
-          <li data-i18n="pay_guide_2">2) Send your transfer slip via Line OA below.</li>
-          <li data-i18n="pay_guide_3">3) Receive your License Key to unlock B-Money (try 15 entries free before buying).</li>
+          <li data-i18n="pay_guide_1">1. Transfer 199 THB via the PromptPay QR above.</li>
+          <li data-i18n="pay_guide_2">2. Send your transfer slip via Line OA below.</li>
+          <li data-i18n="pay_guide_3">3. Receive your License Key to unlock B-Money (try 15 entries free before buying).</li>
         </ol>
 
         <a
@@ -912,7 +919,6 @@
     </div>
   </div>
 
-  <script src="https://cdn.jsdelivr.net/npm/qrcode-generator@1.4.4/qrcode.min.js" defer></script>
-  <script src="script.js?v=20261223a" defer></script>
+  <script src="script.js?v=20261223b" defer></script>
 </body>
 </html>

@@ -219,12 +219,11 @@ const initBankpromptApp = () => {
       pay_copy_num: "Copy Number",
       pay_copied: "Copied ✓",
       pay_save_qr: "Save QR",
-      pay_qr_hint: "Scan with any Thai banking app (199.00 THB)",
-      pay_qr_saved: "QR image saved successfully",
-      pay_guide_1: "1) Transfer 199 THB via the PromptPay QR above.",
-      pay_guide_2: "2) Send your transfer slip via Line OA below.",
+      pay_qr_hint: "Scan with any banking app (199.00 THB)",
+      pay_guide_1: "1. Transfer 199 THB via the PromptPay QR above.",
+      pay_guide_2: "2. Send your transfer slip via Line OA below.",
       pay_guide_3:
-        "3) Receive your License Key to unlock B-Money (try 15 entries free before buying).",
+        "3. Receive your License Key to unlock B-Money (try 15 entries free before buying).",
       pay_line_cta: "Send Slip on Line OA for License Key",
       pay_try_cta: "Try Free (15 entries) in B-Money",
 
@@ -274,7 +273,7 @@ const initBankpromptApp = () => {
       kpi_net_balance_meta: "บัญชี + เงินสด − ค้างบัตรเครดิต",
       kpi_balance_label: "เงินในบัญชี",
       kpi_cash_label: "เงินสด",
-      kpi_credit_label: "ยอดค้างบัตรเครดิต",
+      kpi_credit_label: "ค้างบัตรเครดิต",
       kpi_income_label: "รายรับ",
       kpi_expense_label: "รายจ่าย",
       kpi_net_label: "คงเหลือสุทธิ",
@@ -452,12 +451,11 @@ const initBankpromptApp = () => {
       pay_copy_num: "คัดลอกเบอร์",
       pay_copied: "คัดลอกแล้ว ✓",
       pay_save_qr: "บันทึก QR",
-      pay_qr_hint: "สแกนผ่านแอปธนาคารใดก็ได้ (ยอดชำระ 199.00 บาท)",
-      pay_qr_saved: "บันทึกไฟล์ QR เรียบร้อยแล้ว",
-      pay_guide_1: "1) โอน 199.- ผ่าน PromptPay QR ด้านบน",
-      pay_guide_2: "2) ส่งสลิปทาง Line OA ด้านล่าง",
+      pay_qr_hint: "สแกนด้วยแอปธนาคาร (ยอดชำระ 199.00 บาท)",
+      pay_guide_1: "1. โอน 199.- ผ่าน PromptPay QR ด้านบน",
+      pay_guide_2: "2. ส่งสลิปทาง Line OA ด้านล่าง",
       pay_guide_3:
-        "3) รับรหัส License Key กรอกปลดล็อคในแอป B-Money (มีให้ทดลองใช้ฟรี 15 รายการก่อนซื้อ)",
+        "3. รับรหัส License Key กรอกปลดล็อคในแอป B-Money (มีให้ทดลองใช้ฟรี 15 รายการก่อนซื้อ)",
       pay_line_cta: "ทัก Line OA ส่งสลิปเพื่อรับ License Key",
       pay_try_cta: "ทดลองใช้ฟรี 15 รายการใน B-Money",
 
@@ -613,75 +611,6 @@ const initBankpromptApp = () => {
   });
 
   // =========================================================================
-  // Thai PromptPay EMVCo Payload Generator (CRC16-CCITT)
-  // =========================================================================
-  const PROMPTPAY_NUMBER = "0647238802";
-
-  const formatTLV = (tag, value) => {
-    const len = String(value.length).padStart(2, "0");
-    return `${tag}${len}${value}`;
-  };
-
-  const crc16CCITT = (payload) => {
-    let crc = 0xffff;
-    for (let i = 0; i < payload.length; i += 1) {
-      crc ^= payload.charCodeAt(i) << 8;
-      for (let j = 0; j < 8; j += 1) {
-        crc = (crc & 0x8000) !== 0 ? ((crc << 1) ^ 0x1021) & 0xffff : (crc << 1) & 0xffff;
-      }
-    }
-    return crc.toString(16).toUpperCase().padStart(4, "0");
-  };
-
-  const buildPromptPayPayload = (mobileNumber, amountStr) => {
-    const sanitized = mobileNumber.replace(/\D/g, "");
-    const formattedPhone = sanitized.startsWith("0")
-      ? `0066${sanitized.slice(1)}`
-      : sanitized;
-
-    const merchantInfo =
-      formatTLV("00", "A000000677010111") + formatTLV("01", formattedPhone);
-
-    const amountFixed = Number(amountStr).toFixed(2);
-    const body =
-      formatTLV("00", "01") +
-      formatTLV("01", "12") +
-      formatTLV("29", merchantInfo) +
-      formatTLV("53", "764") +
-      formatTLV("54", amountFixed) +
-      formatTLV("58", "TH") +
-      "6304";
-
-    return body + crc16CCITT(body);
-  };
-
-  const renderPromptPayQR = (container, amountStr) => {
-    if (!container || typeof window.qrcode !== "function") return;
-    try {
-      const payload = buildPromptPayPayload(PROMPTPAY_NUMBER, amountStr);
-      const qr = window.qrcode(0, "M");
-      qr.addData(payload);
-      qr.make();
-
-      const svgMarkup = qr.createSvgTag({ cellSize: 4, margin: 3, scalable: true });
-      container.innerHTML = svgMarkup;
-      const svgEl = container.querySelector("svg");
-      if (svgEl) {
-        svgEl.id = "promptpay-qr-svg";
-        svgEl.setAttribute("width", "176");
-        svgEl.setAttribute("height", "176");
-        svgEl.setAttribute("role", "img");
-        svgEl.setAttribute(
-          "aria-label",
-          `PromptPay QR Code 064-723-8802 ${Number(amountStr).toFixed(2)} ${t("pay_currency")}`
-        );
-      }
-    } catch (_) {
-      // Keep clean inline SVG fallback if QR generation fails
-    }
-  };
-
-  // =========================================================================
   // Modal Helpers
   // =========================================================================
   const showModal = (modalEl, focusSelector) => {
@@ -701,21 +630,14 @@ const initBankpromptApp = () => {
   // =========================================================================
   // 1-Screen PromptPay -> Line OA License Delivery Modal
   // =========================================================================
+  const PROMPTPAY_NUMBER = "0647238802";
   const paymentModal = document.getElementById("payment-modal");
   const paymentOpenButtons = document.querySelectorAll("[data-open-payment]");
   const paymentCloseButtons = document.querySelectorAll("[data-close-payment]");
   const copyPromptPayBtn = document.getElementById("copy-promptpay-btn");
-  const saveQrBtn = document.getElementById("save-qr-btn");
-  const qrWrap = document.getElementById("qr-svg-wrap");
-  const qrSaveStatus = document.getElementById("qr-save-status");
-
-  let activePrice = "199.00";
 
   paymentOpenButtons.forEach((btn) => {
     btn.addEventListener("click", () => {
-      activePrice = btn.getAttribute("data-price") || "199.00";
-      renderPromptPayQR(qrWrap, activePrice);
-      if (qrSaveStatus) qrSaveStatus.textContent = t("pay_qr_hint");
       showModal(paymentModal, "#copy-promptpay-btn");
     });
   });
@@ -735,28 +657,6 @@ const initBankpromptApp = () => {
       setTimeout(() => {
         copyPromptPayBtn.textContent = t("pay_copy_num");
       }, 2000);
-    });
-  }
-
-  if (saveQrBtn) {
-    saveQrBtn.addEventListener("click", () => {
-      const currentSvg = document.getElementById("promptpay-qr-svg");
-      if (!currentSvg) return;
-
-      const serializer = new XMLSerializer();
-      const svgSource = serializer.serializeToString(currentSvg);
-      const blob = new Blob([svgSource], { type: "image/svg+xml;charset=utf-8" });
-      const url = URL.createObjectURL(blob);
-
-      const link = document.createElement("a");
-      link.href = url;
-      link.download = `bankprompt-promptpay-${activePrice}thb.svg`;
-      document.body.appendChild(link);
-      link.click();
-      document.body.removeChild(link);
-      URL.revokeObjectURL(url);
-
-      if (qrSaveStatus) qrSaveStatus.textContent = t("pay_qr_saved");
     });
   }
 
